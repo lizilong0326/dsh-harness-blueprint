@@ -216,7 +216,9 @@ export function renderPlan(plan) {
 
   w('## 独立审稿意见')
   w()
-  const verdict = review.ok ? '✅ 通过' : '❌ 未通过'
+  const verdict = review.skipped
+    ? (review.ok ? '⚡ 快速初稿（已跳过独立审稿，本地自检通过）' : '⚠️ 快速初稿（已跳过独立审稿，本地自检有待修正项）')
+    : (review.ok ? '✅ 通过' : '❌ 未通过')
   const score = review.score !== undefined && review.score !== null ? `（${review.score} / 100）` : ''
   w(`- 结论：${verdict}${score}，设计稿共 ${plan.design_attempts} 版`)
   w(`- 总评：${cell(review.summary)}`)

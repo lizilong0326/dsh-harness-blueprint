@@ -37,9 +37,11 @@ function renderTaskText(value) {
     if (value.kind === 'plan') {
       const revText = value.mock
         ? '离线演示（未做真实评审）'
-        : value.summary.reviewOk
-          ? (value.summary.designCheckOk === false ? '审稿通过但机械自检有风险' : '审稿通过')
-          : '审稿有待核实意见'
+        : value.summary.reviewSkipped
+          ? (value.summary.designCheckOk === false ? '快速初稿（跳过独立审稿，本地自检有风险）' : '快速初稿（跳过独立审稿，本地自检通过）')
+          : value.summary.reviewOk
+            ? (value.summary.designCheckOk === false ? '审稿通过但机械自检有风险' : '审稿通过')
+            : '审稿有待核实意见'
       lines.push(`摘要：必选组件 ${value.summary.mvpCount} 项 · 业务待确认 ${value.summary.questionCount} 条 · ${revText}`)
     } else {
       const revText = value.mock ? '离线演示' : value.summary.reviewOk ? '复核通过' : '复核有异议'

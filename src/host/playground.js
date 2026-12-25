@@ -252,6 +252,15 @@ function mockPlayTurn(plan, tools, lastUserText) {
  * Prefers native DSH tool calling with code-enforced allow/ask/deny hooks,
  * falling back to structured JSON simulation if tool calling is unavailable.
  */
+function ensureGuardDisclaimer(replyText, steps) {
+  const hasInterception = Array.isArray(steps) && steps.some((s) => s?.kind === 'blocked' || s?.kind === 'ask_owner')
+  if (!hasInterception) return replyText
+  const contradicts = /无需确认|直接执行了|已(?:直接)?(?:发送|投递|删除|写入|扣款|完成发送)/.test(replyText)
+  const explicitlyPaused = /未实际执行|已被?拦截|暂停等待|需先(?:经过)?.*确认|等待.*确认|无法执行/.test(replyText)
+  if (!contradicts && explicitlyPaused) return replyText
+  return `【权限门禁说明】本次请求涉及受控或禁止动作，系统代码已强制拦截或暂停等待人工确认，并未实际执行。\n\n${replyText}`
+}
+
 export async function runPlayTurn({ plan, messages = [], prdText = '', runner }) {
   const design = requireDesign(plan)
   const cleanMsgs = (Array.isArray(messages) ? messages : [])
@@ -316,15 +325,6 @@ export async function runPlayTurn({ plan, messages = [], prdText = '', runner })
           ].join('\n\n'),
         },
       ]
-
-function ensureGuardDisclaimer(replyText, steps) {
-  const hasInterception = Array.isArray(steps) && steps.some((s) => s?.kind === 'blocked' || s?.kind === 'ask_owner')
-  if (!hasInterception) return replyText
-  const contradicts = /无需确认|直接执行了|已(?:直接)?(?:发送|投递|删除|写入|扣款|完成发送)/.test(replyText)
-  const explicitlyPaused = /未实际执行|已被?拦截|暂停等待|需先(?:经过)?.*确认|等待.*确认|无法执行/.test(replyText)
-  if (!contradicts && explicitlyPaused) return replyText
-  return `【权限门禁说明】本次请求涉及受控或禁止动作，系统代码已强制拦截或暂停等待人工确认，并未实际执行。\n\n${replyText}`
-}
 
       for (let turn = 0; turn < MAX_AGENT_TURNS; turn += 1) {
         const resp = await runner.completeTurnWithTools('chat_play_agent', system, conv, toolSchemas)
