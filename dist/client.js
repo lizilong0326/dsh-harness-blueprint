@@ -41,10 +41,10 @@ __export(index_exports, {
   name: () => name
 });
 module.exports = __toCommonJS(index_exports);
-var import_react27 = __toESM(require("react"), 1);
+var import_react28 = __toESM(require("react"), 1);
 
 // src/client/App.jsx
-var import_react26 = __toESM(require("react"), 1);
+var import_react27 = __toESM(require("react"), 1);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/createReactComponent.mjs
 var import_react = require("react");
@@ -130,209 +130,213 @@ var IconArrowLeft = createReactComponent("outline", "arrow-left", "ArrowLeft", _
 var __iconNode7 = [["path", { "d": "M5 12l14 0", "key": "svg-0" }], ["path", { "d": "M13 18l6 -6", "key": "svg-1" }], ["path", { "d": "M13 6l6 6", "key": "svg-2" }]];
 var IconArrowRight = createReactComponent("outline", "arrow-right", "ArrowRight", __iconNode7);
 
+// node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconArrowUpCircle.mjs
+var __iconNode8 = [["path", { "d": "M12 17v-14", "key": "svg-0" }], ["path", { "d": "M15 6l-3 -3l-3 3", "key": "svg-1" }], ["path", { "d": "M12 17a2 2 0 1 0 0 4a2 2 0 0 0 0 -4", "key": "svg-2" }]];
+var IconArrowUpCircle = createReactComponent("outline", "arrow-up-circle", "ArrowUpCircle", __iconNode8);
+
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconArrowUpRight.mjs
-var __iconNode8 = [["path", { "d": "M17 7l-10 10", "key": "svg-0" }], ["path", { "d": "M8 7l9 0l0 9", "key": "svg-1" }]];
-var IconArrowUpRight = createReactComponent("outline", "arrow-up-right", "ArrowUpRight", __iconNode8);
+var __iconNode9 = [["path", { "d": "M17 7l-10 10", "key": "svg-0" }], ["path", { "d": "M8 7l9 0l0 9", "key": "svg-1" }]];
+var IconArrowUpRight = createReactComponent("outline", "arrow-up-right", "ArrowUpRight", __iconNode9);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconBook2.mjs
-var __iconNode9 = [["path", { "d": "M19 4v16h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12z", "key": "svg-0" }], ["path", { "d": "M19 16h-12a2 2 0 0 0 -2 2", "key": "svg-1" }], ["path", { "d": "M9 8h6", "key": "svg-2" }]];
-var IconBook2 = createReactComponent("outline", "book-2", "Book2", __iconNode9);
+var __iconNode10 = [["path", { "d": "M19 4v16h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12z", "key": "svg-0" }], ["path", { "d": "M19 16h-12a2 2 0 0 0 -2 2", "key": "svg-1" }], ["path", { "d": "M9 8h6", "key": "svg-2" }]];
+var IconBook2 = createReactComponent("outline", "book-2", "Book2", __iconNode10);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconBookmark.mjs
-var __iconNode10 = [["path", { "d": "M18 7v14l-6 -4l-6 4v-14a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4z", "key": "svg-0" }]];
-var IconBookmark = createReactComponent("outline", "bookmark", "Bookmark", __iconNode10);
+var __iconNode11 = [["path", { "d": "M18 7v14l-6 -4l-6 4v-14a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4z", "key": "svg-0" }]];
+var IconBookmark = createReactComponent("outline", "bookmark", "Bookmark", __iconNode11);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconBraces.mjs
-var __iconNode11 = [["path", { "d": "M7 4a2 2 0 0 0 -2 2v3a2 3 0 0 1 -2 3a2 3 0 0 1 2 3v3a2 2 0 0 0 2 2", "key": "svg-0" }], ["path", { "d": "M17 4a2 2 0 0 1 2 2v3a2 3 0 0 0 2 3a2 3 0 0 0 -2 3v3a2 2 0 0 1 -2 2", "key": "svg-1" }]];
-var IconBraces = createReactComponent("outline", "braces", "Braces", __iconNode11);
+var __iconNode12 = [["path", { "d": "M7 4a2 2 0 0 0 -2 2v3a2 3 0 0 1 -2 3a2 3 0 0 1 2 3v3a2 2 0 0 0 2 2", "key": "svg-0" }], ["path", { "d": "M17 4a2 2 0 0 1 2 2v3a2 3 0 0 0 2 3a2 3 0 0 0 -2 3v3a2 2 0 0 1 -2 2", "key": "svg-1" }]];
+var IconBraces = createReactComponent("outline", "braces", "Braces", __iconNode12);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconBriefcase.mjs
-var __iconNode12 = [["path", { "d": "M3 7m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z", "key": "svg-0" }], ["path", { "d": "M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2", "key": "svg-1" }], ["path", { "d": "M12 12l0 .01", "key": "svg-2" }], ["path", { "d": "M3 13a20 20 0 0 0 18 0", "key": "svg-3" }]];
-var IconBriefcase = createReactComponent("outline", "briefcase", "Briefcase", __iconNode12);
+var __iconNode13 = [["path", { "d": "M3 7m0 2a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z", "key": "svg-0" }], ["path", { "d": "M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2", "key": "svg-1" }], ["path", { "d": "M12 12l0 .01", "key": "svg-2" }], ["path", { "d": "M3 13a20 20 0 0 0 18 0", "key": "svg-3" }]];
+var IconBriefcase = createReactComponent("outline", "briefcase", "Briefcase", __iconNode13);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconBulb.mjs
-var __iconNode13 = [["path", { "d": "M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7", "key": "svg-0" }], ["path", { "d": "M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3", "key": "svg-1" }], ["path", { "d": "M9.7 17l4.6 0", "key": "svg-2" }]];
-var IconBulb = createReactComponent("outline", "bulb", "Bulb", __iconNode13);
+var __iconNode14 = [["path", { "d": "M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7", "key": "svg-0" }], ["path", { "d": "M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3", "key": "svg-1" }], ["path", { "d": "M9.7 17l4.6 0", "key": "svg-2" }]];
+var IconBulb = createReactComponent("outline", "bulb", "Bulb", __iconNode14);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconCheck.mjs
-var __iconNode14 = [["path", { "d": "M5 12l5 5l10 -10", "key": "svg-0" }]];
-var IconCheck = createReactComponent("outline", "check", "Check", __iconNode14);
+var __iconNode15 = [["path", { "d": "M5 12l5 5l10 -10", "key": "svg-0" }]];
+var IconCheck = createReactComponent("outline", "check", "Check", __iconNode15);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconChecklist.mjs
-var __iconNode15 = [["path", { "d": "M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8", "key": "svg-0" }], ["path", { "d": "M14 19l2 2l4 -4", "key": "svg-1" }], ["path", { "d": "M9 8h4", "key": "svg-2" }], ["path", { "d": "M9 12h2", "key": "svg-3" }]];
-var IconChecklist = createReactComponent("outline", "checklist", "Checklist", __iconNode15);
+var __iconNode16 = [["path", { "d": "M9.615 20h-2.615a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8", "key": "svg-0" }], ["path", { "d": "M14 19l2 2l4 -4", "key": "svg-1" }], ["path", { "d": "M9 8h4", "key": "svg-2" }], ["path", { "d": "M9 12h2", "key": "svg-3" }]];
+var IconChecklist = createReactComponent("outline", "checklist", "Checklist", __iconNode16);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconChevronDown.mjs
-var __iconNode16 = [["path", { "d": "M6 9l6 6l6 -6", "key": "svg-0" }]];
-var IconChevronDown = createReactComponent("outline", "chevron-down", "ChevronDown", __iconNode16);
+var __iconNode17 = [["path", { "d": "M6 9l6 6l6 -6", "key": "svg-0" }]];
+var IconChevronDown = createReactComponent("outline", "chevron-down", "ChevronDown", __iconNode17);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconChevronRight.mjs
-var __iconNode17 = [["path", { "d": "M9 6l6 6l-6 6", "key": "svg-0" }]];
-var IconChevronRight = createReactComponent("outline", "chevron-right", "ChevronRight", __iconNode17);
+var __iconNode18 = [["path", { "d": "M9 6l6 6l-6 6", "key": "svg-0" }]];
+var IconChevronRight = createReactComponent("outline", "chevron-right", "ChevronRight", __iconNode18);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconCode.mjs
-var __iconNode18 = [["path", { "d": "M7 8l-4 4l4 4", "key": "svg-0" }], ["path", { "d": "M17 8l4 4l-4 4", "key": "svg-1" }], ["path", { "d": "M14 4l-4 16", "key": "svg-2" }]];
-var IconCode = createReactComponent("outline", "code", "Code", __iconNode18);
+var __iconNode19 = [["path", { "d": "M7 8l-4 4l4 4", "key": "svg-0" }], ["path", { "d": "M17 8l4 4l-4 4", "key": "svg-1" }], ["path", { "d": "M14 4l-4 16", "key": "svg-2" }]];
+var IconCode = createReactComponent("outline", "code", "Code", __iconNode19);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconCompass.mjs
-var __iconNode19 = [["path", { "d": "M8 16l2 -6l6 -2l-2 6l-6 2", "key": "svg-0" }], ["path", { "d": "M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "key": "svg-1" }], ["path", { "d": "M12 3l0 2", "key": "svg-2" }], ["path", { "d": "M12 19l0 2", "key": "svg-3" }], ["path", { "d": "M3 12l2 0", "key": "svg-4" }], ["path", { "d": "M19 12l2 0", "key": "svg-5" }]];
-var IconCompass = createReactComponent("outline", "compass", "Compass", __iconNode19);
+var __iconNode20 = [["path", { "d": "M8 16l2 -6l6 -2l-2 6l-6 2", "key": "svg-0" }], ["path", { "d": "M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", "key": "svg-1" }], ["path", { "d": "M12 3l0 2", "key": "svg-2" }], ["path", { "d": "M12 19l0 2", "key": "svg-3" }], ["path", { "d": "M3 12l2 0", "key": "svg-4" }], ["path", { "d": "M19 12l2 0", "key": "svg-5" }]];
+var IconCompass = createReactComponent("outline", "compass", "Compass", __iconNode20);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconCopy.mjs
-var __iconNode20 = [["path", { "d": "M7 7m0 2.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667z", "key": "svg-0" }], ["path", { "d": "M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1", "key": "svg-1" }]];
-var IconCopy = createReactComponent("outline", "copy", "Copy", __iconNode20);
+var __iconNode21 = [["path", { "d": "M7 7m0 2.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667z", "key": "svg-0" }], ["path", { "d": "M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1", "key": "svg-1" }]];
+var IconCopy = createReactComponent("outline", "copy", "Copy", __iconNode21);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconCpu.mjs
-var __iconNode21 = [["path", { "d": "M5 5m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z", "key": "svg-0" }], ["path", { "d": "M9 9h6v6h-6z", "key": "svg-1" }], ["path", { "d": "M3 10h2", "key": "svg-2" }], ["path", { "d": "M3 14h2", "key": "svg-3" }], ["path", { "d": "M10 3v2", "key": "svg-4" }], ["path", { "d": "M14 3v2", "key": "svg-5" }], ["path", { "d": "M21 10h-2", "key": "svg-6" }], ["path", { "d": "M21 14h-2", "key": "svg-7" }], ["path", { "d": "M14 21v-2", "key": "svg-8" }], ["path", { "d": "M10 21v-2", "key": "svg-9" }]];
-var IconCpu = createReactComponent("outline", "cpu", "Cpu", __iconNode21);
+var __iconNode22 = [["path", { "d": "M5 5m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v12a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z", "key": "svg-0" }], ["path", { "d": "M9 9h6v6h-6z", "key": "svg-1" }], ["path", { "d": "M3 10h2", "key": "svg-2" }], ["path", { "d": "M3 14h2", "key": "svg-3" }], ["path", { "d": "M10 3v2", "key": "svg-4" }], ["path", { "d": "M14 3v2", "key": "svg-5" }], ["path", { "d": "M21 10h-2", "key": "svg-6" }], ["path", { "d": "M21 14h-2", "key": "svg-7" }], ["path", { "d": "M14 21v-2", "key": "svg-8" }], ["path", { "d": "M10 21v-2", "key": "svg-9" }]];
+var IconCpu = createReactComponent("outline", "cpu", "Cpu", __iconNode22);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconDots.mjs
-var __iconNode22 = [["path", { "d": "M5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-0" }], ["path", { "d": "M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-1" }], ["path", { "d": "M19 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-2" }]];
-var IconDots = createReactComponent("outline", "dots", "Dots", __iconNode22);
+var __iconNode23 = [["path", { "d": "M5 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-0" }], ["path", { "d": "M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-1" }], ["path", { "d": "M19 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-2" }]];
+var IconDots = createReactComponent("outline", "dots", "Dots", __iconNode23);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconDownload.mjs
-var __iconNode23 = [["path", { "d": "M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2", "key": "svg-0" }], ["path", { "d": "M7 11l5 5l5 -5", "key": "svg-1" }], ["path", { "d": "M12 4l0 12", "key": "svg-2" }]];
-var IconDownload = createReactComponent("outline", "download", "Download", __iconNode23);
+var __iconNode24 = [["path", { "d": "M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2", "key": "svg-0" }], ["path", { "d": "M7 11l5 5l5 -5", "key": "svg-1" }], ["path", { "d": "M12 4l0 12", "key": "svg-2" }]];
+var IconDownload = createReactComponent("outline", "download", "Download", __iconNode24);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconExternalLink.mjs
-var __iconNode24 = [["path", { "d": "M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6", "key": "svg-0" }], ["path", { "d": "M11 13l9 -9", "key": "svg-1" }], ["path", { "d": "M15 4h5v5", "key": "svg-2" }]];
-var IconExternalLink = createReactComponent("outline", "external-link", "ExternalLink", __iconNode24);
+var __iconNode25 = [["path", { "d": "M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6", "key": "svg-0" }], ["path", { "d": "M11 13l9 -9", "key": "svg-1" }], ["path", { "d": "M15 4h5v5", "key": "svg-2" }]];
+var IconExternalLink = createReactComponent("outline", "external-link", "ExternalLink", __iconNode25);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconFileDescription.mjs
-var __iconNode25 = [["path", { "d": "M14 3v4a1 1 0 0 0 1 1h4", "key": "svg-0" }], ["path", { "d": "M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z", "key": "svg-1" }], ["path", { "d": "M9 17h6", "key": "svg-2" }], ["path", { "d": "M9 13h6", "key": "svg-3" }]];
-var IconFileDescription = createReactComponent("outline", "file-description", "FileDescription", __iconNode25);
+var __iconNode26 = [["path", { "d": "M14 3v4a1 1 0 0 0 1 1h4", "key": "svg-0" }], ["path", { "d": "M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z", "key": "svg-1" }], ["path", { "d": "M9 17h6", "key": "svg-2" }], ["path", { "d": "M9 13h6", "key": "svg-3" }]];
+var IconFileDescription = createReactComponent("outline", "file-description", "FileDescription", __iconNode26);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconFileDiff.mjs
-var __iconNode26 = [["path", { "d": "M14 3v4a1 1 0 0 0 1 1h4", "key": "svg-0" }], ["path", { "d": "M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z", "key": "svg-1" }], ["path", { "d": "M12 10l0 4", "key": "svg-2" }], ["path", { "d": "M10 12l4 0", "key": "svg-3" }], ["path", { "d": "M10 17l4 0", "key": "svg-4" }]];
-var IconFileDiff = createReactComponent("outline", "file-diff", "FileDiff", __iconNode26);
+var __iconNode27 = [["path", { "d": "M14 3v4a1 1 0 0 0 1 1h4", "key": "svg-0" }], ["path", { "d": "M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z", "key": "svg-1" }], ["path", { "d": "M12 10l0 4", "key": "svg-2" }], ["path", { "d": "M10 12l4 0", "key": "svg-3" }], ["path", { "d": "M10 17l4 0", "key": "svg-4" }]];
+var IconFileDiff = createReactComponent("outline", "file-diff", "FileDiff", __iconNode27);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconFileText.mjs
-var __iconNode27 = [["path", { "d": "M14 3v4a1 1 0 0 0 1 1h4", "key": "svg-0" }], ["path", { "d": "M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z", "key": "svg-1" }], ["path", { "d": "M9 9l1 0", "key": "svg-2" }], ["path", { "d": "M9 13l6 0", "key": "svg-3" }], ["path", { "d": "M9 17l6 0", "key": "svg-4" }]];
-var IconFileText = createReactComponent("outline", "file-text", "FileText", __iconNode27);
+var __iconNode28 = [["path", { "d": "M14 3v4a1 1 0 0 0 1 1h4", "key": "svg-0" }], ["path", { "d": "M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2z", "key": "svg-1" }], ["path", { "d": "M9 9l1 0", "key": "svg-2" }], ["path", { "d": "M9 13l6 0", "key": "svg-3" }], ["path", { "d": "M9 17l6 0", "key": "svg-4" }]];
+var IconFileText = createReactComponent("outline", "file-text", "FileText", __iconNode28);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconFiles.mjs
-var __iconNode28 = [["path", { "d": "M15 3v4a1 1 0 0 0 1 1h4", "key": "svg-0" }], ["path", { "d": "M18 17h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h4l5 5v7a2 2 0 0 1 -2 2z", "key": "svg-1" }], ["path", { "d": "M16 17v2a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h2", "key": "svg-2" }]];
-var IconFiles = createReactComponent("outline", "files", "Files", __iconNode28);
+var __iconNode29 = [["path", { "d": "M15 3v4a1 1 0 0 0 1 1h4", "key": "svg-0" }], ["path", { "d": "M18 17h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h4l5 5v7a2 2 0 0 1 -2 2z", "key": "svg-1" }], ["path", { "d": "M16 17v2a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h2", "key": "svg-2" }]];
+var IconFiles = createReactComponent("outline", "files", "Files", __iconNode29);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconFlag.mjs
-var __iconNode29 = [["path", { "d": "M5 5a5 5 0 0 1 7 0a5 5 0 0 0 7 0v9a5 5 0 0 1 -7 0a5 5 0 0 0 -7 0v-9z", "key": "svg-0" }], ["path", { "d": "M5 21v-7", "key": "svg-1" }]];
-var IconFlag = createReactComponent("outline", "flag", "Flag", __iconNode29);
+var __iconNode30 = [["path", { "d": "M5 5a5 5 0 0 1 7 0a5 5 0 0 0 7 0v9a5 5 0 0 1 -7 0a5 5 0 0 0 -7 0v-9z", "key": "svg-0" }], ["path", { "d": "M5 21v-7", "key": "svg-1" }]];
+var IconFlag = createReactComponent("outline", "flag", "Flag", __iconNode30);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconFolderCode.mjs
-var __iconNode30 = [["path", { "d": "M11 19h-6a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v4", "key": "svg-0" }], ["path", { "d": "M20 21l2 -2l-2 -2", "key": "svg-1" }], ["path", { "d": "M17 17l-2 2l2 2", "key": "svg-2" }]];
-var IconFolderCode = createReactComponent("outline", "folder-code", "FolderCode", __iconNode30);
+var __iconNode31 = [["path", { "d": "M11 19h-6a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v4", "key": "svg-0" }], ["path", { "d": "M20 21l2 -2l-2 -2", "key": "svg-1" }], ["path", { "d": "M17 17l-2 2l2 2", "key": "svg-2" }]];
+var IconFolderCode = createReactComponent("outline", "folder-code", "FolderCode", __iconNode31);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconFolderSearch.mjs
-var __iconNode31 = [["path", { "d": "M11 19h-6a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v2.5", "key": "svg-0" }], ["path", { "d": "M18 18m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", "key": "svg-1" }], ["path", { "d": "M20.2 20.2l1.8 1.8", "key": "svg-2" }]];
-var IconFolderSearch = createReactComponent("outline", "folder-search", "FolderSearch", __iconNode31);
+var __iconNode32 = [["path", { "d": "M11 19h-6a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v2.5", "key": "svg-0" }], ["path", { "d": "M18 18m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", "key": "svg-1" }], ["path", { "d": "M20.2 20.2l1.8 1.8", "key": "svg-2" }]];
+var IconFolderSearch = createReactComponent("outline", "folder-search", "FolderSearch", __iconNode32);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconFolder.mjs
-var __iconNode32 = [["path", { "d": "M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2", "key": "svg-0" }]];
-var IconFolder = createReactComponent("outline", "folder", "Folder", __iconNode32);
+var __iconNode33 = [["path", { "d": "M5 4h4l3 3h7a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2", "key": "svg-0" }]];
+var IconFolder = createReactComponent("outline", "folder", "Folder", __iconNode33);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconHelpCircle.mjs
-var __iconNode33 = [["path", { "d": "M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0", "key": "svg-0" }], ["path", { "d": "M12 16v.01", "key": "svg-1" }], ["path", { "d": "M12 13a2 2 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483", "key": "svg-2" }]];
-var IconHelpCircle = createReactComponent("outline", "help-circle", "HelpCircle", __iconNode33);
+var __iconNode34 = [["path", { "d": "M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0", "key": "svg-0" }], ["path", { "d": "M12 16v.01", "key": "svg-1" }], ["path", { "d": "M12 13a2 2 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483", "key": "svg-2" }]];
+var IconHelpCircle = createReactComponent("outline", "help-circle", "HelpCircle", __iconNode34);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconHome.mjs
-var __iconNode34 = [["path", { "d": "M5 12l-2 0l9 -9l9 9l-2 0", "key": "svg-0" }], ["path", { "d": "M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7", "key": "svg-1" }], ["path", { "d": "M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6", "key": "svg-2" }]];
-var IconHome = createReactComponent("outline", "home", "Home", __iconNode34);
+var __iconNode35 = [["path", { "d": "M5 12l-2 0l9 -9l9 9l-2 0", "key": "svg-0" }], ["path", { "d": "M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7", "key": "svg-1" }], ["path", { "d": "M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6", "key": "svg-2" }]];
+var IconHome = createReactComponent("outline", "home", "Home", __iconNode35);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconLayoutSidebarLeftCollapse.mjs
-var __iconNode35 = [["path", { "d": "M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z", "key": "svg-0" }], ["path", { "d": "M9 4v16", "key": "svg-1" }], ["path", { "d": "M15 10l-2 2l2 2", "key": "svg-2" }]];
-var IconLayoutSidebarLeftCollapse = createReactComponent("outline", "layout-sidebar-left-collapse", "LayoutSidebarLeftCollapse", __iconNode35);
+var __iconNode36 = [["path", { "d": "M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z", "key": "svg-0" }], ["path", { "d": "M9 4v16", "key": "svg-1" }], ["path", { "d": "M15 10l-2 2l2 2", "key": "svg-2" }]];
+var IconLayoutSidebarLeftCollapse = createReactComponent("outline", "layout-sidebar-left-collapse", "LayoutSidebarLeftCollapse", __iconNode36);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconLayoutSidebarLeftExpand.mjs
-var __iconNode36 = [["path", { "d": "M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z", "key": "svg-0" }], ["path", { "d": "M9 4v16", "key": "svg-1" }], ["path", { "d": "M14 10l2 2l-2 2", "key": "svg-2" }]];
-var IconLayoutSidebarLeftExpand = createReactComponent("outline", "layout-sidebar-left-expand", "LayoutSidebarLeftExpand", __iconNode36);
+var __iconNode37 = [["path", { "d": "M4 4m0 2a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2z", "key": "svg-0" }], ["path", { "d": "M9 4v16", "key": "svg-1" }], ["path", { "d": "M14 10l2 2l-2 2", "key": "svg-2" }]];
+var IconLayoutSidebarLeftExpand = createReactComponent("outline", "layout-sidebar-left-expand", "LayoutSidebarLeftExpand", __iconNode37);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconLock.mjs
-var __iconNode37 = [["path", { "d": "M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6z", "key": "svg-0" }], ["path", { "d": "M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", "key": "svg-1" }], ["path", { "d": "M8 11v-4a4 4 0 1 1 8 0v4", "key": "svg-2" }]];
-var IconLock = createReactComponent("outline", "lock", "Lock", __iconNode37);
+var __iconNode38 = [["path", { "d": "M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6z", "key": "svg-0" }], ["path", { "d": "M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", "key": "svg-1" }], ["path", { "d": "M8 11v-4a4 4 0 1 1 8 0v4", "key": "svg-2" }]];
+var IconLock = createReactComponent("outline", "lock", "Lock", __iconNode38);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconMessageCircle.mjs
-var __iconNode38 = [["path", { "d": "M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1", "key": "svg-0" }]];
-var IconMessageCircle = createReactComponent("outline", "message-circle", "MessageCircle", __iconNode38);
+var __iconNode39 = [["path", { "d": "M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1", "key": "svg-0" }]];
+var IconMessageCircle = createReactComponent("outline", "message-circle", "MessageCircle", __iconNode39);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconMessageQuestion.mjs
-var __iconNode39 = [["path", { "d": "M8 9h8", "key": "svg-0" }], ["path", { "d": "M8 13h6", "key": "svg-1" }], ["path", { "d": "M14 18h-1l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4.5", "key": "svg-2" }], ["path", { "d": "M19 22v.01", "key": "svg-3" }], ["path", { "d": "M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483", "key": "svg-4" }]];
-var IconMessageQuestion = createReactComponent("outline", "message-question", "MessageQuestion", __iconNode39);
+var __iconNode40 = [["path", { "d": "M8 9h8", "key": "svg-0" }], ["path", { "d": "M8 13h6", "key": "svg-1" }], ["path", { "d": "M14 18h-1l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4.5", "key": "svg-2" }], ["path", { "d": "M19 22v.01", "key": "svg-3" }], ["path", { "d": "M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483", "key": "svg-4" }]];
+var IconMessageQuestion = createReactComponent("outline", "message-question", "MessageQuestion", __iconNode40);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconPackage.mjs
-var __iconNode40 = [["path", { "d": "M12 3l8 4.5l0 9l-8 4.5l-8 -4.5l0 -9l8 -4.5", "key": "svg-0" }], ["path", { "d": "M12 12l8 -4.5", "key": "svg-1" }], ["path", { "d": "M12 12l0 9", "key": "svg-2" }], ["path", { "d": "M12 12l-8 -4.5", "key": "svg-3" }], ["path", { "d": "M16 5.25l-8 4.5", "key": "svg-4" }]];
-var IconPackage = createReactComponent("outline", "package", "Package", __iconNode40);
+var __iconNode41 = [["path", { "d": "M12 3l8 4.5l0 9l-8 4.5l-8 -4.5l0 -9l8 -4.5", "key": "svg-0" }], ["path", { "d": "M12 12l8 -4.5", "key": "svg-1" }], ["path", { "d": "M12 12l0 9", "key": "svg-2" }], ["path", { "d": "M12 12l-8 -4.5", "key": "svg-3" }], ["path", { "d": "M16 5.25l-8 4.5", "key": "svg-4" }]];
+var IconPackage = createReactComponent("outline", "package", "Package", __iconNode41);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconPaperclip.mjs
-var __iconNode41 = [["path", { "d": "M15 7l-6.5 6.5a1.5 1.5 0 0 0 3 3l6.5 -6.5a3 3 0 0 0 -6 -6l-6.5 6.5a4.5 4.5 0 0 0 9 9l6.5 -6.5", "key": "svg-0" }]];
-var IconPaperclip = createReactComponent("outline", "paperclip", "Paperclip", __iconNode41);
+var __iconNode42 = [["path", { "d": "M15 7l-6.5 6.5a1.5 1.5 0 0 0 3 3l6.5 -6.5a3 3 0 0 0 -6 -6l-6.5 6.5a4.5 4.5 0 0 0 9 9l6.5 -6.5", "key": "svg-0" }]];
+var IconPaperclip = createReactComponent("outline", "paperclip", "Paperclip", __iconNode42);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconPencil.mjs
-var __iconNode42 = [["path", { "d": "M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4", "key": "svg-0" }], ["path", { "d": "M13.5 6.5l4 4", "key": "svg-1" }]];
-var IconPencil = createReactComponent("outline", "pencil", "Pencil", __iconNode42);
+var __iconNode43 = [["path", { "d": "M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4", "key": "svg-0" }], ["path", { "d": "M13.5 6.5l4 4", "key": "svg-1" }]];
+var IconPencil = createReactComponent("outline", "pencil", "Pencil", __iconNode43);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconPlayerPlay.mjs
-var __iconNode43 = [["path", { "d": "M7 4v16l13 -8z", "key": "svg-0" }]];
-var IconPlayerPlay = createReactComponent("outline", "player-play", "PlayerPlay", __iconNode43);
+var __iconNode44 = [["path", { "d": "M7 4v16l13 -8z", "key": "svg-0" }]];
+var IconPlayerPlay = createReactComponent("outline", "player-play", "PlayerPlay", __iconNode44);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconPlayerStop.mjs
-var __iconNode44 = [["path", { "d": "M5 5m0 2a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2z", "key": "svg-0" }]];
-var IconPlayerStop = createReactComponent("outline", "player-stop", "PlayerStop", __iconNode44);
+var __iconNode45 = [["path", { "d": "M5 5m0 2a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2z", "key": "svg-0" }]];
+var IconPlayerStop = createReactComponent("outline", "player-stop", "PlayerStop", __iconNode45);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconPlus.mjs
-var __iconNode45 = [["path", { "d": "M12 5l0 14", "key": "svg-0" }], ["path", { "d": "M5 12l14 0", "key": "svg-1" }]];
-var IconPlus = createReactComponent("outline", "plus", "Plus", __iconNode45);
+var __iconNode46 = [["path", { "d": "M12 5l0 14", "key": "svg-0" }], ["path", { "d": "M5 12l14 0", "key": "svg-1" }]];
+var IconPlus = createReactComponent("outline", "plus", "Plus", __iconNode46);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconRefresh.mjs
-var __iconNode46 = [["path", { "d": "M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4", "key": "svg-0" }], ["path", { "d": "M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4", "key": "svg-1" }]];
-var IconRefresh = createReactComponent("outline", "refresh", "Refresh", __iconNode46);
+var __iconNode47 = [["path", { "d": "M20 11a8.1 8.1 0 0 0 -15.5 -2m-.5 -4v4h4", "key": "svg-0" }], ["path", { "d": "M4 13a8.1 8.1 0 0 0 15.5 2m.5 4v-4h-4", "key": "svg-1" }]];
+var IconRefresh = createReactComponent("outline", "refresh", "Refresh", __iconNode47);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconRoute.mjs
-var __iconNode47 = [["path", { "d": "M3 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", "key": "svg-0" }], ["path", { "d": "M19 7a2 2 0 1 0 0 -4a2 2 0 0 0 0 4z", "key": "svg-1" }], ["path", { "d": "M11 19h5.5a3.5 3.5 0 0 0 0 -7h-8a3.5 3.5 0 0 1 0 -7h4.5", "key": "svg-2" }]];
-var IconRoute = createReactComponent("outline", "route", "Route", __iconNode47);
+var __iconNode48 = [["path", { "d": "M3 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", "key": "svg-0" }], ["path", { "d": "M19 7a2 2 0 1 0 0 -4a2 2 0 0 0 0 4z", "key": "svg-1" }], ["path", { "d": "M11 19h5.5a3.5 3.5 0 0 0 0 -7h-8a3.5 3.5 0 0 1 0 -7h4.5", "key": "svg-2" }]];
+var IconRoute = createReactComponent("outline", "route", "Route", __iconNode48);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconSearch.mjs
-var __iconNode48 = [["path", { "d": "M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0", "key": "svg-0" }], ["path", { "d": "M21 21l-6 -6", "key": "svg-1" }]];
-var IconSearch = createReactComponent("outline", "search", "Search", __iconNode48);
+var __iconNode49 = [["path", { "d": "M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0", "key": "svg-0" }], ["path", { "d": "M21 21l-6 -6", "key": "svg-1" }]];
+var IconSearch = createReactComponent("outline", "search", "Search", __iconNode49);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconSelector.mjs
-var __iconNode49 = [["path", { "d": "M8 9l4 -4l4 4", "key": "svg-0" }], ["path", { "d": "M16 15l-4 4l-4 -4", "key": "svg-1" }]];
-var IconSelector = createReactComponent("outline", "selector", "Selector", __iconNode49);
+var __iconNode50 = [["path", { "d": "M8 9l4 -4l4 4", "key": "svg-0" }], ["path", { "d": "M16 15l-4 4l-4 -4", "key": "svg-1" }]];
+var IconSelector = createReactComponent("outline", "selector", "Selector", __iconNode50);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconSend.mjs
-var __iconNode50 = [["path", { "d": "M10 14l11 -11", "key": "svg-0" }], ["path", { "d": "M21 3l-6.5 18a.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5", "key": "svg-1" }]];
-var IconSend = createReactComponent("outline", "send", "Send", __iconNode50);
+var __iconNode51 = [["path", { "d": "M10 14l11 -11", "key": "svg-0" }], ["path", { "d": "M21 3l-6.5 18a.55 .55 0 0 1 -1 0l-3.5 -7l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5", "key": "svg-1" }]];
+var IconSend = createReactComponent("outline", "send", "Send", __iconNode51);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconShieldCheck.mjs
-var __iconNode51 = [["path", { "d": "M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06", "key": "svg-0" }], ["path", { "d": "M15 19l2 2l4 -4", "key": "svg-1" }]];
-var IconShieldCheck = createReactComponent("outline", "shield-check", "ShieldCheck", __iconNode51);
+var __iconNode52 = [["path", { "d": "M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06", "key": "svg-0" }], ["path", { "d": "M15 19l2 2l4 -4", "key": "svg-1" }]];
+var IconShieldCheck = createReactComponent("outline", "shield-check", "ShieldCheck", __iconNode52);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconSparkles.mjs
-var __iconNode52 = [["path", { "d": "M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6z", "key": "svg-0" }]];
-var IconSparkles = createReactComponent("outline", "sparkles", "Sparkles", __iconNode52);
+var __iconNode53 = [["path", { "d": "M16 18a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm0 -12a2 2 0 0 1 2 2a2 2 0 0 1 2 -2a2 2 0 0 1 -2 -2a2 2 0 0 1 -2 2zm-7 12a6 6 0 0 1 6 -6a6 6 0 0 1 -6 -6a6 6 0 0 1 -6 6a6 6 0 0 1 6 6z", "key": "svg-0" }]];
+var IconSparkles = createReactComponent("outline", "sparkles", "Sparkles", __iconNode53);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconStack2.mjs
-var __iconNode53 = [["path", { "d": "M12 4l-8 4l8 4l8 -4l-8 -4", "key": "svg-0" }], ["path", { "d": "M4 12l8 4l8 -4", "key": "svg-1" }], ["path", { "d": "M4 16l8 4l8 -4", "key": "svg-2" }]];
-var IconStack2 = createReactComponent("outline", "stack-2", "Stack2", __iconNode53);
+var __iconNode54 = [["path", { "d": "M12 4l-8 4l8 4l8 -4l-8 -4", "key": "svg-0" }], ["path", { "d": "M4 12l8 4l8 -4", "key": "svg-1" }], ["path", { "d": "M4 16l8 4l8 -4", "key": "svg-2" }]];
+var IconStack2 = createReactComponent("outline", "stack-2", "Stack2", __iconNode54);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconTimeline.mjs
-var __iconNode54 = [["path", { "d": "M4 16l6 -7l5 5l5 -6", "key": "svg-0" }], ["path", { "d": "M15 14m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-1" }], ["path", { "d": "M10 9m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-2" }], ["path", { "d": "M4 16m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-3" }], ["path", { "d": "M20 8m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-4" }]];
-var IconTimeline = createReactComponent("outline", "timeline", "Timeline", __iconNode54);
+var __iconNode55 = [["path", { "d": "M4 16l6 -7l5 5l5 -6", "key": "svg-0" }], ["path", { "d": "M15 14m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-1" }], ["path", { "d": "M10 9m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-2" }], ["path", { "d": "M4 16m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-3" }], ["path", { "d": "M20 8m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", "key": "svg-4" }]];
+var IconTimeline = createReactComponent("outline", "timeline", "Timeline", __iconNode55);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconTool.mjs
-var __iconNode55 = [["path", { "d": "M7 10h3v-3l-3.5 -3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1 -3 3l-6 -6a6 6 0 0 1 -8 -8l3.5 3.5", "key": "svg-0" }]];
-var IconTool = createReactComponent("outline", "tool", "Tool", __iconNode55);
+var __iconNode56 = [["path", { "d": "M7 10h3v-3l-3.5 -3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1 -3 3l-6 -6a6 6 0 0 1 -8 -8l3.5 3.5", "key": "svg-0" }]];
+var IconTool = createReactComponent("outline", "tool", "Tool", __iconNode56);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconTrash.mjs
-var __iconNode56 = [["path", { "d": "M4 7l16 0", "key": "svg-0" }], ["path", { "d": "M10 11l0 6", "key": "svg-1" }], ["path", { "d": "M14 11l0 6", "key": "svg-2" }], ["path", { "d": "M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12", "key": "svg-3" }], ["path", { "d": "M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3", "key": "svg-4" }]];
-var IconTrash = createReactComponent("outline", "trash", "Trash", __iconNode56);
+var __iconNode57 = [["path", { "d": "M4 7l16 0", "key": "svg-0" }], ["path", { "d": "M10 11l0 6", "key": "svg-1" }], ["path", { "d": "M14 11l0 6", "key": "svg-2" }], ["path", { "d": "M5 7l1 12a2 2 0 0 0 2 2h8a2 2 0 0 0 2 -2l1 -12", "key": "svg-3" }], ["path", { "d": "M9 7v-3a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v3", "key": "svg-4" }]];
+var IconTrash = createReactComponent("outline", "trash", "Trash", __iconNode57);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconUpload.mjs
-var __iconNode57 = [["path", { "d": "M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2", "key": "svg-0" }], ["path", { "d": "M7 9l5 -5l5 5", "key": "svg-1" }], ["path", { "d": "M12 4l0 12", "key": "svg-2" }]];
-var IconUpload = createReactComponent("outline", "upload", "Upload", __iconNode57);
+var __iconNode58 = [["path", { "d": "M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2", "key": "svg-0" }], ["path", { "d": "M7 9l5 -5l5 5", "key": "svg-1" }], ["path", { "d": "M12 4l0 12", "key": "svg-2" }]];
+var IconUpload = createReactComponent("outline", "upload", "Upload", __iconNode58);
 
 // node_modules/.pnpm/@tabler+icons-react@3.34.1_react@19.3.1/node_modules/@tabler/icons-react/dist/esm/icons/IconX.mjs
-var __iconNode58 = [["path", { "d": "M18 6l-12 12", "key": "svg-0" }], ["path", { "d": "M6 6l12 12", "key": "svg-1" }]];
-var IconX = createReactComponent("outline", "x", "X", __iconNode58);
+var __iconNode59 = [["path", { "d": "M18 6l-12 12", "key": "svg-0" }], ["path", { "d": "M6 6l12 12", "key": "svg-1" }]];
+var IconX = createReactComponent("outline", "x", "X", __iconNode59);
 
 // src/client/api.js
 var API_BASE = "harness-blueprint/api";
@@ -1996,6 +2000,110 @@ function DeleteTaskDialog({
   );
 }
 
+// src/client/components/UpdateDialog.jsx
+var import_react8 = __toESM(require("react"), 1);
+async function copyToClipboard(text3) {
+  try {
+    if (navigator?.clipboard?.writeText) {
+      await navigator.clipboard.writeText(text3);
+      return true;
+    }
+  } catch {
+  }
+  try {
+    const ta = document.createElement("textarea");
+    ta.value = text3;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "absolute";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    const ok = document.execCommand("copy");
+    ta.remove();
+    return ok;
+  } catch {
+    return false;
+  }
+}
+function UpdateDialog({
+  info,
+  checking = false,
+  onRecheck,
+  onDismissVersion,
+  onClose,
+  onNotify
+}) {
+  const [copiedKey, setCopiedKey] = (0, import_react8.useState)("");
+  if (!info) return null;
+  const copy = async (key, value, label) => {
+    const ok = await copyToClipboard(value);
+    if (ok) {
+      setCopiedKey(key);
+      onNotify?.(`\u5DF2\u590D\u5236${label}`);
+      setTimeout(() => setCopiedKey((cur) => cur === key ? "" : cur), 2e3);
+    } else {
+      onNotify?.("\u590D\u5236\u5931\u8D25\uFF0C\u8BF7\u624B\u52A8\u9009\u4E2D\u590D\u5236\u3002", true);
+    }
+  };
+  return /* @__PURE__ */ import_react8.default.createElement(
+    PanelDialog,
+    {
+      title: info.hasUpdate ? `\u53D1\u73B0\u65B0\u7248\u672C v${info.latestVersion}` : "\u5F53\u524D\u5DF2\u662F\u6700\u65B0\u7248\u672C",
+      subtitle: info.hasUpdate ? "\u7C98\u8D34\u4E0B\u65B9\u5730\u5740\u5230 DeepSeek Harness \u5373\u53EF\u4E00\u952E\u5347\u7EA7\uFF0C\u5386\u53F2\u84DD\u56FE\u4E0D\u4F1A\u4E22\u5931" : `\u5F53\u524D\u7248\u672C v${info.currentVersion}`,
+      onClose,
+      className: "hb-manage-dialog hb-update-dialog"
+    },
+    /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-update-body" }, /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-update-ver-row" }, /* @__PURE__ */ import_react8.default.createElement("span", { className: "hb-update-ver-pill" }, "\u5F53\u524D v", info.currentVersion), /* @__PURE__ */ import_react8.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon hb-update-ver-arrow" }), /* @__PURE__ */ import_react8.default.createElement("span", { className: `hb-update-ver-pill${info.hasUpdate ? " is-new" : ""}` }, "\u6700\u65B0 v", info.latestVersion || info.currentVersion), info.releaseUrl && /* @__PURE__ */ import_react8.default.createElement(
+      "a",
+      {
+        className: "hb-update-link",
+        href: info.releaseUrl,
+        target: "_blank",
+        rel: "noreferrer"
+      },
+      /* @__PURE__ */ import_react8.default.createElement("span", null, "\u66F4\u65B0\u8BF4\u660E"),
+      /* @__PURE__ */ import_react8.default.createElement(IconExternalLink, { size: 13, stroke: 1.75, className: "hb-icon" })
+    )), info.releaseNotes && /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-update-notes", "aria-label": "\u672C\u7248\u66F4\u65B0\u5185\u5BB9" }, info.releaseNotes), info.hasUpdate && info.installSpec && /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-update-section" }, /* @__PURE__ */ import_react8.default.createElement("strong", null, "\u65B9\u5F0F\u4E00\uFF1ADSH \u754C\u9762\u4E00\u952E\u5347\u7EA7\uFF08\u63A8\u8350\uFF09"), /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-update-copy-box" }, /* @__PURE__ */ import_react8.default.createElement("code", null, info.installSpec), /* @__PURE__ */ import_react8.default.createElement(
+      "button",
+      {
+        type: "button",
+        className: "hb-btn hb-btn-primary hb-btn-sm",
+        onClick: () => copy("spec", info.installSpec, "\u66F4\u65B0\u5730\u5740")
+      },
+      copiedKey === "spec" ? /* @__PURE__ */ import_react8.default.createElement(import_react8.default.Fragment, null, /* @__PURE__ */ import_react8.default.createElement(IconCheck, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u5DF2\u590D\u5236") : /* @__PURE__ */ import_react8.default.createElement(import_react8.default.Fragment, null, /* @__PURE__ */ import_react8.default.createElement(IconCopy, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u590D\u5236\u5730\u5740")
+    )), /* @__PURE__ */ import_react8.default.createElement("ol", { className: "hb-update-steps" }, /* @__PURE__ */ import_react8.default.createElement("li", null, "\u6253\u5F00 DeepSeek Harness \u5DE6\u4FA7 ", /* @__PURE__ */ import_react8.default.createElement("strong", null, "\u300C\u63D2\u4EF6\u300D"), " \u2192 \u70B9\u51FB\u53F3\u4E0A\u89D2 ", /* @__PURE__ */ import_react8.default.createElement("strong", null, "\u300C+ \u6DFB\u52A0\u63D2\u4EF6\u300D")), /* @__PURE__ */ import_react8.default.createElement("li", null, "\u628A\u4E0A\u65B9\u5730\u5740\u7C98\u8D34\u5230\u5F39\u7A97", /* @__PURE__ */ import_react8.default.createElement("strong", null, "\u6700\u4E0A\u9762\u7684\u5927\u8F93\u5165\u6846"), "\uFF08\u300C\u5B89\u88C5\u6E90\u300D\u4FDD\u6301\u9ED8\u8BA4\uFF0C\u4E0D\u8981\u586B\u5230\u81EA\u5B9A\u4E49\u5730\u5740\u91CC\uFF09"), /* @__PURE__ */ import_react8.default.createElement("li", null, "\u5B89\u88C5\u5B8C\u6210\u540E\u6309 ", /* @__PURE__ */ import_react8.default.createElement("strong", null, "\u2318Q"), " \u5F7B\u5E95\u9000\u51FA\u5E76\u91CD\u65B0\u6253\u5F00 DeepSeek Harness \u5373\u53EF\u751F\u6548"))), info.hasUpdate && info.cliCommand && /* @__PURE__ */ import_react8.default.createElement("details", { className: "hb-update-cli" }, /* @__PURE__ */ import_react8.default.createElement("summary", null, "\u65B9\u5F0F\u4E8C\uFF1A\u4F7F\u7528\u7EC8\u7AEF\u547D\u4EE4\u4E00\u952E\u66F4\u65B0\uFF08macOS\uFF09"), /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-update-copy-box" }, /* @__PURE__ */ import_react8.default.createElement("code", null, info.cliCommand), /* @__PURE__ */ import_react8.default.createElement(
+      "button",
+      {
+        type: "button",
+        className: "hb-btn hb-btn-sm",
+        onClick: () => copy("cli", info.cliCommand, "\u66F4\u65B0\u547D\u4EE4")
+      },
+      copiedKey === "cli" ? /* @__PURE__ */ import_react8.default.createElement(import_react8.default.Fragment, null, /* @__PURE__ */ import_react8.default.createElement(IconCheck, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u5DF2\u590D\u5236") : /* @__PURE__ */ import_react8.default.createElement(import_react8.default.Fragment, null, /* @__PURE__ */ import_react8.default.createElement(IconCopy, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u590D\u5236")
+    ))), /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-update-foot" }, /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-update-foot-left" }, /* @__PURE__ */ import_react8.default.createElement(
+      "button",
+      {
+        type: "button",
+        className: "hb-btn hb-btn-ghost hb-btn-sm",
+        disabled: checking,
+        onClick: onRecheck
+      },
+      /* @__PURE__ */ import_react8.default.createElement(IconRefresh, { size: 14, stroke: 1.75, className: "hb-icon" }),
+      checking ? "\u68C0\u67E5\u4E2D\u2026" : "\u91CD\u65B0\u68C0\u67E5"
+    ), info.hasUpdate && onDismissVersion && /* @__PURE__ */ import_react8.default.createElement(
+      "button",
+      {
+        type: "button",
+        className: "hb-btn hb-btn-ghost hb-btn-sm",
+        onClick: () => {
+          onDismissVersion(info.latestVersion);
+          onClose?.();
+        }
+      },
+      "\u5FFD\u7565\u6B64\u7248\u672C"
+    )), /* @__PURE__ */ import_react8.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: onClose }, "\u5173\u95ED")))
+  );
+}
+
 // src/client/onboarding.js
 var PREFIX = "hb_onboarding_v1";
 function onboardingStorageKey(scopeKey = "local") {
@@ -2031,18 +2139,18 @@ function markOnboardingSeen(storage, scopeKey = "local") {
 }
 
 // src/client/views/CreateView.jsx
-var import_react10 = __toESM(require("react"), 1);
+var import_react11 = __toESM(require("react"), 1);
 
 // src/client/components/IntakeChat.jsx
-var import_react9 = __toESM(require("react"), 1);
+var import_react10 = __toESM(require("react"), 1);
 
 // src/client/components/ChatComposer.jsx
-var import_react8 = __toESM(require("react"), 1);
+var import_react9 = __toESM(require("react"), 1);
 function resize(field) {
   field.style.height = "auto";
   field.style.height = `${field.scrollHeight}px`;
 }
-var ChatComposer = (0, import_react8.forwardRef)(function ChatComposer2({
+var ChatComposer = (0, import_react9.forwardRef)(function ChatComposer2({
   value,
   onChange,
   onSend,
@@ -2051,19 +2159,19 @@ var ChatComposer = (0, import_react8.forwardRef)(function ChatComposer2({
   sending = false,
   disabled = false
 }, ref) {
-  const fieldRef = (0, import_react8.useRef)(null);
-  const hintId = (0, import_react8.useId)();
-  const [fillCount, setFillCount] = (0, import_react8.useState)(0);
+  const fieldRef = (0, import_react9.useRef)(null);
+  const hintId = (0, import_react9.useId)();
+  const [fillCount, setFillCount] = (0, import_react9.useState)(0);
   const locked = disabled || sending;
   const canSend = !locked && Boolean(value.trim());
-  (0, import_react8.useImperativeHandle)(ref, () => ({
+  (0, import_react9.useImperativeHandle)(ref, () => ({
     focus: () => fieldRef.current?.focus(),
     focusAfterFill: () => setFillCount((count) => count + 1)
   }), []);
-  (0, import_react8.useLayoutEffect)(() => {
+  (0, import_react9.useLayoutEffect)(() => {
     resize(fieldRef.current);
   }, [value]);
-  (0, import_react8.useLayoutEffect)(() => {
+  (0, import_react9.useLayoutEffect)(() => {
     if (typeof ResizeObserver !== "function") return;
     const field = fieldRef.current;
     let width = field.clientWidth;
@@ -2075,7 +2183,7 @@ var ChatComposer = (0, import_react8.forwardRef)(function ChatComposer2({
     observer.observe(field);
     return () => observer.disconnect();
   }, []);
-  (0, import_react8.useLayoutEffect)(() => {
+  (0, import_react9.useLayoutEffect)(() => {
     if (!fillCount) return;
     const field = fieldRef.current;
     field.focus();
@@ -2095,7 +2203,7 @@ var ChatComposer = (0, import_react8.forwardRef)(function ChatComposer2({
       if (canSend && !e.repeat) onSend(value);
     }
   }
-  return /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-v2-composer-dock" }, /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-v2-chat-composer", "aria-busy": sending }, /* @__PURE__ */ import_react8.default.createElement(
+  return /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-composer-dock" }, /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-chat-composer", "aria-busy": sending }, /* @__PURE__ */ import_react9.default.createElement(
     "textarea",
     {
       ref: fieldRef,
@@ -2108,7 +2216,7 @@ var ChatComposer = (0, import_react8.forwardRef)(function ChatComposer2({
       onChange: (e) => onChange(e.target.value),
       onKeyDown: handleKeyDown
     }
-  ), /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-v2-composer-bar" }, /* @__PURE__ */ import_react8.default.createElement("div", { className: "hb-v2-composer-help", id: hintId }, /* @__PURE__ */ import_react8.default.createElement("span", null, "Enter \u53D1\u9001", /* @__PURE__ */ import_react8.default.createElement("span", { className: "hb-v2-newline-hint" }, " \xB7 Shift+Enter \u6362\u884C")), hint && /* @__PURE__ */ import_react8.default.createElement("span", { className: "hb-v2-composer-hint" }, hint)), /* @__PURE__ */ import_react8.default.createElement(
+  ), /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-composer-bar" }, /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-composer-help", id: hintId }, /* @__PURE__ */ import_react9.default.createElement("span", null, "Enter \u53D1\u9001", /* @__PURE__ */ import_react9.default.createElement("span", { className: "hb-v2-newline-hint" }, " \xB7 Shift+Enter \u6362\u884C")), hint && /* @__PURE__ */ import_react9.default.createElement("span", { className: "hb-v2-composer-hint" }, hint)), /* @__PURE__ */ import_react9.default.createElement(
     "button",
     {
       type: "button",
@@ -2116,7 +2224,7 @@ var ChatComposer = (0, import_react8.forwardRef)(function ChatComposer2({
       disabled: !canSend,
       onClick: () => onSend(value)
     },
-    /* @__PURE__ */ import_react8.default.createElement(IconSend, { size: 16, stroke: 1.75, className: "hb-icon" }),
+    /* @__PURE__ */ import_react9.default.createElement(IconSend, { size: 16, stroke: 1.75, className: "hb-icon" }),
     sending ? "\u53D1\u9001\u4E2D\u2026" : "\u53D1\u9001"
   ))));
 });
@@ -2136,19 +2244,19 @@ var MUST_HAVE_LABELS = [
   ["boundaries", "\u64CD\u4F5C\u8FB9\u754C"]
 ];
 function IntakeChat({ mock = false, disabled = false, onUseDraft, onGenerateDraft }) {
-  const [messages, setMessages] = (0, import_react9.useState)([]);
-  const [input, setInput] = (0, import_react9.useState)("");
-  const [busy, setBusy] = (0, import_react9.useState)(false);
-  const [error, setError] = (0, import_react9.useState)("");
-  const [suggestions, setSuggestions] = (0, import_react9.useState)([]);
-  const [coverage, setCoverage] = (0, import_react9.useState)(null);
-  const [suitabilityHint, setSuitabilityHint] = (0, import_react9.useState)(null);
-  const [draft, setDraft] = (0, import_react9.useState)(null);
-  const [parkedDraft, setParkedDraft] = (0, import_react9.useState)(null);
-  const listRef = (0, import_react9.useRef)(null);
-  const inputRef = (0, import_react9.useRef)(null);
-  const sessionGenRef = (0, import_react9.useRef)(0);
-  const pinnedToBottomRef = (0, import_react9.useRef)(true);
+  const [messages, setMessages] = (0, import_react10.useState)([]);
+  const [input, setInput] = (0, import_react10.useState)("");
+  const [busy, setBusy] = (0, import_react10.useState)(false);
+  const [error, setError] = (0, import_react10.useState)("");
+  const [suggestions, setSuggestions] = (0, import_react10.useState)([]);
+  const [coverage, setCoverage] = (0, import_react10.useState)(null);
+  const [suitabilityHint, setSuitabilityHint] = (0, import_react10.useState)(null);
+  const [draft, setDraft] = (0, import_react10.useState)(null);
+  const [parkedDraft, setParkedDraft] = (0, import_react10.useState)(null);
+  const listRef = (0, import_react10.useRef)(null);
+  const inputRef = (0, import_react10.useRef)(null);
+  const sessionGenRef = (0, import_react10.useRef)(0);
+  const pinnedToBottomRef = (0, import_react10.useRef)(true);
   const hasInput = Boolean(input.trim());
   const opening = messages.length === 0;
   const canSkip = suggestions.includes(SKIP_INTAKE);
@@ -2156,7 +2264,7 @@ function IntakeChat({ mock = false, disabled = false, onUseDraft, onGenerateDraf
     (s) => s && s !== SKIP_INTAKE && s !== FINISH_INTAKE && s !== "\u6574\u7406\u8349\u7A3F"
   );
   const FillIcon = hasInput ? IconPlus : IconArrowDownLeft;
-  (0, import_react9.useEffect)(() => {
+  (0, import_react10.useEffect)(() => {
     pinnedToBottomRef.current = true;
     const el = listRef.current;
     if (!el) return;
@@ -2166,7 +2274,7 @@ function IntakeChat({ mock = false, disabled = false, onUseDraft, onGenerateDraf
     });
     return () => cancelAnimationFrame(raf);
   }, [messages, busy, draft, suggestions]);
-  (0, import_react9.useEffect)(() => {
+  (0, import_react10.useEffect)(() => {
     const el = listRef.current;
     if (!el || typeof ResizeObserver !== "function") return void 0;
     const ro = new ResizeObserver(() => {
@@ -2182,7 +2290,7 @@ function IntakeChat({ mock = false, disabled = false, onUseDraft, onGenerateDraf
     if (!el) return;
     pinnedToBottomRef.current = el.scrollHeight - el.scrollTop - el.clientHeight < 48;
   }
-  (0, import_react9.useEffect)(() => {
+  (0, import_react10.useEffect)(() => {
     if (!busy && !draft && (!opening || error)) inputRef.current?.focus();
   }, [busy, draft, opening, error]);
   function fillReply(text3) {
@@ -2254,14 +2362,14 @@ ${parkedDraft.idea.trim()}
     if (draft) setParkedDraft(draft);
     setDraft(null);
   }
-  return /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-intake" }, /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-intake-head" }, /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-intake-intro" }, /* @__PURE__ */ import_react9.default.createElement(IconMessageCircle, { size: 16, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react9.default.createElement("span", null, "\u7528 ", /* @__PURE__ */ import_react9.default.createElement("span", { className: "hb-nowrap" }, "2\u20136 \u8F6E\u5BF9\u8BDD"), "\uFF0C\u628A\u60F3\u6CD5\u6574\u7406\u6210\u9700\u6C42\u8349\u7A3F")), /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-coverage" }, MUST_HAVE_LABELS.map(([key, label]) => {
+  return /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-intake" }, /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-intake-head" }, /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-intake-intro" }, /* @__PURE__ */ import_react10.default.createElement(IconMessageCircle, { size: 16, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react10.default.createElement("span", null, "\u7528 ", /* @__PURE__ */ import_react10.default.createElement("span", { className: "hb-nowrap" }, "2\u20136 \u8F6E\u5BF9\u8BDD"), "\uFF0C\u628A\u60F3\u6CD5\u6574\u7406\u6210\u9700\u6C42\u8349\u7A3F")), /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-coverage" }, MUST_HAVE_LABELS.map(([key, label]) => {
     const st = coverage?.status?.[key];
     const done = st === "\u5DF2\u8BF4\u660E" || st === "\u7528\u6237\u4E0D\u786E\u5B9A";
-    return /* @__PURE__ */ import_react9.default.createElement("span", { key, className: `hb-v2-cov-pill ${done ? "is-done" : ""}`, title: st || "\u5F85\u8865\u5145" }, done && /* @__PURE__ */ import_react9.default.createElement(IconCheck, { size: 12, stroke: 2, className: "hb-icon" }), label);
-  }), messages.length > 0 && /* @__PURE__ */ import_react9.default.createElement("button", { type: "button", className: "hb-v2-icon-btn", title: "\u91CD\u65B0\u5F00\u59CB\u5BF9\u8BDD", onClick: reset }, /* @__PURE__ */ import_react9.default.createElement(IconRefresh, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u91CD\u6765"))), suitabilityHint && /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-hint-banner" }, /* @__PURE__ */ import_react9.default.createElement(IconSparkles, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react9.default.createElement("span", null, suitabilityHint.text)), parkedDraft && !draft && /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-insert-note", role: "status" }, /* @__PURE__ */ import_react9.default.createElement("span", null, "\u5DF2\u4FDD\u7559\u4F60\u521A\u624D\u5FAE\u8C03\u7684\u8349\u7A3F\uFF0C\u7EE7\u7EED\u53D1\u9001\u65B0\u6D88\u606F\u4F1A\u81EA\u52A8\u5408\u5E76\u3002"), /* @__PURE__ */ import_react9.default.createElement("button", { type: "button", className: "hb-link", disabled: busy, onClick: () => {
+    return /* @__PURE__ */ import_react10.default.createElement("span", { key, className: `hb-v2-cov-pill ${done ? "is-done" : ""}`, title: st || "\u5F85\u8865\u5145" }, done && /* @__PURE__ */ import_react10.default.createElement(IconCheck, { size: 12, stroke: 2, className: "hb-icon" }), label);
+  }), messages.length > 0 && /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", className: "hb-v2-icon-btn", title: "\u91CD\u65B0\u5F00\u59CB\u5BF9\u8BDD", onClick: reset }, /* @__PURE__ */ import_react10.default.createElement(IconRefresh, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u91CD\u6765"))), suitabilityHint && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-hint-banner" }, /* @__PURE__ */ import_react10.default.createElement(IconSparkles, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react10.default.createElement("span", null, suitabilityHint.text)), parkedDraft && !draft && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-insert-note", role: "status" }, /* @__PURE__ */ import_react10.default.createElement("span", null, "\u5DF2\u4FDD\u7559\u4F60\u521A\u624D\u5FAE\u8C03\u7684\u8349\u7A3F\uFF0C\u7EE7\u7EED\u53D1\u9001\u65B0\u6D88\u606F\u4F1A\u81EA\u52A8\u5408\u5E76\u3002"), /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", className: "hb-link", disabled: busy, onClick: () => {
     setDraft(parkedDraft);
     setParkedDraft(null);
-  } }, "\u6062\u590D\u8349\u7A3F\u5361\u7247")), /* @__PURE__ */ import_react9.default.createElement(
+  } }, "\u6062\u590D\u8349\u7A3F\u5361\u7247")), /* @__PURE__ */ import_react10.default.createElement(
     "div",
     {
       ref: listRef,
@@ -2270,9 +2378,9 @@ ${parkedDraft.idea.trim()}
       "aria-live": "polite",
       onScroll: handleStreamScroll
     },
-    opening ? /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-chat-welcome" }, /* @__PURE__ */ import_react9.default.createElement("span", { className: "hb-v2-chat-welcome-icon", "aria-hidden": "true" }, /* @__PURE__ */ import_react9.default.createElement(IconSparkles, { size: 20, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react9.default.createElement("p", { className: "hb-v2-chat-empty" }, "\u5148\u8BF4\u8BF4\uFF0C\u4F60\u60F3\u5E2E\u8C01\u89E3\u51B3\u4EC0\u4E48\u95EE\u9898\uFF1F"), /* @__PURE__ */ import_react9.default.createElement("p", { className: "hb-v2-chat-welcome-sub" }, "\u968F\u4FBF\u804A\u51E0\u53E5\uFF0C\u6211\u4F1A\u9010\u6B65\u5E2E\u4F60\u5398\u6E05\u76EE\u6807\u3001\u4F7F\u7528\u4EBA\u3001\u6838\u5FC3\u6D41\u7A0B\u548C\u64CD\u4F5C\u8FB9\u754C\u3002")) : messages.map((m, idx) => /* @__PURE__ */ import_react9.default.createElement("div", { key: idx, className: `hb-v2-bubble is-${m.role}` }, /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-bubble-body" }, m.role === "assistant" ? /* @__PURE__ */ import_react9.default.createElement(Markdown, { source: m.text }) : m.text))),
-    busy && /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-bubble is-assistant is-loading" }, /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-bubble-body" }, "\u6B63\u5728\u601D\u8003\u4E0B\u4E00\u4E2A\u6700\u5173\u952E\u7684\u95EE\u9898\u2026"))
-  ), draft ? /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-draft-card" }, /* @__PURE__ */ import_react9.default.createElement("header", null, /* @__PURE__ */ import_react9.default.createElement("strong", null, "\u5DF2\u6574\u7406\u51FA\u9700\u6C42\u8349\u7A3F\uFF08\u53EF\u76F4\u63A5\u5FAE\u8C03\uFF09"), /* @__PURE__ */ import_react9.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: continueEditing }, "\u7EE7\u7EED\u8865\u5145")), /* @__PURE__ */ import_react9.default.createElement(
+    opening ? /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-chat-welcome" }, /* @__PURE__ */ import_react10.default.createElement("span", { className: "hb-v2-chat-welcome-icon", "aria-hidden": "true" }, /* @__PURE__ */ import_react10.default.createElement(IconSparkles, { size: 20, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react10.default.createElement("p", { className: "hb-v2-chat-empty" }, "\u5148\u8BF4\u8BF4\uFF0C\u4F60\u60F3\u5E2E\u8C01\u89E3\u51B3\u4EC0\u4E48\u95EE\u9898\uFF1F"), /* @__PURE__ */ import_react10.default.createElement("p", { className: "hb-v2-chat-welcome-sub" }, "\u968F\u4FBF\u804A\u51E0\u53E5\uFF0C\u6211\u4F1A\u9010\u6B65\u5E2E\u4F60\u5398\u6E05\u76EE\u6807\u3001\u4F7F\u7528\u4EBA\u3001\u6838\u5FC3\u6D41\u7A0B\u548C\u64CD\u4F5C\u8FB9\u754C\u3002")) : messages.map((m, idx) => /* @__PURE__ */ import_react10.default.createElement("div", { key: idx, className: `hb-v2-bubble is-${m.role}` }, /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-bubble-body" }, m.role === "assistant" ? /* @__PURE__ */ import_react10.default.createElement(Markdown, { source: m.text }) : m.text))),
+    busy && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-bubble is-assistant is-loading" }, /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-bubble-body" }, "\u6B63\u5728\u601D\u8003\u4E0B\u4E00\u4E2A\u6700\u5173\u952E\u7684\u95EE\u9898\u2026"))
+  ), draft ? /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-draft-card" }, /* @__PURE__ */ import_react10.default.createElement("header", null, /* @__PURE__ */ import_react10.default.createElement("strong", null, "\u5DF2\u6574\u7406\u51FA\u9700\u6C42\u8349\u7A3F\uFF08\u53EF\u76F4\u63A5\u5FAE\u8C03\uFF09"), /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: continueEditing }, "\u7EE7\u7EED\u8865\u5145")), /* @__PURE__ */ import_react10.default.createElement(
     "input",
     {
       type: "text",
@@ -2283,7 +2391,7 @@ ${parkedDraft.idea.trim()}
       placeholder: "\u4EA7\u54C1\u540D\u79F0",
       onChange: (e) => setDraft({ ...draft, name: e.target.value })
     }
-  ), /* @__PURE__ */ import_react9.default.createElement(
+  ), /* @__PURE__ */ import_react10.default.createElement(
     "textarea",
     {
       className: "hb-textarea",
@@ -2292,7 +2400,7 @@ ${parkedDraft.idea.trim()}
       "aria-label": "\u6574\u7406\u540E\u7684\u9700\u6C42\u8349\u7A3F",
       onChange: (e) => setDraft({ ...draft, idea: e.target.value })
     }
-  ), /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-draft-actions" }, /* @__PURE__ */ import_react9.default.createElement(
+  ), /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-draft-actions" }, /* @__PURE__ */ import_react10.default.createElement(
     "button",
     {
       type: "button",
@@ -2300,7 +2408,7 @@ ${parkedDraft.idea.trim()}
       onClick: () => onUseDraft?.({ title: draft.name, input: draft.idea })
     },
     "\u586B\u5165\u7F16\u8F91\u5668\u7EC6\u6539"
-  ), /* @__PURE__ */ import_react9.default.createElement(
+  ), /* @__PURE__ */ import_react10.default.createElement(
     "button",
     {
       type: "button",
@@ -2309,8 +2417,8 @@ ${parkedDraft.idea.trim()}
       onClick: () => onGenerateDraft?.({ title: draft.name, input: draft.idea })
     },
     "\u786E\u8BA4\u8349\u7A3F\uFF0C\u7ACB\u5373\u751F\u6210\u84DD\u56FE ",
-    /* @__PURE__ */ import_react9.default.createElement(IconArrowRight, { size: 16, stroke: 1.75, className: "hb-icon" })
-  ))) : /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-intake-bottom" }, quickReplies.length > 0 && /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-quick-section" }, /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-quick-title" }, /* @__PURE__ */ import_react9.default.createElement(IconSparkles, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react9.default.createElement("strong", null, opening ? "\u5F00\u573A\u793A\u4F8B" : "\u5FEB\u6377\u56DE\u7B54"), /* @__PURE__ */ import_react9.default.createElement("span", null, "\xB7 \u70B9\u51FB\u586B\u5165\uFF0C\u53EF\u4FEE\u6539")), /* @__PURE__ */ import_react9.default.createElement("div", { className: `hb-v2-quick-chips${opening ? " is-opening" : ""}` }, quickReplies.map((text3) => /* @__PURE__ */ import_react9.default.createElement(
+    /* @__PURE__ */ import_react10.default.createElement(IconArrowRight, { size: 16, stroke: 1.75, className: "hb-icon" })
+  ))) : /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-intake-bottom" }, quickReplies.length > 0 && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-quick-section" }, /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-quick-title" }, /* @__PURE__ */ import_react10.default.createElement(IconSparkles, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react10.default.createElement("strong", null, opening ? "\u5F00\u573A\u793A\u4F8B" : "\u5FEB\u6377\u56DE\u7B54"), /* @__PURE__ */ import_react10.default.createElement("span", null, "\xB7 \u70B9\u51FB\u586B\u5165\uFF0C\u53EF\u4FEE\u6539")), /* @__PURE__ */ import_react10.default.createElement("div", { className: `hb-v2-quick-chips${opening ? " is-opening" : ""}` }, quickReplies.map((text3) => /* @__PURE__ */ import_react10.default.createElement(
     "button",
     {
       key: text3,
@@ -2319,9 +2427,9 @@ ${parkedDraft.idea.trim()}
       disabled: busy || disabled,
       onClick: () => fillReply(text3)
     },
-    /* @__PURE__ */ import_react9.default.createElement("span", null, text3),
-    /* @__PURE__ */ import_react9.default.createElement(FillIcon, { size: 14, stroke: 1.75, className: "hb-icon" })
-  )))), messages.length >= 2 && /* @__PURE__ */ import_react9.default.createElement("div", { className: "hb-v2-intake-actions" }, canSkip && /* @__PURE__ */ import_react9.default.createElement(import_react9.default.Fragment, null, /* @__PURE__ */ import_react9.default.createElement(
+    /* @__PURE__ */ import_react10.default.createElement("span", null, text3),
+    /* @__PURE__ */ import_react10.default.createElement(FillIcon, { size: 14, stroke: 1.75, className: "hb-icon" })
+  )))), messages.length >= 2 && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-intake-actions" }, canSkip && /* @__PURE__ */ import_react10.default.createElement(import_react10.default.Fragment, null, /* @__PURE__ */ import_react10.default.createElement(
     "button",
     {
       type: "button",
@@ -2330,7 +2438,7 @@ ${parkedDraft.idea.trim()}
       onClick: () => sendTurn(SKIP_INTAKE)
     },
     "\u8DF3\u8FC7\u672C\u9898"
-  ), hasInput && /* @__PURE__ */ import_react9.default.createElement("small", null, "\u8BF7\u5148\u53D1\u9001\u6216\u6E05\u7A7A\u8F93\u5165\uFF0C\u518D\u8DF3\u8FC7\u672C\u9898\u3002")), /* @__PURE__ */ import_react9.default.createElement(
+  ), hasInput && /* @__PURE__ */ import_react10.default.createElement("small", null, "\u8BF7\u5148\u53D1\u9001\u6216\u6E05\u7A7A\u8F93\u5165\uFF0C\u518D\u8DF3\u8FC7\u672C\u9898\u3002")), /* @__PURE__ */ import_react10.default.createElement(
     "button",
     {
       type: "button",
@@ -2339,7 +2447,7 @@ ${parkedDraft.idea.trim()}
       onClick: () => sendTurn(input, true)
     },
     hasInput ? "\u53D1\u9001\u5E76\u6574\u7406\u8349\u7A3F" : "\u6574\u7406\u8349\u7A3F"
-  )), error && /* @__PURE__ */ import_react9.default.createElement("p", { className: "hb-start-error", role: "alert" }, error), /* @__PURE__ */ import_react9.default.createElement(
+  )), error && /* @__PURE__ */ import_react10.default.createElement("p", { className: "hb-start-error", role: "alert" }, error), /* @__PURE__ */ import_react10.default.createElement(
     ChatComposer,
     {
       ref: inputRef,
@@ -2492,39 +2600,39 @@ function CreateView({
   onConsumePrefill
 }) {
   const localPathsAllowed = bootstrap?.localPathsAllowed !== false;
-  const [drafts, setDrafts] = (0, import_react10.useState)(() => {
+  const [drafts, setDrafts] = (0, import_react11.useState)(() => {
     const saved2 = readDrafts(void 0, storageScopeKey);
     return { ...saved2, kind: localPathsAllowed ? saved2.kind : "plan" };
   });
   const { kind, project } = drafts;
   const { title, input } = drafts[kind];
   const isAudit = kind === "audit";
-  const [previous, setPrevious] = (0, import_react10.useState)(null);
-  const [entryMode, setEntryMode] = (0, import_react10.useState)("direct");
-  const [speedMode, setSpeedMode] = (0, import_react10.useState)("standard");
-  const [mock, setMock] = (0, import_react10.useState)(false);
-  const [optionsOpen, setOptionsOpen] = (0, import_react10.useState)(false);
-  const [templatesOpen, setTemplatesOpen] = (0, import_react10.useState)(false);
-  const [maxCalls, setMaxCalls] = (0, import_react10.useState)(16);
-  const [maxTokens, setMaxTokens] = (0, import_react10.useState)(4e5);
-  const [ideas, setIdeas] = (0, import_react10.useState)(() => readIdeas(void 0, storageScopeKey));
-  const scopeRef = (0, import_react10.useRef)(storageScopeKey);
-  const [pending, setPending] = (0, import_react10.useState)(null);
-  const submitting = (0, import_react10.useRef)(false);
-  const homeRef = (0, import_react10.useRef)(null);
-  const [dragging, setDragging] = (0, import_react10.useState)(false);
-  const [picking, setPicking] = (0, import_react10.useState)(false);
-  const [error, setError] = (0, import_react10.useState)("");
-  const [saved, setSaved] = (0, import_react10.useState)(true);
-  const fileRef = (0, import_react10.useRef)(null);
-  const inputRef = (0, import_react10.useRef)(null);
-  const pathRef = (0, import_react10.useRef)(null);
+  const [previous, setPrevious] = (0, import_react11.useState)(null);
+  const [entryMode, setEntryMode] = (0, import_react11.useState)("direct");
+  const [speedMode, setSpeedMode] = (0, import_react11.useState)("standard");
+  const [mock, setMock] = (0, import_react11.useState)(false);
+  const [optionsOpen, setOptionsOpen] = (0, import_react11.useState)(false);
+  const [templatesOpen, setTemplatesOpen] = (0, import_react11.useState)(false);
+  const [maxCalls, setMaxCalls] = (0, import_react11.useState)(16);
+  const [maxTokens, setMaxTokens] = (0, import_react11.useState)(4e5);
+  const [ideas, setIdeas] = (0, import_react11.useState)(() => readIdeas(void 0, storageScopeKey));
+  const scopeRef = (0, import_react11.useRef)(storageScopeKey);
+  const [pending, setPending] = (0, import_react11.useState)(null);
+  const submitting = (0, import_react11.useRef)(false);
+  const homeRef = (0, import_react11.useRef)(null);
+  const [dragging, setDragging] = (0, import_react11.useState)(false);
+  const [picking, setPicking] = (0, import_react11.useState)(false);
+  const [error, setError] = (0, import_react11.useState)("");
+  const [saved, setSaved] = (0, import_react11.useState)(true);
+  const fileRef = (0, import_react11.useRef)(null);
+  const inputRef = (0, import_react11.useRef)(null);
+  const pathRef = (0, import_react11.useRef)(null);
   const workspaces = listDshWorkspaces(ctx);
   const missingModel = bootstrap && !bootstrap.activeRoute && !mock;
   const active2 = tasks.find((t) => ["running", "stopping"].includes(t.status));
   const disabled = !!pending || !!active2 || !bootstrap || !!missingModel;
   const activeTab = isAudit ? "audit" : entryMode;
-  (0, import_react10.useEffect)(() => {
+  (0, import_react11.useEffect)(() => {
     if (!createIntent) return;
     const targetMode = createIntent.mode === "audit" && localPathsAllowed ? "audit" : createIntent.mode === "intake" ? "intake" : "direct";
     if (targetMode === "audit") {
@@ -2543,10 +2651,10 @@ function CreateView({
     setError("");
     onConsumeIntent?.();
   }, [createIntent, localPathsAllowed, storageScopeKey, onConsumeIntent]);
-  (0, import_react10.useEffect)(() => {
+  (0, import_react11.useEffect)(() => {
     homeRef.current?.closest(".hb-scroll")?.scrollTo(0, 0);
   }, [activeTab]);
-  (0, import_react10.useEffect)(() => {
+  (0, import_react11.useEffect)(() => {
     if (scopeRef.current === storageScopeKey) return;
     scopeRef.current = storageScopeKey;
     setPrevious(null);
@@ -2554,7 +2662,7 @@ function CreateView({
     setDrafts({ ...nextDrafts, kind: localPathsAllowed ? nextDrafts.kind : "plan" });
     setIdeas(readIdeas(void 0, storageScopeKey));
   }, [storageScopeKey, localPathsAllowed]);
-  (0, import_react10.useEffect)(() => {
+  (0, import_react11.useEffect)(() => {
     const iKey = ideasStorageKey(storageScopeKey);
     const dKey = draftStorageKey(storageScopeKey);
     const refresh = (e) => {
@@ -2572,7 +2680,7 @@ function CreateView({
     window.addEventListener("storage", refresh);
     return () => window.removeEventListener("storage", refresh);
   }, [storageScopeKey]);
-  (0, import_react10.useEffect)(() => {
+  (0, import_react11.useEffect)(() => {
     if (!prefill) return;
     setPrevious({ kind: "plan", draft: drafts.plan });
     const nextPlan = { input: prefill.input, title: (prefill.title || "").slice(0, 100) };
@@ -2695,7 +2803,7 @@ function CreateView({
   }
   const hasCustomOptions = mock || !isAudit && speedMode !== "standard" || Number(maxCalls) !== 16 || Number(maxTokens) !== 4e5;
   const speedLabels = { fast: "\u5FEB\u901F\u521D\u7A3F", standard: "\u6807\u51C6", deep: "\u6DF1\u5EA6\u7CBE\u5BA1" };
-  return /* @__PURE__ */ import_react10.default.createElement("div", { ref: homeRef, className: `hb-start is-studio-locked${activeTab === "intake" ? " is-intake-mode" : ""}` }, /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-entry-bar" }, /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-v2-entry-switch", role: "tablist", "aria-label": "\u521B\u5EFA\u65B9\u5F0F" }, /* @__PURE__ */ import_react10.default.createElement(
+  return /* @__PURE__ */ import_react11.default.createElement("div", { ref: homeRef, className: `hb-start is-studio-locked${activeTab === "intake" ? " is-intake-mode" : ""}` }, /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-entry-bar" }, /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-v2-entry-switch", role: "tablist", "aria-label": "\u521B\u5EFA\u65B9\u5F0F" }, /* @__PURE__ */ import_react11.default.createElement(
     "button",
     {
       type: "button",
@@ -2704,9 +2812,9 @@ function CreateView({
       "aria-pressed": activeTab === "direct",
       onClick: () => switchTab("direct")
     },
-    /* @__PURE__ */ import_react10.default.createElement(IconPencil, { size: 14, stroke: 1.75, className: "hb-icon" }),
-    /* @__PURE__ */ import_react10.default.createElement("span", null, "\u76F4\u63A5\u5199\u60F3\u6CD5 / \u4F20\u6587\u6863")
-  ), /* @__PURE__ */ import_react10.default.createElement(
+    /* @__PURE__ */ import_react11.default.createElement(IconPencil, { size: 14, stroke: 1.75, className: "hb-icon" }),
+    /* @__PURE__ */ import_react11.default.createElement("span", null, "\u76F4\u63A5\u5199\u60F3\u6CD5 / \u4F20\u6587\u6863")
+  ), /* @__PURE__ */ import_react11.default.createElement(
     "button",
     {
       type: "button",
@@ -2715,9 +2823,9 @@ function CreateView({
       "aria-pressed": activeTab === "intake",
       onClick: () => switchTab("intake")
     },
-    /* @__PURE__ */ import_react10.default.createElement(IconMessageCircle, { size: 14, stroke: 1.75, className: "hb-icon" }),
-    /* @__PURE__ */ import_react10.default.createElement("span", null, "AI \u5BF9\u8BDD\u5E2E\u6211\u68B3\u7406")
-  ), localPathsAllowed && /* @__PURE__ */ import_react10.default.createElement(
+    /* @__PURE__ */ import_react11.default.createElement(IconMessageCircle, { size: 14, stroke: 1.75, className: "hb-icon" }),
+    /* @__PURE__ */ import_react11.default.createElement("span", null, "AI \u5BF9\u8BDD\u5E2E\u6211\u68B3\u7406")
+  ), localPathsAllowed && /* @__PURE__ */ import_react11.default.createElement(
     "button",
     {
       type: "button",
@@ -2726,12 +2834,12 @@ function CreateView({
       "aria-pressed": activeTab === "audit",
       onClick: () => switchTab("audit")
     },
-    /* @__PURE__ */ import_react10.default.createElement(IconFolderSearch, { size: 14, stroke: 1.75, className: "hb-icon" }),
-    /* @__PURE__ */ import_react10.default.createElement("span", null, "\u4F53\u68C0\u5DF2\u6709\u9879\u76EE")
-  )), /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-entry-bar-right" }, mock && /* @__PURE__ */ import_react10.default.createElement("span", { className: "hb-badge is-warn" }, "\u79BB\u7EBF\u6F14\u793A\u6A21\u5F0F"), /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm hb-create-home-btn", "aria-label": "\u8FD4\u56DE\u5DE5\u4F5C\u53F0\u9996\u9875", onClick: () => onNavigate?.("home") }, /* @__PURE__ */ import_react10.default.createElement(IconArrowLeft, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react10.default.createElement("span", { className: "hb-create-home-full" }, "\u5DE5\u4F5C\u53F0\u9996\u9875"), /* @__PURE__ */ import_react10.default.createElement("span", { className: "hb-create-home-short", "aria-hidden": "true" }, "\u9996\u9875")))), active2 && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-banner hb-busy" }, /* @__PURE__ */ import_react10.default.createElement("span", null, "\u300C", active2.title, "\u300D", active2.status === "stopping" ? "\u6B63\u5728\u505C\u6B62" : "\u6B63\u5728\u751F\u6210\u4E2D", "\uFF0C\u5B8C\u6210\u540E\u53EF\u65B0\u5EFA\u4E0B\u4E00\u4EFD\u4EFB\u52A1\u3002"), /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: () => onOpenTask(active2.id, null, "blueprint") }, "\u67E5\u770B\u5F53\u524D\u8FDB\u5EA6 ", /* @__PURE__ */ import_react10.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }))), missingModel && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-banner is-warn hb-busy" }, /* @__PURE__ */ import_react10.default.createElement("span", null, "\u8BF7\u5148\u5728\u5DE6\u4E0B\u89D2\u4FA7\u8FB9\u680F\u5207\u6362\u6A21\u578B\uFF08\u6216\u5728 DSH\u300C\u8BBE\u7F6E \u2192 \u6A21\u578B\u300D\u4E2D\u914D\u7F6E\uFF09\uFF0C\u4E5F\u53EF\u4EE5\u5148\u5F00\u542F\u79BB\u7EBF\u6F14\u793A\u4F53\u9A8C\u5168\u6D41\u7A0B\u3002"), /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => {
+    /* @__PURE__ */ import_react11.default.createElement(IconFolderSearch, { size: 14, stroke: 1.75, className: "hb-icon" }),
+    /* @__PURE__ */ import_react11.default.createElement("span", null, "\u4F53\u68C0\u5DF2\u6709\u9879\u76EE")
+  )), /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-entry-bar-right" }, mock && /* @__PURE__ */ import_react11.default.createElement("span", { className: "hb-badge is-warn" }, "\u79BB\u7EBF\u6F14\u793A\u6A21\u5F0F"), /* @__PURE__ */ import_react11.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm hb-create-home-btn", "aria-label": "\u8FD4\u56DE\u5DE5\u4F5C\u53F0\u9996\u9875", onClick: () => onNavigate?.("home") }, /* @__PURE__ */ import_react11.default.createElement(IconArrowLeft, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react11.default.createElement("span", { className: "hb-create-home-full" }, "\u5DE5\u4F5C\u53F0\u9996\u9875"), /* @__PURE__ */ import_react11.default.createElement("span", { className: "hb-create-home-short", "aria-hidden": "true" }, "\u9996\u9875")))), active2 && /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-banner hb-busy" }, /* @__PURE__ */ import_react11.default.createElement("span", null, "\u300C", active2.title, "\u300D", active2.status === "stopping" ? "\u6B63\u5728\u505C\u6B62" : "\u6B63\u5728\u751F\u6210\u4E2D", "\uFF0C\u5B8C\u6210\u540E\u53EF\u65B0\u5EFA\u4E0B\u4E00\u4EFD\u4EFB\u52A1\u3002"), /* @__PURE__ */ import_react11.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: () => onOpenTask(active2.id, null, "blueprint") }, "\u67E5\u770B\u5F53\u524D\u8FDB\u5EA6 ", /* @__PURE__ */ import_react11.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }))), missingModel && /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-banner is-warn hb-busy" }, /* @__PURE__ */ import_react11.default.createElement("span", null, "\u8BF7\u5148\u5728\u5DE6\u4E0B\u89D2\u4FA7\u8FB9\u680F\u5207\u6362\u6A21\u578B\uFF08\u6216\u5728 DSH\u300C\u8BBE\u7F6E \u2192 \u6A21\u578B\u300D\u4E2D\u914D\u7F6E\uFF09\uFF0C\u4E5F\u53EF\u4EE5\u5148\u5F00\u542F\u79BB\u7EBF\u6F14\u793A\u4F53\u9A8C\u5168\u6D41\u7A0B\u3002"), /* @__PURE__ */ import_react11.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => {
     setMock(true);
     setError("");
-  } }, "\u5F00\u542F\u79BB\u7EBF\u6F14\u793A")), error && activeTab === "intake" && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-banner is-err", role: "alert" }, error), activeTab === "intake" ? /* @__PURE__ */ import_react10.default.createElement(
+  } }, "\u5F00\u542F\u79BB\u7EBF\u6F14\u793A")), error && activeTab === "intake" && /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-banner is-err", role: "alert" }, error), activeTab === "intake" ? /* @__PURE__ */ import_react11.default.createElement(
     IntakeChat,
     {
       mock,
@@ -2744,7 +2852,7 @@ function CreateView({
         generate({ title: d.title, input: d.input });
       }
     }
-  ) : /* @__PURE__ */ import_react10.default.createElement(
+  ) : /* @__PURE__ */ import_react11.default.createElement(
     "form",
     {
       noValidate: true,
@@ -2766,7 +2874,7 @@ function CreateView({
         chooseFile(e.dataTransfer.files?.[0]);
       }
     },
-    /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-editor-head" }, /* @__PURE__ */ import_react10.default.createElement(
+    /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-editor-head" }, /* @__PURE__ */ import_react11.default.createElement(
       "input",
       {
         type: "text",
@@ -2777,11 +2885,11 @@ function CreateView({
         onChange: (e) => edit({ title: e.target.value }),
         placeholder: isAudit ? "\u4F53\u68C0\u62A5\u544A\u540D\u79F0\uFF08\u9009\u586B\uFF0C\u9ED8\u8BA4\u53D6\u6587\u4EF6\u5939\u540D\uFF09" : "\u84DD\u56FE\u540D\u79F0\uFF08\u9009\u586B\uFF0C\u9ED8\u8BA4\u81EA\u52A8\u63D0\u53D6\u7B2C\u4E00\u884C\uFF09"
       }
-    ), !isAudit && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-speed-seg", role: "group", "aria-label": "\u751F\u6210\u901F\u5EA6\u4E0E\u6DF1\u5EA6\u6863\u4F4D" }, [
+    ), !isAudit && /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-speed-seg", role: "group", "aria-label": "\u751F\u6210\u901F\u5EA6\u4E0E\u6DF1\u5EA6\u6863\u4F4D" }, [
       ["fast", "\u5FEB\u901F", "\u5FEB\u901F\u521D\u7A3F\uFF1A\u5408\u5E76\u62C6\u89E3\u4E0E\u5EFA\u6A21\u3001\u8DF3\u8FC7\u72EC\u7ACB\u5BA1\u7A3F\u91CD\u5199\uFF082 \u6B21\u8C03\u7528\uFF0C\u6700\u5FEB\u51FA\u521D\u7A3F\uFF09"],
       ["standard", "\u6807\u51C6", "\u6807\u51C6\uFF08\u9ED8\u8BA4\uFF09\uFF1A\u5B8C\u6574 5 \u6B65 + \u72EC\u7ACB\u5BA1\u7A3F\uFF0C\u8F7B\u91CF\u6B65\u9AA4\u81EA\u52A8\u5206\u6D41\u5FEB\u6A21\u578B"],
       ["deep", "\u6DF1\u5EA6", "\u6DF1\u5EA6\u7CBE\u5BA1\uFF1A\u5168\u7A0B\u4E3B\u6A21\u578B + \u72EC\u7ACB\u5BA1\u7A3F\u91CD\u5199 + 3 \u7968\u4E25\u8C28\u590D\u6838"]
-    ].map(([val, label, tip]) => /* @__PURE__ */ import_react10.default.createElement(
+    ].map(([val, label, tip]) => /* @__PURE__ */ import_react11.default.createElement(
       "button",
       {
         key: val,
@@ -2792,8 +2900,8 @@ function CreateView({
         onClick: () => setSpeedMode(val)
       },
       label
-    ))), /* @__PURE__ */ import_react10.default.createElement("span", { className: "hb-editor-counter" }, input.trim() ? `${input.length.toLocaleString()} \u5B57` : "\u652F\u6301\u62D6\u5165 .md / .txt")),
-    isAudit && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-project hb-project-compact" }, /* @__PURE__ */ import_react10.default.createElement("label", { className: "hb-label", htmlFor: "hb-project-path" }, "\u8981\u68C0\u67E5\u7684\u9879\u76EE\u76EE\u5F55\uFF08\u53EA\u8BFB\u626B\u63CF\uFF0C\u7EDD\u4E0D\u4FEE\u6539\u4EE3\u7801\uFF09"), /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-path-row" }, /* @__PURE__ */ import_react10.default.createElement(
+    ))), /* @__PURE__ */ import_react11.default.createElement("span", { className: "hb-editor-counter" }, input.trim() ? `${input.length.toLocaleString()} \u5B57` : "\u652F\u6301\u62D6\u5165 .md / .txt")),
+    isAudit && /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-project hb-project-compact" }, /* @__PURE__ */ import_react11.default.createElement("label", { className: "hb-label", htmlFor: "hb-project-path" }, "\u8981\u68C0\u67E5\u7684\u9879\u76EE\u76EE\u5F55\uFF08\u53EA\u8BFB\u626B\u63CF\uFF0C\u7EDD\u4E0D\u4FEE\u6539\u4EE3\u7801\uFF09"), /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-path-row" }, /* @__PURE__ */ import_react11.default.createElement(
       "input",
       {
         ref: pathRef,
@@ -2803,7 +2911,7 @@ function CreateView({
         placeholder: "\u7C98\u8D34\u672C\u5730\u7EDD\u5BF9\u8DEF\u5F84\uFF0C\u6216\u70B9\u51FB\u53F3\u4FA7\u9009\u62E9\u6587\u4EF6\u5939",
         onChange: (e) => updateProjectPath(e.target.value)
       }
-    ), /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", className: "hb-btn", disabled: picking, onClick: chooseProject }, /* @__PURE__ */ import_react10.default.createElement(IconFolder, { size: 16, stroke: 1.75, className: "hb-icon" }), picking ? "\u9009\u62E9\u4E2D\u2026" : "\u9009\u62E9\u6587\u4EF6\u5939")), workspaces.length > 0 && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-chips" }, /* @__PURE__ */ import_react10.default.createElement("span", { className: "hb-chip-label" }, "DSH \u5DE5\u4F5C\u533A"), workspaces.slice(0, 6).map((w) => /* @__PURE__ */ import_react10.default.createElement(
+    ), /* @__PURE__ */ import_react11.default.createElement("button", { type: "button", className: "hb-btn", disabled: picking, onClick: chooseProject }, /* @__PURE__ */ import_react11.default.createElement(IconFolder, { size: 16, stroke: 1.75, className: "hb-icon" }), picking ? "\u9009\u62E9\u4E2D\u2026" : "\u9009\u62E9\u6587\u4EF6\u5939")), workspaces.length > 0 && /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-chips" }, /* @__PURE__ */ import_react11.default.createElement("span", { className: "hb-chip-label" }, "DSH \u5DE5\u4F5C\u533A"), workspaces.slice(0, 6).map((w) => /* @__PURE__ */ import_react11.default.createElement(
       "button",
       {
         key: w.workspaceId || w.path,
@@ -2813,10 +2921,10 @@ function CreateView({
         "aria-pressed": w.path === project,
         onClick: () => updateProjectPath(w.path)
       },
-      /* @__PURE__ */ import_react10.default.createElement(IconFolder, { size: 14, stroke: 1.75, className: "hb-icon" }),
-      /* @__PURE__ */ import_react10.default.createElement("span", null, w.name || w.path.split("/").pop())
+      /* @__PURE__ */ import_react11.default.createElement(IconFolder, { size: 14, stroke: 1.75, className: "hb-icon" }),
+      /* @__PURE__ */ import_react11.default.createElement("span", null, w.name || w.path.split("/").pop())
     )))),
-    /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-editor-body" }, isAudit && /* @__PURE__ */ import_react10.default.createElement("label", { className: "hb-label", htmlFor: "hb-idea-input" }, "\u5BF9\u7167\u9700\u6C42\u8BF4\u660E\uFF08\u9009\u586B\uFF0C\u7559\u7A7A\u5219\u6839\u636E\u4EE3\u7801\u53CD\u63A8\uFF09"), /* @__PURE__ */ import_react10.default.createElement(
+    /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-editor-body" }, isAudit && /* @__PURE__ */ import_react11.default.createElement("label", { className: "hb-label", htmlFor: "hb-idea-input" }, "\u5BF9\u7167\u9700\u6C42\u8BF4\u660E\uFF08\u9009\u586B\uFF0C\u7559\u7A7A\u5219\u6839\u636E\u4EE3\u7801\u53CD\u63A8\uFF09"), /* @__PURE__ */ import_react11.default.createElement(
       "textarea",
       {
         ref: inputRef,
@@ -2835,13 +2943,13 @@ function CreateView({
         placeholder: isAudit ? "\u53EF\u7C98\u8D34\u4F60\u671F\u671B\u8FD9\u4E2A\u9879\u76EE\u5177\u5907\u7684\u529F\u80FD\u6216 PRD\uFF1B\u7559\u7A7A\u4E5F\u4F1A\u81EA\u52A8\u6309\u4EE3\u7801\u63A8\u6D4B\u9879\u76EE\u76EE\u6807\u3002\u4E5F\u53EF\u4EE5\u628A .md / .txt \u62D6\u8FDB\u6765\u3002" : "\u5199\u4E0B\u4F60\u7684\u4EA7\u54C1\u60F3\u6CD5\u3001\u4F7F\u7528\u4EBA\u3001\u6838\u5FC3\u6D41\u7A0B\u548C\u64CD\u4F5C\u8FB9\u754C\u2026\n\n\u4F8B\u5982\uFF1A\u5E2E\u9500\u552E\u56E2\u961F\u6574\u7406\u6BCF\u5468\u5BA2\u6237\u62DC\u8BBF\u8BB0\u5F55\uFF0C\u63D0\u53D6\u5546\u673A\u98CE\u9669\u548C\u4E0B\u5468\u8DDF\u8FDB\u6E05\u5355\uFF1B\u5BF9\u5916\u53D1\u90AE\u4EF6\u524D\u5FC5\u987B\u5148\u8BA9\u6211\u786E\u8BA4\u3002\n\n\u4E5F\u53EF\u4EE5\u76F4\u63A5\u628A .md / .txt \u9700\u6C42\u6587\u6863\u62D6\u8FDB\u6765\uFF0C\u6216\u70B9\u5DE6\u4E0B\u89D2\u300C\u8349\u7A3F\u4E0E\u793A\u4F8B\u300D\u5FEB\u901F\u586B\u5165\u3002"
       }
     )),
-    previous?.kind === kind && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-insert-note", role: "status" }, /* @__PURE__ */ import_react10.default.createElement("span", null, "\u5DF2\u586B\u5165\u300C", title || "\u5185\u5BB9", "\u300D \xB7 ", input.length.toLocaleString(), " \u5B57"), /* @__PURE__ */ import_react10.default.createElement("button", { className: "hb-link", type: "button", onClick: () => {
+    previous?.kind === kind && /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-insert-note", role: "status" }, /* @__PURE__ */ import_react11.default.createElement("span", null, "\u5DF2\u586B\u5165\u300C", title || "\u5185\u5BB9", "\u300D \xB7 ", input.length.toLocaleString(), " \u5B57"), /* @__PURE__ */ import_react11.default.createElement("button", { className: "hb-link", type: "button", onClick: () => {
       edit(previous.draft);
       inputRef.current?.focus();
-    } }, /* @__PURE__ */ import_react10.default.createElement(IconArrowBackUp, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u64A4\u9500\u586B\u5165")),
-    error && /* @__PURE__ */ import_react10.default.createElement("p", { className: "hb-start-error hb-editor-msg", role: "alert" }, error),
-    !saved && /* @__PURE__ */ import_react10.default.createElement("p", { className: "hb-start-error hb-editor-msg", role: "status" }, "\u672C\u5730\u8349\u7A3F\u672A\u80FD\u4FDD\u5B58\uFF0C\u79BB\u5F00\u524D\u8BF7\u590D\u5236\u5185\u5BB9\u3002"),
-    /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-editor-tools" }, /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-text-actions" }, /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", onClick: () => fileRef.current?.click(), title: "\u9009\u62E9\u6216\u62D6\u5165 Markdown\u3001\u7EAF\u6587\u672C\u6587\u4EF6\uFF08\u6700\u591A 600 KB\uFF09" }, /* @__PURE__ */ import_react10.default.createElement(IconPaperclip, { size: 16, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react10.default.createElement("span", null, "\u5BFC\u5165\u6587\u6863")), !isAudit && /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", onClick: () => setTemplatesOpen(true), title: "\u4ECE\u6682\u5B58\u8349\u7A3F\u6216\u7CBE\u9009\u793A\u4F8B\u5FEB\u901F\u586B\u5165" }, /* @__PURE__ */ import_react10.default.createElement(IconSparkles, { size: 16, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react10.default.createElement("span", null, "\u8349\u7A3F\u4E0E\u793A\u4F8B"), ideas?.length > 0 && /* @__PURE__ */ import_react10.default.createElement("em", { className: "hb-tool-tag" }, ideas.length)), /* @__PURE__ */ import_react10.default.createElement(
+    } }, /* @__PURE__ */ import_react11.default.createElement(IconArrowBackUp, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u64A4\u9500\u586B\u5165")),
+    error && /* @__PURE__ */ import_react11.default.createElement("p", { className: "hb-start-error hb-editor-msg", role: "alert" }, error),
+    !saved && /* @__PURE__ */ import_react11.default.createElement("p", { className: "hb-start-error hb-editor-msg", role: "status" }, "\u672C\u5730\u8349\u7A3F\u672A\u80FD\u4FDD\u5B58\uFF0C\u79BB\u5F00\u524D\u8BF7\u590D\u5236\u5185\u5BB9\u3002"),
+    /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-editor-tools" }, /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-text-actions" }, /* @__PURE__ */ import_react11.default.createElement("button", { type: "button", onClick: () => fileRef.current?.click(), title: "\u9009\u62E9\u6216\u62D6\u5165 Markdown\u3001\u7EAF\u6587\u672C\u6587\u4EF6\uFF08\u6700\u591A 600 KB\uFF09" }, /* @__PURE__ */ import_react11.default.createElement(IconPaperclip, { size: 16, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react11.default.createElement("span", null, "\u5BFC\u5165\u6587\u6863")), !isAudit && /* @__PURE__ */ import_react11.default.createElement("button", { type: "button", onClick: () => setTemplatesOpen(true), title: "\u4ECE\u6682\u5B58\u8349\u7A3F\u6216\u7CBE\u9009\u793A\u4F8B\u5FEB\u901F\u586B\u5165" }, /* @__PURE__ */ import_react11.default.createElement(IconSparkles, { size: 16, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react11.default.createElement("span", null, "\u8349\u7A3F\u4E0E\u793A\u4F8B"), ideas?.length > 0 && /* @__PURE__ */ import_react11.default.createElement("em", { className: "hb-tool-tag" }, ideas.length)), /* @__PURE__ */ import_react11.default.createElement(
       "button",
       {
         type: "button",
@@ -2851,10 +2959,10 @@ function CreateView({
         className: hasCustomOptions ? "is-customized" : void 0,
         onClick: () => setOptionsOpen(true)
       },
-      /* @__PURE__ */ import_react10.default.createElement(IconAdjustmentsHorizontal, { size: 16, stroke: 1.75, className: "hb-icon" }),
-      /* @__PURE__ */ import_react10.default.createElement("span", null, "\u9AD8\u7EA7\u8BBE\u7F6E"),
-      hasCustomOptions && /* @__PURE__ */ import_react10.default.createElement("em", { className: "hb-tool-tag is-accent" }, !isAudit && speedMode !== "standard" ? speedLabels[speedMode] : "\u5DF2\u8C03")
-    )), /* @__PURE__ */ import_react10.default.createElement(
+      /* @__PURE__ */ import_react11.default.createElement(IconAdjustmentsHorizontal, { size: 16, stroke: 1.75, className: "hb-icon" }),
+      /* @__PURE__ */ import_react11.default.createElement("span", null, "\u9AD8\u7EA7\u8BBE\u7F6E"),
+      hasCustomOptions && /* @__PURE__ */ import_react11.default.createElement("em", { className: "hb-tool-tag is-accent" }, !isAudit && speedMode !== "standard" ? speedLabels[speedMode] : "\u5DF2\u8C03")
+    )), /* @__PURE__ */ import_react11.default.createElement(
       "input",
       {
         type: "file",
@@ -2866,7 +2974,7 @@ function CreateView({
           e.target.value = "";
         }
       }
-    ), /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-create-actions" }, !isAudit && !!input.trim() && /* @__PURE__ */ import_react10.default.createElement(
+    ), /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-create-actions" }, !isAudit && !!input.trim() && /* @__PURE__ */ import_react11.default.createElement(
       "button",
       {
         type: "button",
@@ -2875,9 +2983,9 @@ function CreateView({
         onClick: () => changeIdea({ title, input }, false),
         title: "\u53EA\u5B58\u5230\u672C\u673A\uFF0C\u4E0D\u8C03\u7528\u6A21\u578B"
       },
-      /* @__PURE__ */ import_react10.default.createElement(IconBookmark, { size: 16, stroke: 1.75, className: "hb-icon" }),
+      /* @__PURE__ */ import_react11.default.createElement(IconBookmark, { size: 16, stroke: 1.75, className: "hb-icon" }),
       "\u6682\u5B58\u8349\u7A3F"
-    ), /* @__PURE__ */ import_react10.default.createElement(
+    ), /* @__PURE__ */ import_react11.default.createElement(
       "button",
       {
         type: "submit",
@@ -2888,9 +2996,9 @@ function CreateView({
         title: "\u2318 / Ctrl + Enter"
       },
       pending === "editor" ? "\u6B63\u5728\u542F\u52A8\u2026" : mock ? isAudit ? "\u5F00\u59CB\u79BB\u7EBF\u4F53\u68C0" : "\u5F00\u59CB\u79BB\u7EBF\u6F14\u793A" : isAudit ? "\u5F00\u59CB\u9879\u76EE\u4F53\u68C0" : "\u751F\u6210\u4EA7\u54C1\u84DD\u56FE",
-      /* @__PURE__ */ import_react10.default.createElement("span", { className: "hb-run-icon", "aria-hidden": "true" }, /* @__PURE__ */ import_react10.default.createElement(IconArrowRight, { size: 16, stroke: 1.75, className: "hb-icon" }))
+      /* @__PURE__ */ import_react11.default.createElement("span", { className: "hb-run-icon", "aria-hidden": "true" }, /* @__PURE__ */ import_react11.default.createElement(IconArrowRight, { size: 16, stroke: 1.75, className: "hb-icon" }))
     )))
-  ), optionsOpen && /* @__PURE__ */ import_react10.default.createElement(
+  ), optionsOpen && /* @__PURE__ */ import_react11.default.createElement(
     PanelDialog,
     {
       title: "\u9AD8\u7EA7\u751F\u6210\u8BBE\u7F6E",
@@ -2898,11 +3006,11 @@ function CreateView({
       onClose: () => setOptionsOpen(false),
       className: "hb-manage-dialog"
     },
-    /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-options hb-options-modal", id: "hb-run-options" }, !isAudit && /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-manage-scope", role: "radiogroup", "aria-label": "\u751F\u6210\u6863\u4F4D" }, [
+    /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-options hb-options-modal", id: "hb-run-options" }, !isAudit && /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-manage-scope", role: "radiogroup", "aria-label": "\u751F\u6210\u6863\u4F4D" }, [
       ["fast", "\u5FEB\u901F\u521D\u7A3F", "\u5408\u5E76\u62C6\u89E3\u4E0E\u5EFA\u6A21\u3001\u8DF3\u8FC7\u72EC\u7ACB\u5BA1\u7A3F\u91CD\u5199\uFF08\u4EC5 2 \u6B21\u8C03\u7528\uFF0C\u9002\u5408\u5FEB\u901F\u62C9\u51FA\u9996\u7248\u65B9\u6848\uFF09"],
       ["standard", "\u6807\u51C6\uFF08\u9ED8\u8BA4\u63A8\u8350\uFF09", "\u5B8C\u6574 5 \u6B65\u6D41\u6C34\u7EBF + \u72EC\u7ACB\u5BA1\u7A3F\uFF1B\u82E5\u4E3B\u6A21\u578B\u4E3A\u6DF1\u5EA6\u601D\u8003\u6A21\u578B\uFF0C\u8F7B\u91CF\u6B65\u9AA4\u81EA\u52A8\u5206\u6D41\u5FEB\u6A21\u578B"],
       ["deep", "\u6DF1\u5EA6\u7CBE\u5BA1", "\u5168\u9636\u6BB5\u4F7F\u7528\u4E3B\u6A21\u578B + \u72EC\u7ACB\u5BA1\u7A3F\u91CD\u5199 + \u81EA\u52A8\u5F00\u542F 3 \u7968\u4E25\u8C28\u590D\u6838\uFF08\u9002\u5408\u6B63\u5F0F\u7ACB\u9879\u8BC4\u5BA1\uFF09"]
-    ].map(([val, titleText, descText]) => /* @__PURE__ */ import_react10.default.createElement("label", { key: val, className: `hb-manage-radio${speedMode === val ? " is-selected" : ""}` }, /* @__PURE__ */ import_react10.default.createElement(
+    ].map(([val, titleText, descText]) => /* @__PURE__ */ import_react11.default.createElement("label", { key: val, className: `hb-manage-radio${speedMode === val ? " is-selected" : ""}` }, /* @__PURE__ */ import_react11.default.createElement(
       "input",
       {
         type: "radio",
@@ -2910,17 +3018,17 @@ function CreateView({
         checked: speedMode === val,
         onChange: () => setSpeedMode(val)
       }
-    ), /* @__PURE__ */ import_react10.default.createElement("div", null, /* @__PURE__ */ import_react10.default.createElement("strong", null, titleText), /* @__PURE__ */ import_react10.default.createElement("small", null, descText))))), /* @__PURE__ */ import_react10.default.createElement("label", { className: "hb-switch-row" }, /* @__PURE__ */ import_react10.default.createElement("input", { type: "checkbox", checked: mock, onChange: (e) => {
+    ), /* @__PURE__ */ import_react11.default.createElement("div", null, /* @__PURE__ */ import_react11.default.createElement("strong", null, titleText), /* @__PURE__ */ import_react11.default.createElement("small", null, descText))))), /* @__PURE__ */ import_react11.default.createElement("label", { className: "hb-switch-row" }, /* @__PURE__ */ import_react11.default.createElement("input", { type: "checkbox", checked: mock, onChange: (e) => {
       setMock(e.target.checked);
       setError("");
-    } }), /* @__PURE__ */ import_react10.default.createElement("span", null, /* @__PURE__ */ import_react10.default.createElement("strong", null, "\u79BB\u7EBF\u6F14\u793A"), " \xB7 \u4E0D\u8C03\u7528\u6A21\u578B\uFF0C\u4F7F\u7528\u6A21\u62DF\u6570\u636E\u5FEB\u901F\u8D70\u4E00\u904D\u6D41\u7A0B")), /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-budget-row" }, /* @__PURE__ */ import_react10.default.createElement("label", { className: "hb-budget-field" }, "\u8C03\u7528\u4E0A\u9650", /* @__PURE__ */ import_react10.default.createElement("input", { type: "number", min: 1, max: 100, value: maxCalls, onChange: (e) => {
+    } }), /* @__PURE__ */ import_react11.default.createElement("span", null, /* @__PURE__ */ import_react11.default.createElement("strong", null, "\u79BB\u7EBF\u6F14\u793A"), " \xB7 \u4E0D\u8C03\u7528\u6A21\u578B\uFF0C\u4F7F\u7528\u6A21\u62DF\u6570\u636E\u5FEB\u901F\u8D70\u4E00\u904D\u6D41\u7A0B")), /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-budget-row" }, /* @__PURE__ */ import_react11.default.createElement("label", { className: "hb-budget-field" }, "\u8C03\u7528\u4E0A\u9650", /* @__PURE__ */ import_react11.default.createElement("input", { type: "number", min: 1, max: 100, value: maxCalls, onChange: (e) => {
       setMaxCalls(e.target.value);
       setError("");
-    } })), /* @__PURE__ */ import_react10.default.createElement("label", { className: "hb-budget-field" }, "Token \u4E0A\u9650", /* @__PURE__ */ import_react10.default.createElement("input", { type: "number", min: 1e3, max: 2e6, step: 1e3, value: maxTokens, onChange: (e) => {
+    } })), /* @__PURE__ */ import_react11.default.createElement("label", { className: "hb-budget-field" }, "Token \u4E0A\u9650", /* @__PURE__ */ import_react11.default.createElement("input", { type: "number", min: 1e3, max: 2e6, step: 1e3, value: maxTokens, onChange: (e) => {
       setMaxTokens(e.target.value);
       setError("");
-    } }))), /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-manage-actions" }, /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary", onClick: () => setOptionsOpen(false) }, "\u5B8C\u6210")))
-  ), templatesOpen && /* @__PURE__ */ import_react10.default.createElement(
+    } }))), /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-manage-actions" }, /* @__PURE__ */ import_react11.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary", onClick: () => setOptionsOpen(false) }, "\u5B8C\u6210")))
+  ), templatesOpen && /* @__PURE__ */ import_react11.default.createElement(
     PanelDialog,
     {
       title: "\u8349\u7A3F\u4E0E\u7CBE\u9009\u793A\u4F8B",
@@ -2928,9 +3036,9 @@ function CreateView({
       onClose: () => setTemplatesOpen(false),
       wide: true
     },
-    /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-tpl-picker" }, ideas?.length > 0 && /* @__PURE__ */ import_react10.default.createElement("section", { className: "hb-tpl-section" }, /* @__PURE__ */ import_react10.default.createElement("h3", null, "\u5DF2\u6682\u5B58\u8349\u7A3F\uFF08", ideas.length, "\uFF09"), /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-tpl-list" }, ideas.map((item) => {
+    /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-tpl-picker" }, ideas?.length > 0 && /* @__PURE__ */ import_react11.default.createElement("section", { className: "hb-tpl-section" }, /* @__PURE__ */ import_react11.default.createElement("h3", null, "\u5DF2\u6682\u5B58\u8349\u7A3F\uFF08", ideas.length, "\uFF09"), /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-tpl-list" }, ideas.map((item) => {
       const label = item.title || item.input.trim().split("\n", 1)[0].slice(0, 60);
-      return /* @__PURE__ */ import_react10.default.createElement("div", { key: item.input, className: "hb-tpl-item" }, /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", className: "hb-tpl-pick", onClick: () => insert(item) }, /* @__PURE__ */ import_react10.default.createElement("strong", null, label), /* @__PURE__ */ import_react10.default.createElement("span", null, item.input.slice(0, 96), item.input.length > 96 ? "\u2026" : "")), /* @__PURE__ */ import_react10.default.createElement(
+      return /* @__PURE__ */ import_react11.default.createElement("div", { key: item.input, className: "hb-tpl-item" }, /* @__PURE__ */ import_react11.default.createElement("button", { type: "button", className: "hb-tpl-pick", onClick: () => insert(item) }, /* @__PURE__ */ import_react11.default.createElement("strong", null, label), /* @__PURE__ */ import_react11.default.createElement("span", null, item.input.slice(0, 96), item.input.length > 96 ? "\u2026" : "")), /* @__PURE__ */ import_react11.default.createElement(
         "button",
         {
           type: "button",
@@ -2939,9 +3047,9 @@ function CreateView({
           title: "\u79FB\u9664\u8349\u7A3F",
           onClick: () => changeIdea(item, true)
         },
-        /* @__PURE__ */ import_react10.default.createElement(IconX, { size: 16, stroke: 1.75, className: "hb-icon" })
+        /* @__PURE__ */ import_react11.default.createElement(IconX, { size: 16, stroke: 1.75, className: "hb-icon" })
       ));
-    }))), /* @__PURE__ */ import_react10.default.createElement("section", { className: "hb-tpl-section" }, /* @__PURE__ */ import_react10.default.createElement("h3", null, "\u7CBE\u9009\u793A\u4F8B\u6A21\u677F"), /* @__PURE__ */ import_react10.default.createElement("div", { className: "hb-tpl-list" }, examples.map((item) => /* @__PURE__ */ import_react10.default.createElement("div", { key: item.title, className: "hb-tpl-item" }, /* @__PURE__ */ import_react10.default.createElement("button", { type: "button", className: "hb-tpl-pick", onClick: () => insert(item) }, /* @__PURE__ */ import_react10.default.createElement("strong", null, item.title), /* @__PURE__ */ import_react10.default.createElement("span", null, item.caption)), /* @__PURE__ */ import_react10.default.createElement(
+    }))), /* @__PURE__ */ import_react11.default.createElement("section", { className: "hb-tpl-section" }, /* @__PURE__ */ import_react11.default.createElement("h3", null, "\u7CBE\u9009\u793A\u4F8B\u6A21\u677F"), /* @__PURE__ */ import_react11.default.createElement("div", { className: "hb-tpl-list" }, examples.map((item) => /* @__PURE__ */ import_react11.default.createElement("div", { key: item.title, className: "hb-tpl-item" }, /* @__PURE__ */ import_react11.default.createElement("button", { type: "button", className: "hb-tpl-pick", onClick: () => insert(item) }, /* @__PURE__ */ import_react11.default.createElement("strong", null, item.title), /* @__PURE__ */ import_react11.default.createElement("span", null, item.caption)), /* @__PURE__ */ import_react11.default.createElement(
       "button",
       {
         type: "button",
@@ -2958,7 +3066,7 @@ function CreateView({
 }
 
 // src/client/views/DetailView.jsx
-var import_react20 = __toESM(require("react"), 1);
+var import_react21 = __toESM(require("react"), 1);
 
 // node_modules/.pnpm/animejs@5.1.0/node_modules/animejs/dist/modules/core/consts.js
 var isBrowser = typeof window !== "undefined";
@@ -6388,7 +6496,7 @@ var stagger = (
 );
 
 // src/client/motion.js
-var import_react11 = require("react");
+var import_react12 = require("react");
 var preference = typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)");
 var read = () => Boolean(preference?.matches);
 var observe = (listener) => {
@@ -6396,11 +6504,11 @@ var observe = (listener) => {
   return () => preference?.removeEventListener?.("change", listener);
 };
 function useReducedMotion() {
-  return (0, import_react11.useSyncExternalStore)(observe, read, () => true);
+  return (0, import_react12.useSyncExternalStore)(observe, read, () => true);
 }
 function useMotionEffect(ref, setup, deps) {
   const reduced = useReducedMotion();
-  (0, import_react11.useLayoutEffect)(() => {
+  (0, import_react12.useLayoutEffect)(() => {
     const node = ref.current;
     if (!node || reduced) return;
     const scope2 = createScope({ root: node });
@@ -6416,7 +6524,7 @@ function useMotionEffect(ref, setup, deps) {
 }
 
 // src/client/components/DecisionPanel.jsx
-var import_react12 = __toESM(require("react"), 1);
+var import_react13 = __toESM(require("react"), 1);
 var PLAN_EDITS = [
   ["\u7CBE\u7B80\u7B2C\u4E00\u7248", "\u7B2C\u4E00\u7248\u53EA\u4FDD\u7559\u5B8C\u6210\u6838\u5FC3\u4EFB\u52A1\u5FC5\u9700\u7684\u529F\u80FD\uFF0C\u628A\u53EF\u9009\u529F\u80FD\u7559\u5230\u4EE5\u540E\u3002"],
   ["\u8865\u5145\u9A8C\u6536\u6807\u51C6", "\u8BF7\u7528\u5177\u4F53\u7684\u8F93\u5165\u548C\u9884\u671F\u7ED3\u679C\uFF0C\u8BF4\u660E\u6BCF\u4E00\u6B65\u600E\u4E48\u9A8C\u6536\u3002"],
@@ -6428,22 +6536,22 @@ var AUDIT_EDITS = [
 ];
 function Questions({ task, answers, update, focusKey, count, children, onOpenQuestions, onBack, hideBackLink = false }) {
   const dedicated = Boolean(focusKey);
-  const { userQuestions: questions, devQuestions } = (0, import_react12.useMemo)(() => classifyQuestions(task), [task]);
-  const [current, setCurrent] = (0, import_react12.useState)(null);
-  const [filter, setFilter] = (0, import_react12.useState)("");
-  const [list, setList] = (0, import_react12.useState)(false);
-  const [reference, setReference] = (0, import_react12.useState)(false);
-  const [thinking, setThinking] = (0, import_react12.useState)(false);
-  const [thinkResult, setThinkResult] = (0, import_react12.useState)(null);
-  const [thinkError, setThinkError] = (0, import_react12.useState)("");
-  const [skips, setSkips] = (0, import_react12.useState)({});
-  const [undo, setUndo] = (0, import_react12.useState)({});
-  const [confirm, setConfirm] = (0, import_react12.useState)(false);
-  const heading = (0, import_react12.useRef)(null);
-  const editor = (0, import_react12.useRef)(null);
-  const indexRef = (0, import_react12.useRef)(null);
-  const thinkSeqRef = (0, import_react12.useRef)(0);
-  (0, import_react12.useEffect)(() => {
+  const { userQuestions: questions, devQuestions } = (0, import_react13.useMemo)(() => classifyQuestions(task), [task]);
+  const [current, setCurrent] = (0, import_react13.useState)(null);
+  const [filter, setFilter] = (0, import_react13.useState)("");
+  const [list, setList] = (0, import_react13.useState)(false);
+  const [reference, setReference] = (0, import_react13.useState)(false);
+  const [thinking, setThinking] = (0, import_react13.useState)(false);
+  const [thinkResult, setThinkResult] = (0, import_react13.useState)(null);
+  const [thinkError, setThinkError] = (0, import_react13.useState)("");
+  const [skips, setSkips] = (0, import_react13.useState)({});
+  const [undo, setUndo] = (0, import_react13.useState)({});
+  const [confirm, setConfirm] = (0, import_react13.useState)(false);
+  const heading = (0, import_react13.useRef)(null);
+  const editor = (0, import_react13.useRef)(null);
+  const indexRef = (0, import_react13.useRef)(null);
+  const thinkSeqRef = (0, import_react13.useRef)(0);
+  (0, import_react13.useEffect)(() => {
     if (list) indexRef.current?.parentElement?.scrollIntoView({ block: "nearest" });
   }, [list]);
   const answered = (q2) => Boolean(answers[q2.id]?.trim());
@@ -6463,13 +6571,13 @@ function Questions({ task, answers, update, focusKey, count, children, onOpenQue
     setConfirm(false);
     setThinkError("");
   }
-  (0, import_react12.useEffect)(() => {
+  (0, import_react13.useEffect)(() => {
     setFilter("");
     if (focusKey && first) {
       open(questions.find((item) => item.id === focusKey.id)?.id || first.id);
     } else open(null);
   }, [focusKey]);
-  (0, import_react12.useEffect)(() => {
+  (0, import_react13.useEffect)(() => {
     if (current && !list) {
       heading.current?.focus({ preventScroll: true });
       heading.current?.scrollIntoView({ block: "nearest" });
@@ -6524,11 +6632,11 @@ function Questions({ task, answers, update, focusKey, count, children, onOpenQue
     setConfirm(false);
     editor.current?.focus();
   }
-  const devSection = (devQuestions.length > 0 || task?.result?.design?.tech_stack_and_deployment) && /* @__PURE__ */ import_react12.default.createElement("details", { className: "hb-v2-dev-group" }, /* @__PURE__ */ import_react12.default.createElement("summary", null, "\u7814\u53D1\u63A5\u53E3\u4E0E\u5B9E\u73B0\u8BF4\u660E", devQuestions.length > 0 ? `\uFF08\u542B ${devQuestions.length} \u9879\u6280\u672F\u5F85\u5B9A\uFF0C\u4E1A\u52A1\u65B9\u53EF\u8BFB\u53EF\u8DF3\u8FC7\uFF09` : "\uFF08\u6298\u53E0\u6280\u672F\u7EC6\u8282\uFF09"), task?.result?.design?.tech_stack_and_deployment && /* @__PURE__ */ import_react12.default.createElement("p", { className: "hb-e1-dev-stack" }, "\u6280\u672F\u4E0E\u90E8\u7F72\u5EFA\u8BAE\uFF1A", task.result.design.tech_stack_and_deployment), devQuestions.length > 0 && /* @__PURE__ */ import_react12.default.createElement("ul", null, devQuestions.map((dq) => /* @__PURE__ */ import_react12.default.createElement("li", { key: dq.id }, dq.text))));
+  const devSection = (devQuestions.length > 0 || task?.result?.design?.tech_stack_and_deployment) && /* @__PURE__ */ import_react13.default.createElement("details", { className: "hb-v2-dev-group" }, /* @__PURE__ */ import_react13.default.createElement("summary", null, "\u7814\u53D1\u63A5\u53E3\u4E0E\u5B9E\u73B0\u8BF4\u660E", devQuestions.length > 0 ? `\uFF08\u542B ${devQuestions.length} \u9879\u6280\u672F\u5F85\u5B9A\uFF0C\u4E1A\u52A1\u65B9\u53EF\u8BFB\u53EF\u8DF3\u8FC7\uFF09` : "\uFF08\u6298\u53E0\u6280\u672F\u7EC6\u8282\uFF09"), task?.result?.design?.tech_stack_and_deployment && /* @__PURE__ */ import_react13.default.createElement("p", { className: "hb-e1-dev-stack" }, "\u6280\u672F\u4E0E\u90E8\u7F72\u5EFA\u8BAE\uFF1A", task.result.design.tech_stack_and_deployment), devQuestions.length > 0 && /* @__PURE__ */ import_react13.default.createElement("ul", null, devQuestions.map((dq) => /* @__PURE__ */ import_react13.default.createElement("li", { key: dq.id }, dq.text))));
   if (!first) {
-    return /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-compact" }, /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-content" }, devQuestions.length > 0 && /* @__PURE__ */ import_react12.default.createElement("section", { className: "hb-dec-questions", "aria-label": "\u5F85\u4F60\u786E\u8BA4\u7684\u4E1A\u52A1\u4E8B\u9879" }, /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react12.default.createElement("h2", null, "\u5F85\u4F60\u62CD\u677F\u7684\u4E1A\u52A1\u4E8B\u9879"), /* @__PURE__ */ import_react12.default.createElement("span", { className: "hb-dec-muted", role: "status" }, "\u4E1A\u52A1\u5F85\u5B9A 0 \u9879")), /* @__PURE__ */ import_react12.default.createElement("p", { className: "hb-dec-muted", style: { margin: "6px 0 8px" } }, "\u4E1A\u52A1\u4FA7\u5DF2\u65E0\u5F85\u786E\u8BA4\u95EE\u9898\u3002\u4E0B\u65B9\u53EF\u8865\u5145\u65B0\u7684\u4FEE\u6539\u610F\u89C1\u6216\u8C03\u6574\u8BD5\u73A9\u53CD\u9988\u540E\u5347\u7EA7\u65B0\u7248\uFF1B\u5269\u4F59\u6280\u672F\u7EC6\u8282\u5DF2\u5F52\u5165\u7814\u53D1\u6E05\u5355\u3002"), devSection), children));
+    return /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-compact" }, /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-content" }, devQuestions.length > 0 && /* @__PURE__ */ import_react13.default.createElement("section", { className: "hb-dec-questions", "aria-label": "\u5F85\u4F60\u786E\u8BA4\u7684\u4E1A\u52A1\u4E8B\u9879" }, /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react13.default.createElement("h2", null, "\u5F85\u4F60\u62CD\u677F\u7684\u4E1A\u52A1\u4E8B\u9879"), /* @__PURE__ */ import_react13.default.createElement("span", { className: "hb-dec-muted", role: "status" }, "\u4E1A\u52A1\u5F85\u5B9A 0 \u9879")), /* @__PURE__ */ import_react13.default.createElement("p", { className: "hb-dec-muted", style: { margin: "6px 0 8px" } }, "\u4E1A\u52A1\u4FA7\u5DF2\u65E0\u5F85\u786E\u8BA4\u95EE\u9898\u3002\u4E0B\u65B9\u53EF\u8865\u5145\u65B0\u7684\u4FEE\u6539\u610F\u89C1\u6216\u8C03\u6574\u8BD5\u73A9\u53CD\u9988\u540E\u5347\u7EA7\u65B0\u7248\uFF1B\u5269\u4F59\u6280\u672F\u7EC6\u8282\u5DF2\u5F52\u5165\u7814\u53D1\u6E05\u5355\u3002"), devSection), children));
   }
-  const chooser = /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-catalog" }, /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react12.default.createElement("h2", null, "\u95EE\u9898\u6E05\u5355"), /* @__PURE__ */ import_react12.default.createElement(
+  const chooser = /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-catalog" }, /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react13.default.createElement("h2", null, "\u95EE\u9898\u6E05\u5355"), /* @__PURE__ */ import_react13.default.createElement(
     "select",
     {
       className: "hb-dec-filter",
@@ -6541,10 +6649,10 @@ function Questions({ task, answers, update, focusKey, count, children, onOpenQue
         if (group.length) open((group.find((item) => !answered(item)) || group[0]).id, list);
       }
     },
-    /* @__PURE__ */ import_react12.default.createElement("option", { value: "" }, "\u5168\u90E8\u9898\u76EE"),
-    questions.some((item) => item.priority) && /* @__PURE__ */ import_react12.default.createElement("option", { value: "priority" }, "\u4F18\u5148\u786E\u8BA4"),
-    [...new Set(questions.map((item) => item.category))].map((cat) => /* @__PURE__ */ import_react12.default.createElement("option", { key: cat, value: cat }, cat))
-  )), /* @__PURE__ */ import_react12.default.createElement("p", { className: "hb-dec-muted" }, "\u53EA\u56DE\u7B54\u60F3\u786E\u5B9A\u7684\u90E8\u5206\uFF0C\u5176\u4F59\u9898\u76EE\u53EF\u4EE5\u8DF3\u8FC7\u3002"), /* @__PURE__ */ import_react12.default.createElement("progress", { value: answeredUserCount, max: questions.length, "aria-label": "\u5DF2\u586B\u8349\u7A3F\u9898\u6570" }), /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-list", ref: indexRef }, visible.map((item, i) => /* @__PURE__ */ import_react12.default.createElement(
+    /* @__PURE__ */ import_react13.default.createElement("option", { value: "" }, "\u5168\u90E8\u9898\u76EE"),
+    questions.some((item) => item.priority) && /* @__PURE__ */ import_react13.default.createElement("option", { value: "priority" }, "\u4F18\u5148\u786E\u8BA4"),
+    [...new Set(questions.map((item) => item.category))].map((cat) => /* @__PURE__ */ import_react13.default.createElement("option", { key: cat, value: cat }, cat))
+  )), /* @__PURE__ */ import_react13.default.createElement("p", { className: "hb-dec-muted" }, "\u53EA\u56DE\u7B54\u60F3\u786E\u5B9A\u7684\u90E8\u5206\uFF0C\u5176\u4F59\u9898\u76EE\u53EF\u4EE5\u8DF3\u8FC7\u3002"), /* @__PURE__ */ import_react13.default.createElement("progress", { value: answeredUserCount, max: questions.length, "aria-label": "\u5DF2\u586B\u8349\u7A3F\u9898\u6570" }), /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-list", ref: indexRef }, visible.map((item, i) => /* @__PURE__ */ import_react13.default.createElement(
     "button",
     {
       key: item.id,
@@ -6553,13 +6661,13 @@ function Questions({ task, answers, update, focusKey, count, children, onOpenQue
       "aria-current": item.id === current ? "true" : void 0,
       onClick: () => open(item.id)
     },
-    /* @__PURE__ */ import_react12.default.createElement("span", null, String(i + 1).padStart(2, "0")),
-    /* @__PURE__ */ import_react12.default.createElement("span", null, item.text),
-    answered(item) ? /* @__PURE__ */ import_react12.default.createElement("span", { className: "hb-dec-done" }, /* @__PURE__ */ import_react12.default.createElement(CheckIcon, null), "\u5DF2\u586B\u8349\u7A3F") : /* @__PURE__ */ import_react12.default.createElement("span", null, skips[item.id] ? "\u5DF2\u8DF3\u8FC7" : item.priority ? "\u4F18\u5148" : item.category)
+    /* @__PURE__ */ import_react13.default.createElement("span", null, String(i + 1).padStart(2, "0")),
+    /* @__PURE__ */ import_react13.default.createElement("span", null, item.text),
+    answered(item) ? /* @__PURE__ */ import_react13.default.createElement("span", { className: "hb-dec-done" }, /* @__PURE__ */ import_react13.default.createElement(CheckIcon, null), "\u5DF2\u586B\u8349\u7A3F") : /* @__PURE__ */ import_react13.default.createElement("span", null, skips[item.id] ? "\u5DF2\u8DF3\u8FC7" : item.priority ? "\u4F18\u5148" : item.category)
   ))));
-  return /* @__PURE__ */ import_react12.default.createElement("div", { className: dedicated ? "hb-dec-workspace" + (list ? " is-list" : "") : "hb-dec-compact" }, dedicated && chooser, /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-content" }, /* @__PURE__ */ import_react12.default.createElement("section", { className: "hb-dec-questions", "aria-label": "\u5F85\u4F60\u786E\u8BA4\u7684\u4E1A\u52A1\u4E8B\u9879" }, /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react12.default.createElement("h2", null, "\u5F85\u4F60\u62CD\u677F\u7684\u4E1A\u52A1\u4E8B\u9879"), /* @__PURE__ */ import_react12.default.createElement("span", { className: "hb-dec-muted", role: "status" }, "\u5DF2\u586B\u8349\u7A3F ", answeredUserCount, " / ", questions.length, "\uFF08\u63D0\u4EA4\u751F\u6210\u65B0\u7248\u540E\u751F\u6548\uFF09"), dedicated ? !hideBackLink && /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-link", onClick: onBack }, "\u8FD4\u56DE\u6982\u89C8") : q && /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-link", onClick: () => open(null) }, "\u6536\u8D77")), !q ? /* @__PURE__ */ import_react12.default.createElement(import_react12.default.Fragment, null, /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-e1-q-cards" }, questions.slice(0, 3).map((item) => {
+  return /* @__PURE__ */ import_react13.default.createElement("div", { className: dedicated ? "hb-dec-workspace" + (list ? " is-list" : "") : "hb-dec-compact" }, dedicated && chooser, /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-content" }, /* @__PURE__ */ import_react13.default.createElement("section", { className: "hb-dec-questions", "aria-label": "\u5F85\u4F60\u786E\u8BA4\u7684\u4E1A\u52A1\u4E8B\u9879" }, /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react13.default.createElement("h2", null, "\u5F85\u4F60\u62CD\u677F\u7684\u4E1A\u52A1\u4E8B\u9879"), /* @__PURE__ */ import_react13.default.createElement("span", { className: "hb-dec-muted", role: "status" }, "\u5DF2\u586B\u8349\u7A3F ", answeredUserCount, " / ", questions.length, "\uFF08\u63D0\u4EA4\u751F\u6210\u65B0\u7248\u540E\u751F\u6548\uFF09"), dedicated ? !hideBackLink && /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-link", onClick: onBack }, "\u8FD4\u56DE\u6982\u89C8") : q && /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-link", onClick: () => open(null) }, "\u6536\u8D77")), !q ? /* @__PURE__ */ import_react13.default.createElement(import_react13.default.Fragment, null, /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-e1-q-cards" }, questions.slice(0, 3).map((item) => {
     const isAns = answered(item);
-    return /* @__PURE__ */ import_react12.default.createElement("div", { key: item.id, className: `hb-e1-q-card ${isAns ? "is-answered" : ""}` }, /* @__PURE__ */ import_react12.default.createElement(
+    return /* @__PURE__ */ import_react13.default.createElement("div", { key: item.id, className: `hb-e1-q-card ${isAns ? "is-answered" : ""}` }, /* @__PURE__ */ import_react13.default.createElement(
       "button",
       {
         type: "button",
@@ -6569,9 +6677,9 @@ function Questions({ task, answers, update, focusKey, count, children, onOpenQue
           open(item.id);
         }
       },
-      /* @__PURE__ */ import_react12.default.createElement("span", { className: "hb-e1-q-tag" }, isAns ? "\u5DF2\u586B\u8349\u7A3F" : item.priority ? "\u4F18\u5148\u62CD\u677F" : item.category),
-      /* @__PURE__ */ import_react12.default.createElement("strong", null, item.text)
-    ), /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-e1-q-card-foot" }, /* @__PURE__ */ import_react12.default.createElement(
+      /* @__PURE__ */ import_react13.default.createElement("span", { className: "hb-e1-q-tag" }, isAns ? "\u5DF2\u586B\u8349\u7A3F" : item.priority ? "\u4F18\u5148\u62CD\u677F" : item.category),
+      /* @__PURE__ */ import_react13.default.createElement("strong", null, item.text)
+    ), /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-e1-q-card-foot" }, /* @__PURE__ */ import_react13.default.createElement(
       "button",
       {
         type: "button",
@@ -6582,13 +6690,13 @@ function Questions({ task, answers, update, focusKey, count, children, onOpenQue
           if (!isAns) askHelp(item);
         }
       },
-      /* @__PURE__ */ import_react12.default.createElement(IconBulb, { size: 14, stroke: 1.75, className: "hb-icon" }),
+      /* @__PURE__ */ import_react13.default.createElement(IconBulb, { size: 14, stroke: 1.75, className: "hb-icon" }),
       isAns ? "\u4FEE\u6539\u8349\u7A3F" : "\u5E2E\u6211\u60F3\u60F3"
     )));
-  })), /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-line", style: { marginTop: 10 } }, /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-reference", onClick: () => {
+  })), /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-line", style: { marginTop: 10 } }, /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-reference", onClick: () => {
     setFilter("");
     open(first.id, false, true);
-  } }, "\u67E5\u770B\u53C2\u8003\u7B54\u6848", /* @__PURE__ */ import_react12.default.createElement(ChevronDownIcon, { className: "hb-dec-chev" })), /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-list-toggle", onClick: () => onOpenQuestions(first.id) }, dedicated ? "\u7EE7\u7EED\u7B54\u9898" : `\u67E5\u770B\u5168\u90E8 ${questions.length} \u9879`, " ", /* @__PURE__ */ import_react12.default.createElement(ArrowRightIcon, { size: 14 })))) : /* @__PURE__ */ import_react12.default.createElement(import_react12.default.Fragment, null, /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-line hb-dec-nav" }, dedicated && /* @__PURE__ */ import_react12.default.createElement("span", { className: "hb-dec-number" }, "\u7B2C ", index + 1, " / ", visible.length, " \u9898"), /* @__PURE__ */ import_react12.default.createElement(
+  } }, "\u67E5\u770B\u53C2\u8003\u7B54\u6848", /* @__PURE__ */ import_react13.default.createElement(ChevronDownIcon, { className: "hb-dec-chev" })), /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-list-toggle", onClick: () => onOpenQuestions(first.id) }, dedicated ? "\u7EE7\u7EED\u7B54\u9898" : `\u67E5\u770B\u5168\u90E8 ${questions.length} \u9879`, " ", /* @__PURE__ */ import_react13.default.createElement(ArrowRightIcon, { size: 14 })))) : /* @__PURE__ */ import_react13.default.createElement(import_react13.default.Fragment, null, /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-line hb-dec-nav" }, dedicated && /* @__PURE__ */ import_react13.default.createElement("span", { className: "hb-dec-number" }, "\u7B2C ", index + 1, " / ", visible.length, " \u9898"), /* @__PURE__ */ import_react13.default.createElement(
     "button",
     {
       type: "button",
@@ -6597,8 +6705,8 @@ function Questions({ task, answers, update, focusKey, count, children, onOpenQue
       onClick: () => setList(!list)
     },
     list ? "\u8FD4\u56DE\u7B54\u9898" : (filter === "priority" ? "\u4F18\u5148" : filter || "\u5168\u90E8") + " " + (index + 1) + "/" + visible.length,
-    /* @__PURE__ */ import_react12.default.createElement(ChevronDownIcon, { className: "hb-dec-chev" })
-  ), /* @__PURE__ */ import_react12.default.createElement("span", { className: "hb-dec-muted" }, q.category, q.priority ? " \xB7 \u5EFA\u8BAE\u4F18\u5148" : "", answered(q) ? " \xB7 \u5DF2\u586B\u8349\u7A3F" : skips[current] ? " \xB7 \u5DF2\u8DF3\u8FC7" : "")), list && !dedicated ? chooser : /* @__PURE__ */ import_react12.default.createElement(import_react12.default.Fragment, null, /* @__PURE__ */ import_react12.default.createElement("h3", { key: current + "-heading", id: "hb-question-" + current, ref: heading, tabIndex: -1, className: "hb-dec-question" }, q.text), q.original !== q.text && /* @__PURE__ */ import_react12.default.createElement("details", { className: "hb-dec-original", key: current + "-source" }, /* @__PURE__ */ import_react12.default.createElement("summary", null, "\u67E5\u770B\u539F\u9898"), /* @__PURE__ */ import_react12.default.createElement("p", null, q.original)), /* @__PURE__ */ import_react12.default.createElement("label", { className: "hb-dec-answer-label", htmlFor: "hb-q-" + current }, "\u6211\u7684\u56DE\u7B54"), /* @__PURE__ */ import_react12.default.createElement(
+    /* @__PURE__ */ import_react13.default.createElement(ChevronDownIcon, { className: "hb-dec-chev" })
+  ), /* @__PURE__ */ import_react13.default.createElement("span", { className: "hb-dec-muted" }, q.category, q.priority ? " \xB7 \u5EFA\u8BAE\u4F18\u5148" : "", answered(q) ? " \xB7 \u5DF2\u586B\u8349\u7A3F" : skips[current] ? " \xB7 \u5DF2\u8DF3\u8FC7" : "")), list && !dedicated ? chooser : /* @__PURE__ */ import_react13.default.createElement(import_react13.default.Fragment, null, /* @__PURE__ */ import_react13.default.createElement("h3", { key: current + "-heading", id: "hb-question-" + current, ref: heading, tabIndex: -1, className: "hb-dec-question" }, q.text), q.original !== q.text && /* @__PURE__ */ import_react13.default.createElement("details", { className: "hb-dec-original", key: current + "-source" }, /* @__PURE__ */ import_react13.default.createElement("summary", null, "\u67E5\u770B\u539F\u9898"), /* @__PURE__ */ import_react13.default.createElement("p", null, q.original)), /* @__PURE__ */ import_react13.default.createElement("label", { className: "hb-dec-answer-label", htmlFor: "hb-q-" + current }, "\u6211\u7684\u56DE\u7B54"), /* @__PURE__ */ import_react13.default.createElement(
     "textarea",
     {
       key: current,
@@ -6615,7 +6723,7 @@ function Questions({ task, answers, update, focusKey, count, children, onOpenQue
         setConfirm(false);
       }
     }
-  ), /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react12.default.createElement(
+  ), /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react13.default.createElement(
     "button",
     {
       type: "button",
@@ -6624,13 +6732,13 @@ function Questions({ task, answers, update, focusKey, count, children, onOpenQue
       onClick: () => setReference(!reference)
     },
     reference ? "\u6536\u8D77\u53C2\u8003\u7B54\u6848" : "\u67E5\u770B\u53C2\u8003\u7B54\u6848",
-    /* @__PURE__ */ import_react12.default.createElement(ChevronDownIcon, { className: "hb-dec-chev" })
-  ), /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-reference", disabled: thinking, onClick: () => askHelp(q) }, /* @__PURE__ */ import_react12.default.createElement(IconBulb, { size: 14, stroke: 1.75, className: "hb-icon" }), thinking ? "\u6B63\u5728\u5E2E\u4F60\u60F3\u2026" : "\u5E2E\u6211\u60F3\u60F3"), previous && !confirm && /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-undo", onClick: restore }, "\u64A4\u9500\u91C7\u7528")), thinkError && /* @__PURE__ */ import_react12.default.createElement("p", { className: "hb-dec-error", role: "alert" }, thinkError), thinkResult?.qid === current && /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-v2-suggest-box" }, /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-v2-suggest-head" }, /* @__PURE__ */ import_react12.default.createElement("span", null, "AI \u601D\u8DEF\u53C2\u8003 \xB7 \u9009\u4E2D\u540E\u53EF\u4FEE\u6539"), /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-link", onClick: () => setThinkResult(null) }, "\u6536\u8D77")), thinkResult.options.length > 0 ? thinkResult.options.map((opt) => {
+    /* @__PURE__ */ import_react13.default.createElement(ChevronDownIcon, { className: "hb-dec-chev" })
+  ), /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-reference", disabled: thinking, onClick: () => askHelp(q) }, /* @__PURE__ */ import_react13.default.createElement(IconBulb, { size: 14, stroke: 1.75, className: "hb-icon" }), thinking ? "\u6B63\u5728\u5E2E\u4F60\u60F3\u2026" : "\u5E2E\u6211\u60F3\u60F3"), previous && !confirm && /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-undo", onClick: restore }, "\u64A4\u9500\u91C7\u7528")), thinkError && /* @__PURE__ */ import_react13.default.createElement("p", { className: "hb-dec-error", role: "alert" }, thinkError), thinkResult?.qid === current && /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-v2-suggest-box" }, /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-v2-suggest-head" }, /* @__PURE__ */ import_react13.default.createElement("span", null, "AI \u601D\u8DEF\u53C2\u8003 \xB7 \u9009\u4E2D\u540E\u53EF\u4FEE\u6539"), /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-link", onClick: () => setThinkResult(null) }, "\u6536\u8D77")), thinkResult.options.length > 0 ? thinkResult.options.map((opt) => {
     const optNext = addSuggestion(value, opt.answer, answerLimit);
     const alreadyIn = value.includes(opt.answer);
     const optDisabled = value === optNext;
     const action = alreadyIn ? "\u5DF2\u586B\u5165" : optDisabled ? "\u8D85\u51FA\u5B57\u6570\u4E0A\u9650" : value.trim() ? "\u8FFD\u52A0" : "\u586B\u5165";
-    return /* @__PURE__ */ import_react12.default.createElement(
+    return /* @__PURE__ */ import_react13.default.createElement(
       "button",
       {
         key: opt.key,
@@ -6640,13 +6748,13 @@ function Questions({ task, answers, update, focusKey, count, children, onOpenQue
         title: alreadyIn ? "\u8BE5\u5EFA\u8BAE\u5DF2\u586B\u5165\u5F53\u524D\u56DE\u7B54" : optDisabled ? "\u8FFD\u52A0\u540E\u4F1A\u8D85\u51FA\u5355\u9898 8,000 \u5B57\u4E0A\u9650" : `\u70B9\u51FB${action}\u5230\u56DE\u7B54`,
         onClick: () => adoptText(opt.answer)
       },
-      /* @__PURE__ */ import_react12.default.createElement("span", { className: "hb-dec-option-text" }, /* @__PURE__ */ import_react12.default.createElement("strong", null, opt.key, ". ", opt.answer), opt.tradeoff && /* @__PURE__ */ import_react12.default.createElement("small", null, "\u6743\u8861\uFF1A", opt.tradeoff)),
-      /* @__PURE__ */ import_react12.default.createElement("span", { className: "hb-dec-option-action" }, alreadyIn ? /* @__PURE__ */ import_react12.default.createElement(IconCheck, { size: 14, stroke: 1.75, className: "hb-icon" }) : !optDisabled && /* @__PURE__ */ import_react12.default.createElement(IconPlus, { size: 14, stroke: 1.75, className: "hb-icon" }), action)
+      /* @__PURE__ */ import_react13.default.createElement("span", { className: "hb-dec-option-text" }, /* @__PURE__ */ import_react13.default.createElement("strong", null, opt.key, ". ", opt.answer), opt.tradeoff && /* @__PURE__ */ import_react13.default.createElement("small", null, "\u6743\u8861\uFF1A", opt.tradeoff)),
+      /* @__PURE__ */ import_react13.default.createElement("span", { className: "hb-dec-option-action" }, alreadyIn ? /* @__PURE__ */ import_react13.default.createElement(IconCheck, { size: 14, stroke: 1.75, className: "hb-icon" }) : !optDisabled && /* @__PURE__ */ import_react13.default.createElement(IconPlus, { size: 14, stroke: 1.75, className: "hb-icon" }), action)
     );
-  }) : /* @__PURE__ */ import_react12.default.createElement("p", { style: { margin: 0, fontSize: 13, whiteSpace: "pre-wrap" } }, thinkResult.reply)), confirm && /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-confirm", role: "group", "aria-label": "\u64A4\u9500\u91C7\u7528" }, /* @__PURE__ */ import_react12.default.createElement("p", null, "\u540C\u65F6\u64A4\u9500\u91C7\u7528\u540E\u7684\u7F16\u8F91\uFF0C\u6062\u590D\u539F\u56DE\u7B54\uFF1F"), /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", onClick: () => setConfirm(false) }, "\u4FDD\u7559\u7F16\u8F91"), /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-undo", onClick: restore }, "\u6062\u590D\u539F\u56DE\u7B54"))), reference && /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-suggestion" }, /* @__PURE__ */ import_react12.default.createElement("p", null, suggestion.answer), /* @__PURE__ */ import_react12.default.createElement("p", { className: "hb-dec-muted" }, suggestion.basis), /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-adopt", disabled: value === proposed, onClick: adopt }, value.includes(suggestion.answer) ? "\u5DF2\u586B\u5165" : value === proposed ? "\u8FFD\u52A0\u540E\u4F1A\u8D85\u51FA\u5B57\u6570\u4E0A\u9650" : value.trim() ? "\u8FFD\u52A0\u5230\u56DE\u7B54" : "\u91C7\u7528\u53C2\u8003\u7B54\u6848"), /* @__PURE__ */ import_react12.default.createElement("span", { className: "hb-dec-muted" }, "\u4EC5\u4F9B\u53C2\u8003\uFF0C\u4E0D\u4F1A\u81EA\u52A8\u63D0\u4EA4"))), /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-line hb-dec-pager" }, /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-prev", disabled: !index, onClick: () => open(visible[index - 1].id) }, "\u4E0A\u4E00\u9898"), !answered(q) && /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-skip", onClick: () => next(true) }, "\u8DF3\u8FC7"), /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-next", onClick: () => next(false) }, index === visible.length - 1 ? "\u8FD4\u56DE\u6458\u8981" : "\u4E0B\u4E00\u9898", /* @__PURE__ */ import_react12.default.createElement(ArrowRightIcon, { size: 14 }))))), devSection), children));
+  }) : /* @__PURE__ */ import_react13.default.createElement("p", { style: { margin: 0, fontSize: 13, whiteSpace: "pre-wrap" } }, thinkResult.reply)), confirm && /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-confirm", role: "group", "aria-label": "\u64A4\u9500\u91C7\u7528" }, /* @__PURE__ */ import_react13.default.createElement("p", null, "\u540C\u65F6\u64A4\u9500\u91C7\u7528\u540E\u7684\u7F16\u8F91\uFF0C\u6062\u590D\u539F\u56DE\u7B54\uFF1F"), /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", onClick: () => setConfirm(false) }, "\u4FDD\u7559\u7F16\u8F91"), /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-undo", onClick: restore }, "\u6062\u590D\u539F\u56DE\u7B54"))), reference && /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-suggestion" }, /* @__PURE__ */ import_react13.default.createElement("p", null, suggestion.answer), /* @__PURE__ */ import_react13.default.createElement("p", { className: "hb-dec-muted" }, suggestion.basis), /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-line" }, /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-adopt", disabled: value === proposed, onClick: adopt }, value.includes(suggestion.answer) ? "\u5DF2\u586B\u5165" : value === proposed ? "\u8FFD\u52A0\u540E\u4F1A\u8D85\u51FA\u5B57\u6570\u4E0A\u9650" : value.trim() ? "\u8FFD\u52A0\u5230\u56DE\u7B54" : "\u91C7\u7528\u53C2\u8003\u7B54\u6848"), /* @__PURE__ */ import_react13.default.createElement("span", { className: "hb-dec-muted" }, "\u4EC5\u4F9B\u53C2\u8003\uFF0C\u4E0D\u4F1A\u81EA\u52A8\u63D0\u4EA4"))), /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-line hb-dec-pager" }, /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-prev", disabled: !index, onClick: () => open(visible[index - 1].id) }, "\u4E0A\u4E00\u9898"), !answered(q) && /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-skip", onClick: () => next(true) }, "\u8DF3\u8FC7"), /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-next", onClick: () => next(false) }, index === visible.length - 1 ? "\u8FD4\u56DE\u6458\u8981" : "\u4E0B\u4E00\u9898", /* @__PURE__ */ import_react13.default.createElement(ArrowRightIcon, { size: 14 }))))), devSection), children));
 }
 function DecisionPanel(props) {
-  return /* @__PURE__ */ import_react12.default.createElement(RevisionForm, { key: `${props.storageScopeKey || "local"}:${props.task.id}`, ...props });
+  return /* @__PURE__ */ import_react13.default.createElement(RevisionForm, { key: `${props.storageScopeKey || "local"}:${props.task.id}`, ...props });
 }
 function RevisionForm({
   task,
@@ -6663,23 +6771,23 @@ function RevisionForm({
   hideBackLink = false
 }) {
   const audit = task.kind === "audit";
-  const notesRef = (0, import_react12.useRef)(null);
-  const pending = (0, import_react12.useRef)(false);
-  const [draft, setDraft] = (0, import_react12.useState)(() => readReply(task, void 0, storageScopeKey));
-  const [saved, setSaved] = (0, import_react12.useState)(true);
-  const [submitting, setSubmitting] = (0, import_react12.useState)(false);
-  const [review, setReview] = (0, import_react12.useState)(false);
-  const questions = (0, import_react12.useMemo)(() => decisionQuestions(task), [task]);
+  const notesRef = (0, import_react13.useRef)(null);
+  const pending = (0, import_react13.useRef)(false);
+  const [draft, setDraft] = (0, import_react13.useState)(() => readReply(task, void 0, storageScopeKey));
+  const [saved, setSaved] = (0, import_react13.useState)(true);
+  const [submitting, setSubmitting] = (0, import_react13.useState)(false);
+  const [review, setReview] = (0, import_react13.useState)(false);
+  const questions = (0, import_react13.useMemo)(() => decisionQuestions(task), [task]);
   const { notes, answers } = draft;
   const { body, count, ready, error } = decisionPayload(task, draft, extraNotes);
-  (0, import_react12.useEffect)(() => {
+  (0, import_react13.useEffect)(() => {
     if (!ready) setReview(false);
   }, [ready]);
   const update = (id, value) => setDraft((prev) => ({ ...prev, answers: { ...prev.answers, [id]: value } }));
-  (0, import_react12.useEffect)(() => {
+  (0, import_react13.useEffect)(() => {
     setSaved(saveReply(task, draft, void 0, storageScopeKey));
   }, [task.id, draft, storageScopeKey]);
-  (0, import_react12.useEffect)(() => {
+  (0, import_react13.useEffect)(() => {
     if (focusKey && !task.questions?.length) notesRef.current?.focus();
   }, [focusKey]);
   async function submit(event) {
@@ -6718,7 +6826,7 @@ function RevisionForm({
       onNotify(err.message, true);
     }
   }
-  return /* @__PURE__ */ import_react12.default.createElement(
+  return /* @__PURE__ */ import_react13.default.createElement(
     "form",
     {
       className: "hb-dec-panel",
@@ -6731,15 +6839,15 @@ function RevisionForm({
         }
       }
     },
-    /* @__PURE__ */ import_react12.default.createElement("fieldset", { disabled: submitting }, /* @__PURE__ */ import_react12.default.createElement(Questions, { ...{ task, answers, update, focusKey, count, onOpenQuestions, onBack, hideBackLink } }, playFeedback.length > 0 && /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-v2-feedback-tray", style: { marginTop: 14 } }, /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-v2-feedback-head" }, /* @__PURE__ */ import_react12.default.createElement("span", null, "\u5DF2\u5E26\u5165 ", playFeedback.length, " \u6761\u6C99\u76D2\u8BD5\u73A9\u610F\u89C1\uFF08\u751F\u6210\u65B0\u7248\u65F6\u5C06\u4E00\u5E76\u63D0\u4EA4\uFF09"), onChangePlayFeedback && /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-link", onClick: () => onChangePlayFeedback([]) }, "\u6E05\u7A7A\u5168\u90E8")), /* @__PURE__ */ import_react12.default.createElement("ul", null, playFeedback.map((item, idx) => /* @__PURE__ */ import_react12.default.createElement("li", { key: idx }, /* @__PURE__ */ import_react12.default.createElement("span", null, item), onChangePlayFeedback && /* @__PURE__ */ import_react12.default.createElement(
+    /* @__PURE__ */ import_react13.default.createElement("fieldset", { disabled: submitting }, /* @__PURE__ */ import_react13.default.createElement(Questions, { ...{ task, answers, update, focusKey, count, onOpenQuestions, onBack, hideBackLink } }, playFeedback.length > 0 && /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-v2-feedback-tray", style: { marginTop: 14 } }, /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-v2-feedback-head" }, /* @__PURE__ */ import_react13.default.createElement("span", null, "\u5DF2\u5E26\u5165 ", playFeedback.length, " \u6761\u6C99\u76D2\u8BD5\u73A9\u610F\u89C1\uFF08\u751F\u6210\u65B0\u7248\u65F6\u5C06\u4E00\u5E76\u63D0\u4EA4\uFF09"), onChangePlayFeedback && /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-link", onClick: () => onChangePlayFeedback([]) }, "\u6E05\u7A7A\u5168\u90E8")), /* @__PURE__ */ import_react13.default.createElement("ul", null, playFeedback.map((item, idx) => /* @__PURE__ */ import_react13.default.createElement("li", { key: idx }, /* @__PURE__ */ import_react13.default.createElement("span", null, item), onChangePlayFeedback && /* @__PURE__ */ import_react13.default.createElement(
       "button",
       {
         type: "button",
         "aria-label": "\u79FB\u9664\u8FD9\u6761\u8BD5\u73A9\u610F\u89C1",
         onClick: () => onChangePlayFeedback(playFeedback.filter((_, i) => i !== idx))
       },
-      /* @__PURE__ */ import_react12.default.createElement(IconX, { size: 13 })
-    ))))), canRefine && /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-edits" }, /* @__PURE__ */ import_react12.default.createElement("h2", null, /* @__PURE__ */ import_react12.default.createElement("label", { htmlFor: "hb-refine-notes" }, audit ? "\u8865\u5145\u91CD\u70B9\u68C0\u67E5\u65B9\u5411\uFF08\u9009\u586B\uFF09" : "\u8865\u5145\u65B0\u9700\u6C42\u6216\u4FEE\u6539\u610F\u89C1\uFF08\u9009\u586B\uFF09")), /* @__PURE__ */ import_react12.default.createElement(
+      /* @__PURE__ */ import_react13.default.createElement(IconX, { size: 13 })
+    ))))), canRefine && /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-edits" }, /* @__PURE__ */ import_react13.default.createElement("h2", null, /* @__PURE__ */ import_react13.default.createElement("label", { htmlFor: "hb-refine-notes" }, audit ? "\u8865\u5145\u91CD\u70B9\u68C0\u67E5\u65B9\u5411\uFF08\u9009\u586B\uFF09" : "\u8865\u5145\u65B0\u9700\u6C42\u6216\u4FEE\u6539\u610F\u89C1\uFF08\u9009\u586B\uFF09")), /* @__PURE__ */ import_react13.default.createElement(
       "textarea",
       {
         ref: notesRef,
@@ -6751,9 +6859,9 @@ function RevisionForm({
         onChange: (e) => setDraft({ ...draft, notes: e.target.value }),
         placeholder: audit ? "\u4F8B\u5982\uFF0C\u68C0\u67E5\u91CD\u590D\u63D0\u4EA4\u4F1A\u4E0D\u4F1A\u751F\u6210\u4E24\u5F20\u8BA2\u5355\u3002" : "\u4F8B\u5982\uFF0C\u5148\u751F\u6210\u8349\u7A3F\uFF0C\u53D1\u7ED9\u5BA2\u6237\u524D\u8BA9\u6211\u786E\u8BA4\u3002"
       }
-    ), /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-quick-title" }, "\u5FEB\u6377\u8FFD\u52A0\u5230\u4FEE\u6539\u610F\u89C1"), /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-quick hb-v2-quick-chips" }, (audit ? AUDIT_EDITS : PLAN_EDITS).map(([label, text3]) => {
+    ), /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-quick-title" }, "\u5FEB\u6377\u8FFD\u52A0\u5230\u4FEE\u6539\u610F\u89C1"), /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-quick hb-v2-quick-chips" }, (audit ? AUDIT_EDITS : PLAN_EDITS).map(([label, text3]) => {
       const next = addSuggestion(notes, text3, notesLimit);
-      return /* @__PURE__ */ import_react12.default.createElement(
+      return /* @__PURE__ */ import_react13.default.createElement(
         "button",
         {
           type: "button",
@@ -6765,10 +6873,10 @@ function RevisionForm({
             notesRef.current?.focus();
           }
         },
-        /* @__PURE__ */ import_react12.default.createElement(IconPlus, { size: 14, "aria-hidden": "true" }),
+        /* @__PURE__ */ import_react13.default.createElement(IconPlus, { size: 14, "aria-hidden": "true" }),
         label
       );
-    }))), extraNotes.trim() && playFeedback.length === 0 && /* @__PURE__ */ import_react12.default.createElement("details", { className: "hb-dec-rules" }, /* @__PURE__ */ import_react12.default.createElement("summary", null, "\u5DF2\u52A0\u5165\u4FEE\u6539\u7684\u89C4\u5219"), /* @__PURE__ */ import_react12.default.createElement("p", null, extraNotes)), !saved && (notes || count > 0) && /* @__PURE__ */ import_react12.default.createElement("p", { className: "hb-dec-error", role: "alert" }, "\u672C\u5730\u8349\u7A3F\u672A\u80FD\u4FDD\u5B58\uFF0C\u79BB\u5F00\u524D\u8BF7\u590D\u5236\u5185\u5BB9\u3002"), error && /* @__PURE__ */ import_react12.default.createElement("p", { className: "hb-dec-error", role: "alert" }, error), !canRefine ? /* @__PURE__ */ import_react12.default.createElement("p", { className: "hb-dec-muted" }, "\u539F\u59CB\u6750\u6599\u4E0D\u5B8C\u6574\uFF0C\u56DE\u7B54\u53EA\u80FD\u5728\u672C\u673A\u6682\u5B58\u3002\u8BF7\u65B0\u5EFA\u84DD\u56FE\u5E76\u5BFC\u5165\u9700\u6C42\u540E\u518D\u751F\u6210\u3002") : /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-footer" + (ready ? " is-ready" : "") }, /* @__PURE__ */ import_react12.default.createElement(
+    }))), extraNotes.trim() && playFeedback.length === 0 && /* @__PURE__ */ import_react13.default.createElement("details", { className: "hb-dec-rules" }, /* @__PURE__ */ import_react13.default.createElement("summary", null, "\u5DF2\u52A0\u5165\u4FEE\u6539\u7684\u89C4\u5219"), /* @__PURE__ */ import_react13.default.createElement("p", null, extraNotes)), !saved && (notes || count > 0) && /* @__PURE__ */ import_react13.default.createElement("p", { className: "hb-dec-error", role: "alert" }, "\u672C\u5730\u8349\u7A3F\u672A\u80FD\u4FDD\u5B58\uFF0C\u79BB\u5F00\u524D\u8BF7\u590D\u5236\u5185\u5BB9\u3002"), error && /* @__PURE__ */ import_react13.default.createElement("p", { className: "hb-dec-error", role: "alert" }, error), !canRefine ? /* @__PURE__ */ import_react13.default.createElement("p", { className: "hb-dec-muted" }, "\u539F\u59CB\u6750\u6599\u4E0D\u5B8C\u6574\uFF0C\u56DE\u7B54\u53EA\u80FD\u5728\u672C\u673A\u6682\u5B58\u3002\u8BF7\u65B0\u5EFA\u84DD\u56FE\u5E76\u5BFC\u5165\u9700\u6C42\u540E\u518D\u751F\u6210\u3002") : /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-footer" + (ready ? " is-ready" : "") }, /* @__PURE__ */ import_react13.default.createElement(
       "button",
       {
         type: "submit",
@@ -6778,24 +6886,24 @@ function RevisionForm({
         disabled: !ready || submitting
       },
       submitting ? "\u6B63\u5728\u63D0\u4EA4\u2026" : "\u751F\u6210\u7B2C " + ((task.revision || 1) + 1) + " \u7248",
-      /* @__PURE__ */ import_react12.default.createElement(ArrowRightIcon, null)
-    ), /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-footer-meta" }, ready && /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", className: "hb-dec-check", "aria-expanded": review, onClick: () => setReview(!review) }, review ? "\u6536\u8D77\u63D0\u4EA4\u5185\u5BB9" : count ? "\u6838\u5BF9 " + count + " \u4E2A\u56DE\u7B54" + (body.notes ? "\u548C\u4FEE\u6539\u8981\u6C42" : "") : "\u6838\u5BF9\u4FEE\u6539\u8981\u6C42", /* @__PURE__ */ import_react12.default.createElement(ChevronDownIcon, { className: "hb-dec-chev" })), /* @__PURE__ */ import_react12.default.createElement("p", { className: "hb-dec-muted" }, task.mock ? "\u79BB\u7EBF\u6F14\u793A\uFF0C\u4E0D\u8C03\u7528\u6A21\u578B\u3002" : audit ? "\u91CD\u65B0\u626B\u63CF\u9879\u76EE\u5E76\u8C03\u7528\u5F53\u524D\u6A21\u578B\u3002" : "\u5C06\u8C03\u7528\u5F53\u524D\u6A21\u578B\u3002", "\u539F\u7248\u4FDD\u7559\u3002")), ready && review && /* @__PURE__ */ import_react12.default.createElement("div", { className: "hb-dec-replies", role: "region", "aria-label": "\u672C\u6B21\u63D0\u4EA4\u5185\u5BB9" }, questions.filter((q) => body.answers[q.id]).map((q) => /* @__PURE__ */ import_react12.default.createElement("div", { key: q.id }, /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", onClick: () => {
+      /* @__PURE__ */ import_react13.default.createElement(ArrowRightIcon, null)
+    ), /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-footer-meta" }, ready && /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", className: "hb-dec-check", "aria-expanded": review, onClick: () => setReview(!review) }, review ? "\u6536\u8D77\u63D0\u4EA4\u5185\u5BB9" : count ? "\u6838\u5BF9 " + count + " \u4E2A\u56DE\u7B54" + (body.notes ? "\u548C\u4FEE\u6539\u8981\u6C42" : "") : "\u6838\u5BF9\u4FEE\u6539\u8981\u6C42", /* @__PURE__ */ import_react13.default.createElement(ChevronDownIcon, { className: "hb-dec-chev" })), /* @__PURE__ */ import_react13.default.createElement("p", { className: "hb-dec-muted" }, task.mock ? "\u79BB\u7EBF\u6F14\u793A\uFF0C\u4E0D\u8C03\u7528\u6A21\u578B\u3002" : audit ? "\u91CD\u65B0\u626B\u63CF\u9879\u76EE\u5E76\u8C03\u7528\u5F53\u524D\u6A21\u578B\u3002" : "\u5C06\u8C03\u7528\u5F53\u524D\u6A21\u578B\u3002", "\u539F\u7248\u4FDD\u7559\u3002")), ready && review && /* @__PURE__ */ import_react13.default.createElement("div", { className: "hb-dec-replies", role: "region", "aria-label": "\u672C\u6B21\u63D0\u4EA4\u5185\u5BB9" }, questions.filter((q) => body.answers[q.id]).map((q) => /* @__PURE__ */ import_react13.default.createElement("div", { key: q.id }, /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", onClick: () => {
       setReview(false);
       onOpenQuestions(q.id);
-    } }, q.text, " ", /* @__PURE__ */ import_react12.default.createElement(ArrowRightIcon, { size: 14 })), /* @__PURE__ */ import_react12.default.createElement("p", null, body.answers[q.id]))), body.notes && /* @__PURE__ */ import_react12.default.createElement("div", null, /* @__PURE__ */ import_react12.default.createElement("button", { type: "button", onClick: () => {
+    } }, q.text, " ", /* @__PURE__ */ import_react13.default.createElement(ArrowRightIcon, { size: 14 })), /* @__PURE__ */ import_react13.default.createElement("p", null, body.answers[q.id]))), body.notes && /* @__PURE__ */ import_react13.default.createElement("div", null, /* @__PURE__ */ import_react13.default.createElement("button", { type: "button", onClick: () => {
       setReview(false);
       notesRef.current?.focus();
-    } }, "\u4FEE\u6539\u8981\u6C42 ", /* @__PURE__ */ import_react12.default.createElement(ArrowRightIcon, { size: 14 })), /* @__PURE__ */ import_react12.default.createElement("p", null, body.notes))))))
+    } }, "\u4FEE\u6539\u8981\u6C42 ", /* @__PURE__ */ import_react13.default.createElement(ArrowRightIcon, { size: 14 })), /* @__PURE__ */ import_react13.default.createElement("p", null, body.notes))))))
   );
 }
 
 // src/client/components/DeliverablesSheet.jsx
-var import_react14 = __toESM(require("react"), 1);
+var import_react15 = __toESM(require("react"), 1);
 
 // src/client/components/LiveSample.jsx
-var import_react13 = __toESM(require("react"), 1);
+var import_react14 = __toESM(require("react"), 1);
 function SheetDialog({ title, children, onClose, wide = false }) {
-  return /* @__PURE__ */ import_react13.default.createElement(PanelDialog, { title, onClose, wide }, children);
+  return /* @__PURE__ */ import_react14.default.createElement(PanelDialog, { title, onClose, wide }, children);
 }
 
 // src/client/components/DeliverablesSheet.jsx
@@ -6823,14 +6931,14 @@ var ROLES = [
   }
 ];
 function DeliverablesSheet({ task, onClose, onStartDshHandoff, onNotify }) {
-  const [preview, setPreview] = (0, import_react14.useState)(null);
-  const [loadingPreview, setLoadingPreview] = (0, import_react14.useState)(true);
-  const [previewError, setPreviewError] = (0, import_react14.useState)("");
-  const [activeDoc, setActiveDoc] = (0, import_react14.useState)(null);
-  const [loadingDoc, setLoadingDoc] = (0, import_react14.useState)(false);
-  const [riskConfirmed, setRiskConfirmed] = (0, import_react14.useState)(false);
-  const [checkAttempt, setCheckAttempt] = (0, import_react14.useState)(0);
-  (0, import_react14.useEffect)(() => {
+  const [preview, setPreview] = (0, import_react15.useState)(null);
+  const [loadingPreview, setLoadingPreview] = (0, import_react15.useState)(true);
+  const [previewError, setPreviewError] = (0, import_react15.useState)("");
+  const [activeDoc, setActiveDoc] = (0, import_react15.useState)(null);
+  const [loadingDoc, setLoadingDoc] = (0, import_react15.useState)(false);
+  const [riskConfirmed, setRiskConfirmed] = (0, import_react15.useState)(false);
+  const [checkAttempt, setCheckAttempt] = (0, import_react15.useState)(0);
+  (0, import_react15.useEffect)(() => {
     let live = true;
     setLoadingPreview(true);
     setPreviewError("");
@@ -6862,7 +6970,7 @@ function DeliverablesSheet({ task, onClose, onStartDshHandoff, onNotify }) {
   const hasWarnings = warnings.length > 0;
   const zipBlocked = loadingPreview || Boolean(previewError) || !preview || hasWarnings && !riskConfirmed;
   const zipBlockedLabel = loadingPreview ? "\u5B89\u5168\u68C0\u67E5\u4E2D\u2026" : previewError || !preview ? "\u68C0\u67E5\u5931\u8D25\uFF0C\u6682\u4E0D\u53EF\u4E0B\u8F7D" : "\u8BF7\u5148\u786E\u8BA4\u63D0\u9192";
-  return /* @__PURE__ */ import_react14.default.createElement(SheetDialog, { title: `\u5BFC\u51FA\u4E0E\u4EA4\u63A5 \xB7 \u7B2C ${task.revision || 1} \u7248`, onClose }, activeDoc ? /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-doc-preview" }, /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-doc-preview-bar" }, /* @__PURE__ */ import_react14.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => setActiveDoc(null) }, "\u8FD4\u56DE\u5BFC\u51FA\u6E05\u5355"), /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-actions-row" }, /* @__PURE__ */ import_react14.default.createElement(
+  return /* @__PURE__ */ import_react15.default.createElement(SheetDialog, { title: `\u5BFC\u51FA\u4E0E\u4EA4\u63A5 \xB7 \u7B2C ${task.revision || 1} \u7248`, onClose }, activeDoc ? /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-doc-preview" }, /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-doc-preview-bar" }, /* @__PURE__ */ import_react15.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => setActiveDoc(null) }, "\u8FD4\u56DE\u5BFC\u51FA\u6E05\u5355"), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-actions-row" }, /* @__PURE__ */ import_react15.default.createElement(
     "button",
     {
       type: "button",
@@ -6877,33 +6985,33 @@ function DeliverablesSheet({ task, onClose, onStartDshHandoff, onNotify }) {
       }
     },
     "\u590D\u5236\u5168\u6587"
-  ), /* @__PURE__ */ import_react14.default.createElement("a", { className: "hb-btn hb-btn-primary hb-btn-sm", href: deliverableUrl(task.id, activeDoc.id, true), download: activeDoc.filename }, /* @__PURE__ */ import_react14.default.createElement(IconDownload, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u4E0B\u8F7D ", activeDoc.filename))), /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-doc-scroll" }, /* @__PURE__ */ import_react14.default.createElement(Markdown, { source: activeDoc.text }))) : /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-deliv" }, /* @__PURE__ */ import_react14.default.createElement("p", { className: "hb-v2-deliv-lead" }, "\u540C\u4E00\u4EFD\u7ED3\u6784\u5316\u84DD\u56FE\uFF08\u7B2C ", task.revision || 1, " \u7248\uFF09\u6309\u89D2\u8272\u81EA\u52A8\u751F\u6210\u5BF9\u5E94\u6587\u6863\uFF0C\u4FDD\u8BC1\u8BC4\u5BA1\u3001\u6C47\u62A5\u4E0E\u7814\u53D1\u4EA4\u63A5\u53E3\u5F84\u5B8C\u5168\u4E00\u81F4\u3002"), preview?.pendingCounts?.user > 0 && /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-deliv-pending-note" }, /* @__PURE__ */ import_react14.default.createElement("span", null, "\u672C\u7248\u8FD8\u6709 ", /* @__PURE__ */ import_react14.default.createElement("strong", null, preview.pendingCounts.user, " \u9879"), " \u4E1A\u52A1\u7EC6\u8282\u5F85\u62CD\u677F\uFF0C\u53EF\u4EE5\u76F4\u63A5\u5BFC\u51FA\u8BC4\u5BA1\uFF0C\u4E5F\u53EF\u4EE5\u5148\u56DE\u300C02 \u62CD\u677F\u4E0E\u4FEE\u8BA2\u300D\u8865\u5168\u540E\u518D\u5BFC\u7EC8\u7248\u3002")), /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-role-grid" }, ROLES.map((role) => {
+  ), /* @__PURE__ */ import_react15.default.createElement("a", { className: "hb-btn hb-btn-primary hb-btn-sm", href: deliverableUrl(task.id, activeDoc.id, true), download: activeDoc.filename }, /* @__PURE__ */ import_react15.default.createElement(IconDownload, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u4E0B\u8F7D ", activeDoc.filename))), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-doc-scroll" }, /* @__PURE__ */ import_react15.default.createElement(Markdown, { source: activeDoc.text }))) : /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-deliv" }, /* @__PURE__ */ import_react15.default.createElement("p", { className: "hb-v2-deliv-lead" }, "\u540C\u4E00\u4EFD\u7ED3\u6784\u5316\u84DD\u56FE\uFF08\u7B2C ", task.revision || 1, " \u7248\uFF09\u6309\u89D2\u8272\u81EA\u52A8\u751F\u6210\u5BF9\u5E94\u6587\u6863\uFF0C\u4FDD\u8BC1\u8BC4\u5BA1\u3001\u6C47\u62A5\u4E0E\u7814\u53D1\u4EA4\u63A5\u53E3\u5F84\u5B8C\u5168\u4E00\u81F4\u3002"), preview?.pendingCounts?.user > 0 && /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-deliv-pending-note" }, /* @__PURE__ */ import_react15.default.createElement("span", null, "\u672C\u7248\u8FD8\u6709 ", /* @__PURE__ */ import_react15.default.createElement("strong", null, preview.pendingCounts.user, " \u9879"), " \u4E1A\u52A1\u7EC6\u8282\u5F85\u62CD\u677F\uFF0C\u53EF\u4EE5\u76F4\u63A5\u5BFC\u51FA\u8BC4\u5BA1\uFF0C\u4E5F\u53EF\u4EE5\u5148\u56DE\u300C02 \u62CD\u677F\u4E0E\u4FEE\u8BA2\u300D\u8865\u5168\u540E\u518D\u5BFC\u7EC8\u7248\u3002")), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-role-grid" }, ROLES.map((role) => {
     const Icon = role.icon;
-    return /* @__PURE__ */ import_react14.default.createElement("div", { key: role.id, className: "hb-v2-role-card" }, /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-role-icon" }, /* @__PURE__ */ import_react14.default.createElement(Icon, { size: 20, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-role-body" }, /* @__PURE__ */ import_react14.default.createElement("strong", null, role.title), /* @__PURE__ */ import_react14.default.createElement("p", null, role.subtitle)), /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-role-actions" }, /* @__PURE__ */ import_react14.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", disabled: loadingDoc, onClick: () => openPreview(role) }, "\u9884\u89C8"), /* @__PURE__ */ import_react14.default.createElement("a", { className: "hb-btn hb-btn-sm", href: deliverableUrl(task.id, role.id, true), download: role.filename }, /* @__PURE__ */ import_react14.default.createElement(IconDownload, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u4E0B\u8F7D")));
-  })), /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-zip-box" }, /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-zip-head" }, /* @__PURE__ */ import_react14.default.createElement("div", null, /* @__PURE__ */ import_react14.default.createElement("h3", null, /* @__PURE__ */ import_react14.default.createElement(IconPackage, { size: 16, stroke: 1.75, className: "hb-icon" }), " \u4E00\u952E\u5F00\u53D1\u4EA4\u4ED8\u5305\uFF08.zip\uFF09"), /* @__PURE__ */ import_react14.default.createElement("p", null, "\u5305\u542B PRD\u3001\u5B8C\u6574\u65B9\u6848\u3001\u4EA7\u54C1\u8BC4\u5BA1\u7A3F\u3001\u8FED\u4EE3\u8BB0\u5F55\u3001\u5F00\u53D1\u5F00\u5DE5\u6307\u4EE4\uFF0C\u4EE5\u53CA\u81EA\u52A8\u8865\u9F50\u4F9D\u8D56\u7684\u53C2\u8003\u7EC4\u4EF6\u6E90\u7801\u3002")), zipBlocked ? /* @__PURE__ */ import_react14.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary", disabled: true }, /* @__PURE__ */ import_react14.default.createElement(IconDownload, { size: 16, stroke: 1.75, className: "hb-icon" }), zipBlockedLabel) : /* @__PURE__ */ import_react14.default.createElement(
+    return /* @__PURE__ */ import_react15.default.createElement("div", { key: role.id, className: "hb-v2-role-card" }, /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-role-icon" }, /* @__PURE__ */ import_react15.default.createElement(Icon, { size: 20, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-role-body" }, /* @__PURE__ */ import_react15.default.createElement("strong", null, role.title), /* @__PURE__ */ import_react15.default.createElement("p", null, role.subtitle)), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-role-actions" }, /* @__PURE__ */ import_react15.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", disabled: loadingDoc, onClick: () => openPreview(role) }, "\u9884\u89C8"), /* @__PURE__ */ import_react15.default.createElement("a", { className: "hb-btn hb-btn-sm", href: deliverableUrl(task.id, role.id, true), download: role.filename }, /* @__PURE__ */ import_react15.default.createElement(IconDownload, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u4E0B\u8F7D")));
+  })), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-zip-box" }, /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-zip-head" }, /* @__PURE__ */ import_react15.default.createElement("div", null, /* @__PURE__ */ import_react15.default.createElement("h3", null, /* @__PURE__ */ import_react15.default.createElement(IconPackage, { size: 16, stroke: 1.75, className: "hb-icon" }), " \u4E00\u952E\u5F00\u53D1\u4EA4\u4ED8\u5305\uFF08.zip\uFF09"), /* @__PURE__ */ import_react15.default.createElement("p", null, "\u5305\u542B PRD\u3001\u5B8C\u6574\u65B9\u6848\u3001\u4EA7\u54C1\u8BC4\u5BA1\u7A3F\u3001\u8FED\u4EE3\u8BB0\u5F55\u3001\u5F00\u53D1\u5F00\u5DE5\u6307\u4EE4\uFF0C\u4EE5\u53CA\u81EA\u52A8\u8865\u9F50\u4F9D\u8D56\u7684\u53C2\u8003\u7EC4\u4EF6\u6E90\u7801\u3002")), zipBlocked ? /* @__PURE__ */ import_react15.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary", disabled: true }, /* @__PURE__ */ import_react15.default.createElement(IconDownload, { size: 16, stroke: 1.75, className: "hb-icon" }), zipBlockedLabel) : /* @__PURE__ */ import_react15.default.createElement(
     "a",
     {
       className: "hb-btn hb-btn-primary",
       href: handoffZipUrl(task.id, hasWarnings && riskConfirmed, preview?.safetyToken || ""),
       download: preview?.filename || "blueprint-handoff.zip"
     },
-    /* @__PURE__ */ import_react14.default.createElement(IconDownload, { size: 16, stroke: 1.75, className: "hb-icon" }),
+    /* @__PURE__ */ import_react15.default.createElement(IconDownload, { size: 16, stroke: 1.75, className: "hb-icon" }),
     "\u4E0B\u8F7D\u4EA4\u4ED8\u5305"
-  )), loadingPreview ? /* @__PURE__ */ import_react14.default.createElement("p", { className: "hb-meta-muted", style: { marginTop: 10 } }, "\u6B63\u5728\u68C0\u67E5\u4EA4\u4ED8\u5305\u6E05\u5355\u4E0E\u5BFC\u51FA\u524D\u5B89\u5168\u95E8\u7981\u2026") : previewError ? /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-banner is-err", role: "alert", style: { margin: "10px 0 6px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10 } }, /* @__PURE__ */ import_react14.default.createElement("span", null, "\u5BFC\u51FA\u524D\u5B89\u5168\u68C0\u67E5\u5931\u8D25\uFF0C\u6682\u4E0D\u5141\u8BB8\u4E0B\u8F7D\uFF1A", previewError), /* @__PURE__ */ import_react14.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => setCheckAttempt((n) => n + 1) }, "\u91CD\u65B0\u68C0\u67E5")) : preview && /* @__PURE__ */ import_react14.default.createElement(import_react14.default.Fragment, null, hasWarnings ? /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-banner is-warn", style: { margin: "10px 0 6px" } }, /* @__PURE__ */ import_react14.default.createElement("div", { style: { display: "flex", alignItems: "flex-start", gap: 8 } }, /* @__PURE__ */ import_react14.default.createElement(IconAlertTriangle, { size: 16, stroke: 1.75, className: "hb-icon", style: { marginTop: 2 } }), /* @__PURE__ */ import_react14.default.createElement("div", { style: { flex: 1, minWidth: 0 } }, /* @__PURE__ */ import_react14.default.createElement("strong", null, "\u5BFC\u51FA\u524D\u5B89\u5168\u95E8\u7981\u63D0\u9192\uFF08\u5171 ", warnings.length, " \u5904\uFF09"), /* @__PURE__ */ import_react14.default.createElement("ul", { className: "hb-e1-warning-list" }, warnings.map((w, i) => /* @__PURE__ */ import_react14.default.createElement("li", { key: i }, w.file, "\uFF1A", w.reason))), /* @__PURE__ */ import_react14.default.createElement("label", { className: "hb-e1-safety-confirm" }, /* @__PURE__ */ import_react14.default.createElement(
+  )), loadingPreview ? /* @__PURE__ */ import_react15.default.createElement("p", { className: "hb-meta-muted", style: { marginTop: 10 } }, "\u6B63\u5728\u68C0\u67E5\u4EA4\u4ED8\u5305\u6E05\u5355\u4E0E\u5BFC\u51FA\u524D\u5B89\u5168\u95E8\u7981\u2026") : previewError ? /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-banner is-err", role: "alert", style: { margin: "10px 0 6px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10 } }, /* @__PURE__ */ import_react15.default.createElement("span", null, "\u5BFC\u51FA\u524D\u5B89\u5168\u68C0\u67E5\u5931\u8D25\uFF0C\u6682\u4E0D\u5141\u8BB8\u4E0B\u8F7D\uFF1A", previewError), /* @__PURE__ */ import_react15.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => setCheckAttempt((n) => n + 1) }, "\u91CD\u65B0\u68C0\u67E5")) : preview && /* @__PURE__ */ import_react15.default.createElement(import_react15.default.Fragment, null, hasWarnings ? /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-banner is-warn", style: { margin: "10px 0 6px" } }, /* @__PURE__ */ import_react15.default.createElement("div", { style: { display: "flex", alignItems: "flex-start", gap: 8 } }, /* @__PURE__ */ import_react15.default.createElement(IconAlertTriangle, { size: 16, stroke: 1.75, className: "hb-icon", style: { marginTop: 2 } }), /* @__PURE__ */ import_react15.default.createElement("div", { style: { flex: 1, minWidth: 0 } }, /* @__PURE__ */ import_react15.default.createElement("strong", null, "\u5BFC\u51FA\u524D\u5B89\u5168\u95E8\u7981\u63D0\u9192\uFF08\u5171 ", warnings.length, " \u5904\uFF09"), /* @__PURE__ */ import_react15.default.createElement("ul", { className: "hb-e1-warning-list" }, warnings.map((w, i) => /* @__PURE__ */ import_react15.default.createElement("li", { key: i }, w.file, "\uFF1A", w.reason))), /* @__PURE__ */ import_react15.default.createElement("label", { className: "hb-e1-safety-confirm" }, /* @__PURE__ */ import_react15.default.createElement(
     "input",
     {
       type: "checkbox",
       checked: riskConfirmed,
       onChange: (e) => setRiskConfirmed(e.target.checked)
     }
-  ), /* @__PURE__ */ import_react14.default.createElement("span", null, "\u6211\u5DF2\u9010\u6761\u6838\u5BF9\u4EE5\u4E0A\u5168\u90E8 ", warnings.length, " \u5904\u654F\u611F\u5185\u5BB9\u63D0\u9192\uFF0C\u786E\u8BA4\u5BFC\u51FA\u4EA4\u4ED8\u5305"))))) : /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-safe-ok" }, /* @__PURE__ */ import_react14.default.createElement(IconShieldCheck, { size: 16, stroke: 1.75, className: "hb-icon" }), " \u5DF2\u5B8C\u6210\u654F\u611F\u5B57\u6BB5\u9884\u68C0\uFF0C\u672A\u53D1\u73B0\u5BC6\u94A5\u3001\u79C1\u94A5\u6216\u672C\u673A\u7EDD\u5BF9\u8DEF\u5F84\u6CC4\u9732\u3002"), /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-zip-meta" }, /* @__PURE__ */ import_react14.default.createElement("span", null, "\u5171 ", preview.manifest?.length || 0, " \u4E2A\u6587\u4EF6"), /* @__PURE__ */ import_react14.default.createElement("span", null, "\xB7 \u53C2\u8003\u7EC4\u4EF6 ", preview.componentIds?.length || 0, " \u4E2A\uFF08", preview.componentIds?.join(", "), "\uFF09"), /* @__PURE__ */ import_react14.default.createElement("span", null, "\xB7 \u5F85\u786E\u8BA4\uFF1A\u4E1A\u52A1 ", preview.pendingCounts?.user || 0, " / \u6280\u672F ", preview.pendingCounts?.dev || 0)), /* @__PURE__ */ import_react14.default.createElement("details", { className: "hb-v2-manifest" }, /* @__PURE__ */ import_react14.default.createElement("summary", null, "\u67E5\u770B\u6253\u5305\u6587\u4EF6\u6E05\u5355"), /* @__PURE__ */ import_react14.default.createElement("ul", null, (preview.manifest || []).map((f) => /* @__PURE__ */ import_react14.default.createElement("li", { key: f.name }, /* @__PURE__ */ import_react14.default.createElement("code", null, f.name), /* @__PURE__ */ import_react14.default.createElement("span", null, (f.bytes / 1024).toFixed(1), " KB"))))))), /* @__PURE__ */ import_react14.default.createElement("div", { className: "hb-v2-deliv-foot" }, /* @__PURE__ */ import_react14.default.createElement("button", { type: "button", className: "hb-btn", onClick: () => {
+  ), /* @__PURE__ */ import_react15.default.createElement("span", null, "\u6211\u5DF2\u9010\u6761\u6838\u5BF9\u4EE5\u4E0A\u5168\u90E8 ", warnings.length, " \u5904\u654F\u611F\u5185\u5BB9\u63D0\u9192\uFF0C\u786E\u8BA4\u5BFC\u51FA\u4EA4\u4ED8\u5305"))))) : /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-safe-ok" }, /* @__PURE__ */ import_react15.default.createElement(IconShieldCheck, { size: 16, stroke: 1.75, className: "hb-icon" }), " \u5DF2\u5B8C\u6210\u654F\u611F\u5B57\u6BB5\u9884\u68C0\uFF0C\u672A\u53D1\u73B0\u5BC6\u94A5\u3001\u79C1\u94A5\u6216\u672C\u673A\u7EDD\u5BF9\u8DEF\u5F84\u6CC4\u9732\u3002"), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-zip-meta" }, /* @__PURE__ */ import_react15.default.createElement("span", null, "\u5171 ", preview.manifest?.length || 0, " \u4E2A\u6587\u4EF6"), /* @__PURE__ */ import_react15.default.createElement("span", null, "\xB7 \u53C2\u8003\u7EC4\u4EF6 ", preview.componentIds?.length || 0, " \u4E2A\uFF08", preview.componentIds?.join(", "), "\uFF09"), /* @__PURE__ */ import_react15.default.createElement("span", null, "\xB7 \u5F85\u786E\u8BA4\uFF1A\u4E1A\u52A1 ", preview.pendingCounts?.user || 0, " / \u6280\u672F ", preview.pendingCounts?.dev || 0)), /* @__PURE__ */ import_react15.default.createElement("details", { className: "hb-v2-manifest" }, /* @__PURE__ */ import_react15.default.createElement("summary", null, "\u67E5\u770B\u6253\u5305\u6587\u4EF6\u6E05\u5355"), /* @__PURE__ */ import_react15.default.createElement("ul", null, (preview.manifest || []).map((f) => /* @__PURE__ */ import_react15.default.createElement("li", { key: f.name }, /* @__PURE__ */ import_react15.default.createElement("code", null, f.name), /* @__PURE__ */ import_react15.default.createElement("span", null, (f.bytes / 1024).toFixed(1), " KB"))))))), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-v2-deliv-foot" }, /* @__PURE__ */ import_react15.default.createElement("button", { type: "button", className: "hb-btn", onClick: () => {
     onClose?.();
     onStartDshHandoff?.();
-  } }, "\u76F4\u63A5\u5728 DSH \u5BF9\u8BDD\u4E2D\u7EE7\u7EED\u5F00\u53D1 ", /* @__PURE__ */ import_react14.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react14.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost", onClick: onClose }, "\u5173\u95ED"))));
+  } }, "\u76F4\u63A5\u5728 DSH \u5BF9\u8BDD\u4E2D\u7EE7\u7EED\u5F00\u53D1 ", /* @__PURE__ */ import_react15.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react15.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost", onClick: onClose }, "\u5173\u95ED"))));
 }
 
 // src/client/components/ExecutionPathSidebar.jsx
-var import_react15 = __toESM(require("react"), 1);
+var import_react16 = __toESM(require("react"), 1);
 
 // src/client/process.js
 var STAGES = {
@@ -7097,15 +7205,15 @@ function computeSidebarTooltipStyle(rect, asideRect, rootRect) {
   return placeBelow ? { left: `${left}px`, top: `${Math.min(bounds.height - 160, rect.bottom - bounds.top + 8)}px`, width: `${width}px` } : { left: `${left}px`, top: `${Math.max(12, relTop - 8)}px`, width: `${width}px`, transform: "translateY(-100%)" };
 }
 function LiveTimer({ startedAt }) {
-  const [now2, setNow] = (0, import_react15.useState)(Date.now);
-  (0, import_react15.useEffect)(() => {
+  const [now2, setNow] = (0, import_react16.useState)(Date.now);
+  (0, import_react16.useEffect)(() => {
     if (!startedAt) return void 0;
     setNow(Date.now());
     const timer = setInterval(() => setNow(Date.now()), 500);
     return () => clearInterval(timer);
   }, [startedAt]);
   if (!startedAt) return null;
-  return /* @__PURE__ */ import_react15.default.createElement("span", null, fmtCompactDuration(Math.max(0, now2 - startedAt)));
+  return /* @__PURE__ */ import_react16.default.createElement("span", null, fmtCompactDuration(Math.max(0, now2 - startedAt)));
 }
 function modeBadgeText(task) {
   if (!task) return "\u6807\u51C6\u84DD\u56FE";
@@ -7125,14 +7233,14 @@ function ExecutionPathSidebar({
   onOpenComponent,
   Portal
 }) {
-  const [hovered, setHovered] = (0, import_react15.useState)(null);
+  const [hovered, setHovered] = (0, import_react16.useState)(null);
   const { rootRef, setTooltip } = usePanelOverlay();
   useTopEscape(Boolean(open && isOverlay), onClose);
-  (0, import_react15.useEffect)(() => {
+  (0, import_react16.useEffect)(() => {
     if (!open) setHovered(null);
   }, [open]);
   const trace = Array.isArray(task?.trace) ? task.trace : [];
-  const { decisions } = (0, import_react15.useMemo)(() => processData(task || {}), [task]);
+  const { decisions } = (0, import_react16.useMemo)(() => processData(task || {}), [task]);
   const included = trace.filter((n) => n.included);
   const visibleTrace = trace.filter((n) => !(n.conditional && n.status === "conditional"));
   const doneCount = included.filter((n) => n.status === "done").length;
@@ -7140,7 +7248,7 @@ function ExecutionPathSidebar({
   const isLive = task?.status === "running" || task?.status === "stopping";
   const runningNode = isLive ? trace.find((n) => n.status === "running") : null;
   const pct = isCompleted ? 100 : included.length ? Math.round(doneCount / included.length * 100) : 0;
-  const effectiveDecisions = (0, import_react15.useMemo)(() => {
+  const effectiveDecisions = (0, import_react16.useMemo)(() => {
     const fromStage = task?.stageOutputs?.rules?.components;
     if (Array.isArray(fromStage) && fromStage.length) return fromStage;
     const fromResult = task?.result?.components;
@@ -7148,7 +7256,7 @@ function ExecutionPathSidebar({
     if (Array.isArray(task?.components) && task.components.length) return task.components;
     return decisions;
   }, [task?.stageOutputs?.rules?.components, task?.result?.components, task?.components, decisions]);
-  const decisionMap = (0, import_react15.useMemo)(
+  const decisionMap = (0, import_react16.useMemo)(
     () => new Map((effectiveDecisions || []).map((d) => [d.id, d])),
     [effectiveDecisions]
   );
@@ -7167,7 +7275,7 @@ function ExecutionPathSidebar({
     setHovered({ kind: "comp", id: comp.id, style: computeSidebarTooltipStyle(rect, asideRect, rootRect) });
   };
   const clearTip = () => setHovered(null);
-  const tip = (0, import_react15.useMemo)(() => {
+  const tip = (0, import_react16.useMemo)(() => {
     if (!hovered || !open) return null;
     if (hovered.kind === "stage") {
       const node = trace.find((n) => n.id === hovered.id);
@@ -7209,31 +7317,31 @@ function ExecutionPathSidebar({
     }
     return null;
   }, [hovered, open, trace, isLive, task?.status, allComponents, decisionMap, onOpenComponent]);
-  (0, import_react15.useEffect)(() => {
+  (0, import_react16.useEffect)(() => {
     if (tip && open) {
       setTooltip(
-        /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-tooltip", style: tip.style, role: "tooltip" }, /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-tooltip-head" }, /* @__PURE__ */ import_react15.default.createElement("strong", null, tip.title), /* @__PURE__ */ import_react15.default.createElement("span", { className: `hb-e1-pill is-${tip.status}` }, tip.pill)), /* @__PURE__ */ import_react15.default.createElement("p", { className: "hb-e1-tooltip-desc" }, tip.desc), tip.path && /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-tooltip-path" }, tip.path), tip.meta.length > 0 && /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-tooltip-meta" }, tip.meta.map((m, i) => /* @__PURE__ */ import_react15.default.createElement("span", { key: i }, m))))
+        /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-tooltip", style: tip.style, role: "tooltip" }, /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-tooltip-head" }, /* @__PURE__ */ import_react16.default.createElement("strong", null, tip.title), /* @__PURE__ */ import_react16.default.createElement("span", { className: `hb-e1-pill is-${tip.status}` }, tip.pill)), /* @__PURE__ */ import_react16.default.createElement("p", { className: "hb-e1-tooltip-desc" }, tip.desc), tip.path && /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-tooltip-path" }, tip.path), tip.meta.length > 0 && /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-tooltip-meta" }, tip.meta.map((m, i) => /* @__PURE__ */ import_react16.default.createElement("span", { key: i }, m))))
       );
     } else {
       setTooltip(null);
     }
     return () => setTooltip(null);
   }, [tip, open, setTooltip]);
-  return /* @__PURE__ */ import_react15.default.createElement(import_react15.default.Fragment, null, isOverlay && open && /* @__PURE__ */ import_react15.default.createElement(
+  return /* @__PURE__ */ import_react16.default.createElement(import_react16.default.Fragment, null, isOverlay && open && /* @__PURE__ */ import_react16.default.createElement(
     "div",
     {
       className: "hb-e1-scrim",
       "aria-hidden": "true",
       onClick: onClose
     }
-  ), /* @__PURE__ */ import_react15.default.createElement(
+  ), /* @__PURE__ */ import_react16.default.createElement(
     "aside",
     {
       className: `hb-e1-path-aside ${open ? "is-open" : "is-closed"} ${isOverlay ? "is-overlay" : "is-docked"}`,
       "aria-label": "\u6267\u884C\u8DEF\u5F84",
       "aria-hidden": !open
     },
-    /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-path-inner" }, /* @__PURE__ */ import_react15.default.createElement("header", { className: "hb-e1-path-head" }, /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-path-title-row" }, /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-path-title" }, /* @__PURE__ */ import_react15.default.createElement("span", { className: `hb-e1-path-spark ${isLive ? "is-live" : ""}` }, /* @__PURE__ */ import_react15.default.createElement(IconSparkles, { size: 14, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react15.default.createElement("h2", null, "\u6267\u884C\u8DEF\u5F84"), /* @__PURE__ */ import_react15.default.createElement("span", { className: "hb-e1-mode-tag" }, modeBadgeText(task))), /* @__PURE__ */ import_react15.default.createElement(
+    /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-path-inner" }, /* @__PURE__ */ import_react16.default.createElement("header", { className: "hb-e1-path-head" }, /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-path-title-row" }, /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-path-title" }, /* @__PURE__ */ import_react16.default.createElement("span", { className: `hb-e1-path-spark ${isLive ? "is-live" : ""}` }, /* @__PURE__ */ import_react16.default.createElement(IconSparkles, { size: 14, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react16.default.createElement("h2", null, "\u6267\u884C\u8DEF\u5F84"), /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-e1-mode-tag" }, modeBadgeText(task))), /* @__PURE__ */ import_react16.default.createElement(
       "button",
       {
         type: "button",
@@ -7243,8 +7351,8 @@ function ExecutionPathSidebar({
         tabIndex: open ? 0 : -1,
         onClick: onClose
       },
-      /* @__PURE__ */ import_react15.default.createElement(IconX, { size: 16, stroke: 1.75, className: "hb-icon" })
-    )), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-path-stats" }, /* @__PURE__ */ import_react15.default.createElement("span", null, isLive ? `\u6267\u884C\u4E2D ${doneCount}/${included.length || 0} \u6B65` : `\u5DF2\u5B8C\u6210 ${doneCount}/${included.length || 0} \u6B65`), !isLive && !task?.mock && fmtTokensShort(budget).text && /* @__PURE__ */ import_react15.default.createElement("span", { className: "hb-e1-path-tokens", title: fmtTokensShort(budget).title }, /* @__PURE__ */ import_react15.default.createElement(IconCpu, { size: 14, stroke: 1.75, className: "hb-icon" }), fmtTokensShort(budget).text)), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-path-bar", role: "progressbar", "aria-label": "\u6267\u884C\u8FDB\u5EA6", "aria-valuenow": pct, "aria-valuemin": 0, "aria-valuemax": 100 }, /* @__PURE__ */ import_react15.default.createElement("div", { className: `hb-e1-path-bar-fill ${isLive ? "is-live" : ""}`, style: { width: `${pct}%` } }))), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-path-body", onScroll: clearTip }, visibleTrace.length === 0 ? /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-path-empty" }, "\u6682\u65E0\u6267\u884C\u6B65\u9AA4\u8BB0\u5F55") : /* @__PURE__ */ import_react15.default.createElement("ol", { className: "hb-e1-nodes", "aria-label": "\u6267\u884C\u6B65\u9AA4\u8F68\u8FF9" }, visibleTrace.map((node, idx) => {
+      /* @__PURE__ */ import_react16.default.createElement(IconX, { size: 16, stroke: 1.75, className: "hb-icon" })
+    )), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-path-stats" }, /* @__PURE__ */ import_react16.default.createElement("span", null, isLive ? `\u6267\u884C\u4E2D ${doneCount}/${included.length || 0} \u6B65` : `\u5DF2\u5B8C\u6210 ${doneCount}/${included.length || 0} \u6B65`), !isLive && !task?.mock && fmtTokensShort(budget).text && /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-e1-path-tokens", title: fmtTokensShort(budget).title }, /* @__PURE__ */ import_react16.default.createElement(IconCpu, { size: 14, stroke: 1.75, className: "hb-icon" }), fmtTokensShort(budget).text)), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-path-bar", role: "progressbar", "aria-label": "\u6267\u884C\u8FDB\u5EA6", "aria-valuenow": pct, "aria-valuemin": 0, "aria-valuemax": 100 }, /* @__PURE__ */ import_react16.default.createElement("div", { className: `hb-e1-path-bar-fill ${isLive ? "is-live" : ""}`, style: { width: `${pct}%` } }))), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-path-body", onScroll: clearTip }, visibleTrace.length === 0 ? /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-path-empty" }, "\u6682\u65E0\u6267\u884C\u6B65\u9AA4\u8BB0\u5F55") : /* @__PURE__ */ import_react16.default.createElement("ol", { className: "hb-e1-nodes", "aria-label": "\u6267\u884C\u6B65\u9AA4\u8F68\u8FF9" }, visibleTrace.map((node, idx) => {
       const next = visibleTrace[idx + 1];
       const isLast = idx === visibleTrace.length - 1;
       const isRunning = isLive && node.status === "running";
@@ -7255,15 +7363,15 @@ function ExecutionPathSidebar({
       const segLit = isDone && next && (next.status === "done" || isLive && next.status === "running");
       const segGhost = isSkipped || nextSkipped;
       const stateCls = isSkipped ? "skipped" : isRunning ? "running" : isDone ? "done" : isErr ? "error" : "planned";
-      return /* @__PURE__ */ import_react15.default.createElement(
+      return /* @__PURE__ */ import_react16.default.createElement(
         "li",
         {
           key: node.id,
           className: `hb-e1-step is-${stateCls}${isLast ? " is-last" : ""}${segLit ? " has-lit-line" : ""}${segGhost ? " has-ghost-line" : ""}`,
           "aria-current": isRunning ? "step" : void 0
         },
-        /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-spine", "aria-hidden": "true" }, /* @__PURE__ */ import_react15.default.createElement("span", { className: `hb-e1-node-dot is-${stateCls}` }, isDone && (node.cached ? /* @__PURE__ */ import_react15.default.createElement(IconRefresh, { size: 12, stroke: 2, className: "hb-icon" }) : /* @__PURE__ */ import_react15.default.createElement(IconCheck, { size: 12, stroke: 2, className: "hb-icon" })), isRunning && /* @__PURE__ */ import_react15.default.createElement("span", { className: "hb-e1-node-core" }), isErr && /* @__PURE__ */ import_react15.default.createElement(IconAlertTriangle, { size: 12, stroke: 2, className: "hb-icon" }), stateCls === "planned" && /* @__PURE__ */ import_react15.default.createElement("span", { className: "hb-e1-node-core is-muted" }))),
-        /* @__PURE__ */ import_react15.default.createElement(
+        /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-spine", "aria-hidden": "true" }, /* @__PURE__ */ import_react16.default.createElement("span", { className: `hb-e1-node-dot is-${stateCls}` }, isDone && (node.cached ? /* @__PURE__ */ import_react16.default.createElement(IconRefresh, { size: 12, stroke: 2, className: "hb-icon" }) : /* @__PURE__ */ import_react16.default.createElement(IconCheck, { size: 12, stroke: 2, className: "hb-icon" })), isRunning && /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-e1-node-core" }), isErr && /* @__PURE__ */ import_react16.default.createElement(IconAlertTriangle, { size: 12, stroke: 2, className: "hb-icon" }), stateCls === "planned" && /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-e1-node-core is-muted" }))),
+        /* @__PURE__ */ import_react16.default.createElement(
           "div",
           {
             className: "hb-e1-step-card",
@@ -7275,15 +7383,15 @@ function ExecutionPathSidebar({
             onFocus: (e) => showStageTip(node, e.currentTarget),
             onBlur: clearTip
           },
-          /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-step-top" }, /* @__PURE__ */ import_react15.default.createElement("span", { className: "hb-e1-step-name" }, node.label), /* @__PURE__ */ import_react15.default.createElement("span", { className: "hb-e1-step-meta" }, isRunning ? /* @__PURE__ */ import_react15.default.createElement(LiveTimer, { startedAt: node.startedAt }) : node.cached ? "\u7F13\u5B58" : isSkipped ? "\u8DF3\u8FC7" : isErr ? node.status === "error" ? "\u5931\u8D25" : "\u6682\u505C" : fmtCompactDuration(node.durationMs) || (node.status === "planned" ? "\u5F85\u6267\u884C" : ""))),
-          /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-step-sub" }, /* @__PURE__ */ import_react15.default.createElement("code", { className: "hb-e1-step-folder" }, node.folder)),
-          isRunning && (node.detail || node.summary) && /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-step-live" }, node.detail || node.summary)
+          /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-step-top" }, /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-e1-step-name" }, node.label), /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-e1-step-meta" }, isRunning ? /* @__PURE__ */ import_react16.default.createElement(LiveTimer, { startedAt: node.startedAt }) : node.cached ? "\u7F13\u5B58" : isSkipped ? "\u8DF3\u8FC7" : isErr ? node.status === "error" ? "\u5931\u8D25" : "\u6682\u505C" : fmtCompactDuration(node.durationMs) || (node.status === "planned" ? "\u5F85\u6267\u884C" : ""))),
+          /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-step-sub" }, /* @__PURE__ */ import_react16.default.createElement("code", { className: "hb-e1-step-folder" }, node.folder)),
+          isRunning && (node.detail || node.summary) && /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-step-live" }, node.detail || node.summary)
         )
       );
-    }))), allComponents.length > 0 && /* @__PURE__ */ import_react15.default.createElement("footer", { className: "hb-e1-path-matrix" }, /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-matrix-head" }, /* @__PURE__ */ import_react15.default.createElement("span", null, "\u80FD\u529B\u6A21\u5757 ", /* @__PURE__ */ import_react15.default.createElement("code", null, "s01\u2013s17")), /* @__PURE__ */ import_react15.default.createElement("small", null, decisionMap.size > 0 ? `\u672C\u7248\u5FC5\u9009 ${mvpCount} \u9879` : "\u7B49\u5F85\u9009\u578B")), /* @__PURE__ */ import_react15.default.createElement("div", { className: "hb-e1-matrix-pills" }, allComponents.map((comp) => {
+    }))), allComponents.length > 0 && /* @__PURE__ */ import_react16.default.createElement("footer", { className: "hb-e1-path-matrix" }, /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-matrix-head" }, /* @__PURE__ */ import_react16.default.createElement("span", null, "\u80FD\u529B\u6A21\u5757 ", /* @__PURE__ */ import_react16.default.createElement("code", null, "s01\u2013s17")), /* @__PURE__ */ import_react16.default.createElement("small", null, decisionMap.size > 0 ? `\u672C\u7248\u5FC5\u9009 ${mvpCount} \u9879` : "\u7B49\u5F85\u9009\u578B")), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-e1-matrix-pills" }, allComponents.map((comp) => {
       const dec = decisionMap.get(comp.id);
       const cls = dec ? DECISION_CLASS[dec.decision] || "is-drop" : "is-pending";
-      return /* @__PURE__ */ import_react15.default.createElement(
+      return /* @__PURE__ */ import_react16.default.createElement(
         "button",
         {
           key: comp.id,
@@ -7304,7 +7412,7 @@ function ExecutionPathSidebar({
 }
 
 // src/client/components/ProcessView.jsx
-var import_react16 = __toESM(require("react"), 1);
+var import_react17 = __toESM(require("react"), 1);
 var STATUS = {
   planned: "\u5F85\u5F00\u59CB",
   running: "\u8FDB\u884C\u4E2D",
@@ -7325,28 +7433,28 @@ var tokenText = (tokens) => {
 };
 function Elapsed({ node }) {
   const since = node.status === "running" ? node.startedAt : null;
-  const [now2, setNow] = (0, import_react16.useState)(Date.now);
-  (0, import_react16.useEffect)(() => {
+  const [now2, setNow] = (0, import_react17.useState)(Date.now);
+  (0, import_react17.useEffect)(() => {
     if (!since) return;
     setNow(Date.now());
     const timer = setInterval(() => setNow(Date.now()), 1e3);
     return () => clearInterval(timer);
   }, [since]);
   const time = formatDuration(since ? now2 - since : node.durationMs);
-  return time && !node.cached ? /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-proc-time" }, time) : null;
+  return time && !node.cached ? /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-proc-time" }, time) : null;
 }
 function Fields({ rows }) {
-  return /* @__PURE__ */ import_react16.default.createElement("dl", { className: "hb-proc-fields" }, rows.map(([label, value]) => /* @__PURE__ */ import_react16.default.createElement("div", { key: label }, /* @__PURE__ */ import_react16.default.createElement("dt", null, label), /* @__PURE__ */ import_react16.default.createElement("dd", null, value))));
+  return /* @__PURE__ */ import_react17.default.createElement("dl", { className: "hb-proc-fields" }, rows.map(([label, value]) => /* @__PURE__ */ import_react17.default.createElement("div", { key: label }, /* @__PURE__ */ import_react17.default.createElement("dt", null, label), /* @__PURE__ */ import_react17.default.createElement("dd", null, value))));
 }
 function ComponentChoices({ allComponents = [], decisions, onOpenComponent }) {
   const selected = new Map(decisions.map((item) => [item.id, item]));
   const components = new Map(allComponents.map((item) => [item.id, item]));
   for (const item of decisions) if (!components.has(item.id)) components.set(item.id, item);
   if (!components.size) return null;
-  return /* @__PURE__ */ import_react16.default.createElement("details", { className: "hb-proc-more" }, /* @__PURE__ */ import_react16.default.createElement("summary", null, "\u67E5\u770B\u7EC4\u4EF6\u548C\u9009\u62E9\u4F9D\u636E", /* @__PURE__ */ import_react16.default.createElement("span", null, decisions.length ? "\u9996\u7248\u5FC5\u9009 " + decisions.filter((c) => c.decision === "\u5FC5\u9009").length + " \u9879" : "\u6682\u65E0\u9009\u62E9\u8BB0\u5F55"), /* @__PURE__ */ import_react16.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-components" }, [...components.values()].map((comp) => {
+  return /* @__PURE__ */ import_react17.default.createElement("details", { className: "hb-proc-more" }, /* @__PURE__ */ import_react17.default.createElement("summary", null, "\u67E5\u770B\u7EC4\u4EF6\u548C\u9009\u62E9\u4F9D\u636E", /* @__PURE__ */ import_react17.default.createElement("span", null, decisions.length ? "\u9996\u7248\u5FC5\u9009 " + decisions.filter((c) => c.decision === "\u5FC5\u9009").length + " \u9879" : "\u6682\u65E0\u9009\u62E9\u8BB0\u5F55"), /* @__PURE__ */ import_react17.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-components" }, [...components.values()].map((comp) => {
     const decision = selected.get(comp.id);
     const paths = [comp.folder, ...comp.dshPackages || []].filter(Boolean).join(" \xB7 ");
-    return /* @__PURE__ */ import_react16.default.createElement("div", { key: comp.id }, /* @__PURE__ */ import_react16.default.createElement(
+    return /* @__PURE__ */ import_react17.default.createElement("div", { key: comp.id }, /* @__PURE__ */ import_react17.default.createElement(
       "button",
       {
         type: "button",
@@ -7357,8 +7465,8 @@ function ComponentChoices({ allComponents = [], decisions, onOpenComponent }) {
       comp.id,
       " ",
       comp.name,
-      /* @__PURE__ */ import_react16.default.createElement(ArrowRightIcon, { size: 14 })
-    ), /* @__PURE__ */ import_react16.default.createElement("span", { "data-required": decision?.decision === "\u5FC5\u9009" }, decision?.decision || "\u672A\u8BB0\u5F55"), /* @__PURE__ */ import_react16.default.createElement("div", null, comp.one_liner && /* @__PURE__ */ import_react16.default.createElement("p", null, comp.one_liner), decision?.reason && /* @__PURE__ */ import_react16.default.createElement("p", null, decision.reason), paths && /* @__PURE__ */ import_react16.default.createElement("small", null, paths)));
+      /* @__PURE__ */ import_react17.default.createElement(ArrowRightIcon, { size: 14 })
+    ), /* @__PURE__ */ import_react17.default.createElement("span", { "data-required": decision?.decision === "\u5FC5\u9009" }, decision?.decision || "\u672A\u8BB0\u5F55"), /* @__PURE__ */ import_react17.default.createElement("div", null, comp.one_liner && /* @__PURE__ */ import_react17.default.createElement("p", null, comp.one_liner), decision?.reason && /* @__PURE__ */ import_react17.default.createElement("p", null, decision.reason), paths && /* @__PURE__ */ import_react17.default.createElement("small", null, paths)));
   })));
 }
 function RelatedQuestions({ task, stage, storageScopeKey = "local", onOpenTab }) {
@@ -7370,7 +7478,7 @@ function RelatedQuestions({ task, stage, storageScopeKey = "local", onOpenTab })
   const { answers } = readReply(task, void 0, storageScopeKey);
   const waiting = items.filter((item) => !answers[item.id]?.trim());
   const first = waiting[0] || items[0];
-  return /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-questions" }, /* @__PURE__ */ import_react16.default.createElement("div", null, /* @__PURE__ */ import_react16.default.createElement("small", null, stage ? "\u76F8\u5173\u95EE\u9898" : "\u8FD9\u7248\u65B9\u6848\u9700\u8981\u4F60\u786E\u8BA4\u7684\u5185\u5BB9", " \xB7 \u5DF2\u7B54 ", items.length - waiting.length, " / ", items.length), /* @__PURE__ */ import_react16.default.createElement("strong", null, first.text)), /* @__PURE__ */ import_react16.default.createElement("button", { type: "button", className: "hb-proc-link", onClick: () => onOpenTab("questions", first.id) }, waiting.length ? "\u56DE\u7B54\u8FD9\u9898" : "\u67E5\u770B\u56DE\u7B54", " ", /* @__PURE__ */ import_react16.default.createElement(ArrowRightIcon, null)));
+  return /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-questions" }, /* @__PURE__ */ import_react17.default.createElement("div", null, /* @__PURE__ */ import_react17.default.createElement("small", null, stage ? "\u76F8\u5173\u95EE\u9898" : "\u8FD9\u7248\u65B9\u6848\u9700\u8981\u4F60\u786E\u8BA4\u7684\u5185\u5BB9", " \xB7 \u5DF2\u7B54 ", items.length - waiting.length, " / ", items.length), /* @__PURE__ */ import_react17.default.createElement("strong", null, first.text)), /* @__PURE__ */ import_react17.default.createElement("button", { type: "button", className: "hb-proc-link", onClick: () => onOpenTab("questions", first.id) }, waiting.length ? "\u56DE\u7B54\u8FD9\u9898" : "\u67E5\u770B\u56DE\u7B54", " ", /* @__PURE__ */ import_react17.default.createElement(ArrowRightIcon, null)));
 }
 function StageRow({ node, number, task, stage, files, storageScopeKey, onOpenTab }) {
   const running = node.status === "running";
@@ -7380,17 +7488,17 @@ function StageRow({ node, number, task, stage, files, storageScopeKey, onOpenTab
   const usage = tokenText(node.tokens);
   const relevantFiles = files.filter((f) => node.id === "scanner" ? f.file === "inventory.json" : node.id === "render" && f.file !== "inventory.json");
   const preview = stage?.preview || relevantFiles.map((f) => f.file).join(" \xB7 ");
-  return /* @__PURE__ */ import_react16.default.createElement("details", { className: "hb-proc-step", "data-step": node.status, "aria-current": running ? "step" : void 0 }, /* @__PURE__ */ import_react16.default.createElement("summary", null, /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-proc-dot", "aria-hidden": "true" }, node.status === "done" ? /* @__PURE__ */ import_react16.default.createElement(CheckIcon, null) : number), /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-proc-description" }, /* @__PURE__ */ import_react16.default.createElement("strong", null, node.name), /* @__PURE__ */ import_react16.default.createElement("small", null, preview || node.hint || node.detail)), /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-proc-step-meta" }, /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-proc-status" }, status), /* @__PURE__ */ import_react16.default.createElement(Elapsed, { key: node.startedAt, node })), /* @__PURE__ */ import_react16.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-detail" }, stage && /* @__PURE__ */ import_react16.default.createElement(Fields, { rows: stage.rows }), stage && /* @__PURE__ */ import_react16.default.createElement(RelatedQuestions, { task, stage: stage.id, storageScopeKey, onOpenTab }), relevantFiles.length > 0 && /* @__PURE__ */ import_react16.default.createElement("button", { type: "button", className: "hb-proc-link", onClick: () => onOpenTab("outputs") }, "\u67E5\u770B\u5DF2\u751F\u6210\u7684\u6587\u4EF6 ", /* @__PURE__ */ import_react16.default.createElement(ArrowRightIcon, null)), node.status === "done" && !stage && !relevantFiles.length && /* @__PURE__ */ import_react16.default.createElement("p", null, "\u8FD9\u4E00\u6B65\u6CA1\u6709\u4FDD\u7559\u53EF\u9884\u89C8\u7684\u5185\u5BB9\u3002"), node.detail && /* @__PURE__ */ import_react16.default.createElement("p", null, node.detail), node.summary && /* @__PURE__ */ import_react16.default.createElement("p", null, node.summary), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-meta" }, [
+  return /* @__PURE__ */ import_react17.default.createElement("details", { className: "hb-proc-step", "data-step": node.status, "aria-current": running ? "step" : void 0 }, /* @__PURE__ */ import_react17.default.createElement("summary", null, /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-proc-dot", "aria-hidden": "true" }, node.status === "done" ? /* @__PURE__ */ import_react17.default.createElement(CheckIcon, null) : number), /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-proc-description" }, /* @__PURE__ */ import_react17.default.createElement("strong", null, node.name), /* @__PURE__ */ import_react17.default.createElement("small", null, preview || node.hint || node.detail)), /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-proc-step-meta" }, /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-proc-status" }, status), /* @__PURE__ */ import_react17.default.createElement(Elapsed, { key: node.startedAt, node })), /* @__PURE__ */ import_react17.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-detail" }, stage && /* @__PURE__ */ import_react17.default.createElement(Fields, { rows: stage.rows }), stage && /* @__PURE__ */ import_react17.default.createElement(RelatedQuestions, { task, stage: stage.id, storageScopeKey, onOpenTab }), relevantFiles.length > 0 && /* @__PURE__ */ import_react17.default.createElement("button", { type: "button", className: "hb-proc-link", onClick: () => onOpenTab("outputs") }, "\u67E5\u770B\u5DF2\u751F\u6210\u7684\u6587\u4EF6 ", /* @__PURE__ */ import_react17.default.createElement(ArrowRightIcon, null)), node.status === "done" && !stage && !relevantFiles.length && /* @__PURE__ */ import_react17.default.createElement("p", null, "\u8FD9\u4E00\u6B65\u6CA1\u6709\u4FDD\u7559\u53EF\u9884\u89C8\u7684\u5185\u5BB9\u3002"), node.detail && /* @__PURE__ */ import_react17.default.createElement("p", null, node.detail), node.summary && /* @__PURE__ */ import_react17.default.createElement("p", null, node.summary), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-meta" }, [
     node.label,
     node.folder,
     cached && formatDuration(node.durationMs) && "\u4E0A\u6B21\u7528\u65F6 " + formatDuration(node.durationMs),
     usage && (cached ? "\u4E0A\u6B21\u7528\u91CF \xB7 " : "") + usage + " tokens"
-  ].filter(Boolean).join(" \xB7 "), path && /* @__PURE__ */ import_react16.default.createElement("code", null, path))));
+  ].filter(Boolean).join(" \xB7 "), path && /* @__PURE__ */ import_react17.default.createElement("code", null, path))));
 }
 function Diagnostics({ task, extra }) {
   const budget = task.budget || task.result?.budget;
   const usage = tokenText(budget);
-  return /* @__PURE__ */ import_react16.default.createElement(import_react16.default.Fragment, null, extra.length > 0 && /* @__PURE__ */ import_react16.default.createElement("details", { className: "hb-proc-more" }, /* @__PURE__ */ import_react16.default.createElement("summary", null, "\u5176\u4ED6\u6B65\u9AA4", /* @__PURE__ */ import_react16.default.createElement("span", null, "\u8DF3\u8FC7\u6216\u6309\u9700\u6267\u884C"), /* @__PURE__ */ import_react16.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-notes" }, extra.map((s) => /* @__PURE__ */ import_react16.default.createElement("p", { key: s.id }, /* @__PURE__ */ import_react16.default.createElement("b", null, s.name), "\u3000", s.skipReason || s.hint)))), /* @__PURE__ */ import_react16.default.createElement("details", { className: "hb-proc-more" }, /* @__PURE__ */ import_react16.default.createElement("summary", null, "\u6A21\u578B\u7528\u91CF\u548C\u8FD0\u884C\u65E5\u5FD7", /* @__PURE__ */ import_react16.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-notes" }, task.mock ? /* @__PURE__ */ import_react16.default.createElement("p", null, "\u79BB\u7EBF\u6F14\u793A\uFF0C\u672A\u8C03\u7528\u6A21\u578B\u3002") : /* @__PURE__ */ import_react16.default.createElement(import_react16.default.Fragment, null, task.model && /* @__PURE__ */ import_react16.default.createElement("p", null, "\u672C\u6B21\u6A21\u578B\u3000", task.model), /* @__PURE__ */ import_react16.default.createElement("p", null, Number.isFinite(budget?.calls) ? "\u5DF2\u8C03\u7528 " + budget.calls + " \u6B21" : "\u6682\u65E0\u8C03\u7528\u6B21\u6570\u8BB0\u5F55", usage && " \xB7 " + usage + " tokens"), (task.max_calls || budget?.max_calls) && /* @__PURE__ */ import_react16.default.createElement("p", null, "\u8C03\u7528\u4E0A\u9650\u3000", task.max_calls || budget.max_calls, " \u6B21"), (task.max_tokens || budget?.max_tokens) && /* @__PURE__ */ import_react16.default.createElement("p", null, "\u7528\u91CF\u4E0A\u9650\u3000", (task.max_tokens || budget.max_tokens).toLocaleString(), " tokens")), /* @__PURE__ */ import_react16.default.createElement("pre", { className: "hb-proc-raw", tabIndex: 0 }, task.logs || "\u6682\u65E0\u8FD0\u884C\u65E5\u5FD7\u3002"))), task.path && /* @__PURE__ */ import_react16.default.createElement("details", { className: "hb-proc-more" }, /* @__PURE__ */ import_react16.default.createElement("summary", null, "\u672C\u673A\u4FDD\u5B58\u4F4D\u7F6E", /* @__PURE__ */ import_react16.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-notes" }, /* @__PURE__ */ import_react16.default.createElement("code", null, task.path))));
+  return /* @__PURE__ */ import_react17.default.createElement(import_react17.default.Fragment, null, extra.length > 0 && /* @__PURE__ */ import_react17.default.createElement("details", { className: "hb-proc-more" }, /* @__PURE__ */ import_react17.default.createElement("summary", null, "\u5176\u4ED6\u6B65\u9AA4", /* @__PURE__ */ import_react17.default.createElement("span", null, "\u8DF3\u8FC7\u6216\u6309\u9700\u6267\u884C"), /* @__PURE__ */ import_react17.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-notes" }, extra.map((s) => /* @__PURE__ */ import_react17.default.createElement("p", { key: s.id }, /* @__PURE__ */ import_react17.default.createElement("b", null, s.name), "\u3000", s.skipReason || s.hint)))), /* @__PURE__ */ import_react17.default.createElement("details", { className: "hb-proc-more" }, /* @__PURE__ */ import_react17.default.createElement("summary", null, "\u6A21\u578B\u7528\u91CF\u548C\u8FD0\u884C\u65E5\u5FD7", /* @__PURE__ */ import_react17.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-notes" }, task.mock ? /* @__PURE__ */ import_react17.default.createElement("p", null, "\u79BB\u7EBF\u6F14\u793A\uFF0C\u672A\u8C03\u7528\u6A21\u578B\u3002") : /* @__PURE__ */ import_react17.default.createElement(import_react17.default.Fragment, null, task.model && /* @__PURE__ */ import_react17.default.createElement("p", null, "\u672C\u6B21\u6A21\u578B\u3000", task.model), /* @__PURE__ */ import_react17.default.createElement("p", null, Number.isFinite(budget?.calls) ? "\u5DF2\u8C03\u7528 " + budget.calls + " \u6B21" : "\u6682\u65E0\u8C03\u7528\u6B21\u6570\u8BB0\u5F55", usage && " \xB7 " + usage + " tokens"), (task.max_calls || budget?.max_calls) && /* @__PURE__ */ import_react17.default.createElement("p", null, "\u8C03\u7528\u4E0A\u9650\u3000", task.max_calls || budget.max_calls, " \u6B21"), (task.max_tokens || budget?.max_tokens) && /* @__PURE__ */ import_react17.default.createElement("p", null, "\u7528\u91CF\u4E0A\u9650\u3000", (task.max_tokens || budget.max_tokens).toLocaleString(), " tokens")), /* @__PURE__ */ import_react17.default.createElement("pre", { className: "hb-proc-raw", tabIndex: 0 }, task.logs || "\u6682\u65E0\u8FD0\u884C\u65E5\u5FD7\u3002"))), task.path && /* @__PURE__ */ import_react17.default.createElement("details", { className: "hb-proc-more" }, /* @__PURE__ */ import_react17.default.createElement("summary", null, "\u672C\u673A\u4FDD\u5B58\u4F4D\u7F6E", /* @__PURE__ */ import_react17.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-notes" }, /* @__PURE__ */ import_react17.default.createElement("code", null, task.path))));
 }
 function headline(task, node) {
   if (task.status === "completed") return "\u672C\u6B21\u5904\u7406\u5DF2\u5B8C\u6210";
@@ -7401,7 +7509,7 @@ function headline(task, node) {
 }
 function ProcessView({ task, allComponents, storageScopeKey = "local", onOpenComponent, onOpenTab }) {
   const { steps, extra, current, files, stages, decisions, outputs } = processData(task);
-  return /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-v2-proc-wrap" }, /* @__PURE__ */ import_react16.default.createElement("section", { className: "hb-proc-paper", "aria-label": "\u8BE6\u7EC6\u8FDB\u7A0B" }, /* @__PURE__ */ import_react16.default.createElement("header", { className: "hb-proc-head" }, /* @__PURE__ */ import_react16.default.createElement("div", null, /* @__PURE__ */ import_react16.default.createElement("h2", { role: "status" }, headline(task, current)), steps.length > 0 && /* @__PURE__ */ import_react16.default.createElement("p", null, "\u5C55\u5F00\u4EFB\u610F\u6B65\u9AA4\u67E5\u770B\u7ED3\u6784\u5316\u4EA7\u51FA\u4E0E\u8017\u65F6")), outputs.length > 0 && /* @__PURE__ */ import_react16.default.createElement("button", { type: "button", className: "hb-proc-link", onClick: () => onOpenTab("outputs") }, "\u67E5\u770B ", outputs.length, " \u9879\u4EA7\u51FA ", /* @__PURE__ */ import_react16.default.createElement(ArrowRightIcon, null))), current?.detail && !task.error && /* @__PURE__ */ import_react16.default.createElement("p", { className: "hb-proc-context" }, current.detail), !steps.length && /* @__PURE__ */ import_react16.default.createElement("p", { className: "hb-proc-empty" }, active(task) ? "\u7B49\u5F85\u7B2C\u4E00\u6761\u6B65\u9AA4\u8BB0\u5F55\u3002" : "\u8FD9\u6B21\u4EFB\u52A1\u672A\u4FDD\u5B58\u8BE6\u7EC6\u6B65\u9AA4\u3002"), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-steps" }, steps.map((node, index) => /* @__PURE__ */ import_react16.default.createElement(
+  return /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-proc-wrap" }, /* @__PURE__ */ import_react17.default.createElement("section", { className: "hb-proc-paper", "aria-label": "\u8BE6\u7EC6\u8FDB\u7A0B" }, /* @__PURE__ */ import_react17.default.createElement("header", { className: "hb-proc-head" }, /* @__PURE__ */ import_react17.default.createElement("div", null, /* @__PURE__ */ import_react17.default.createElement("h2", { role: "status" }, headline(task, current)), steps.length > 0 && /* @__PURE__ */ import_react17.default.createElement("p", null, "\u5C55\u5F00\u4EFB\u610F\u6B65\u9AA4\u67E5\u770B\u7ED3\u6784\u5316\u4EA7\u51FA\u4E0E\u8017\u65F6")), outputs.length > 0 && /* @__PURE__ */ import_react17.default.createElement("button", { type: "button", className: "hb-proc-link", onClick: () => onOpenTab("outputs") }, "\u67E5\u770B ", outputs.length, " \u9879\u4EA7\u51FA ", /* @__PURE__ */ import_react17.default.createElement(ArrowRightIcon, null))), current?.detail && !task.error && /* @__PURE__ */ import_react17.default.createElement("p", { className: "hb-proc-context" }, current.detail), !steps.length && /* @__PURE__ */ import_react17.default.createElement("p", { className: "hb-proc-empty" }, active(task) ? "\u7B49\u5F85\u7B2C\u4E00\u6761\u6B65\u9AA4\u8BB0\u5F55\u3002" : "\u8FD9\u6B21\u4EFB\u52A1\u672A\u4FDD\u5B58\u8BE6\u7EC6\u6B65\u9AA4\u3002"), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-steps" }, steps.map((node, index) => /* @__PURE__ */ import_react17.default.createElement(
     StageRow,
     {
       key: node.id,
@@ -7413,13 +7521,13 @@ function ProcessView({ task, allComponents, storageScopeKey = "local", onOpenCom
       storageScopeKey,
       onOpenTab
     }
-  ))), /* @__PURE__ */ import_react16.default.createElement(ComponentChoices, { ...{ allComponents, decisions, onOpenComponent } }), /* @__PURE__ */ import_react16.default.createElement(Diagnostics, { ...{ task, extra } })));
+  ))), /* @__PURE__ */ import_react17.default.createElement(ComponentChoices, { ...{ allComponents, decisions, onOpenComponent } }), /* @__PURE__ */ import_react17.default.createElement(Diagnostics, { ...{ task, extra } })));
 }
 function FilePreview({ taskId, file, onNotify }) {
-  const [content, setContent] = (0, import_react16.useState)(null);
-  const [error, setError] = (0, import_react16.useState)("");
-  const [attempt, setAttempt] = (0, import_react16.useState)(0);
-  (0, import_react16.useEffect)(() => {
+  const [content, setContent] = (0, import_react17.useState)(null);
+  const [error, setError] = (0, import_react17.useState)("");
+  const [attempt, setAttempt] = (0, import_react17.useState)(0);
+  (0, import_react17.useEffect)(() => {
     let active2 = true;
     apiText(artifactUrl(taskId, file)).then((text3) => {
       if (active2) setContent(text3);
@@ -7430,7 +7538,7 @@ function FilePreview({ taskId, file, onNotify }) {
       active2 = false;
     };
   }, [taskId, file, attempt]);
-  if (error) return /* @__PURE__ */ import_react16.default.createElement("p", { role: "alert" }, error, " ", /* @__PURE__ */ import_react16.default.createElement(
+  if (error) return /* @__PURE__ */ import_react17.default.createElement("p", { role: "alert" }, error, " ", /* @__PURE__ */ import_react17.default.createElement(
     "button",
     {
       className: "hb-proc-link",
@@ -7442,8 +7550,8 @@ function FilePreview({ taskId, file, onNotify }) {
     },
     "\u91CD\u8BD5"
   ));
-  if (content === null) return /* @__PURE__ */ import_react16.default.createElement("p", { role: "status" }, "\u6B63\u5728\u8BFB\u53D6\u6587\u4EF6\u2026");
-  if (!content.trim()) return /* @__PURE__ */ import_react16.default.createElement("p", null, "\u6587\u4EF6\u5185\u5BB9\u4E3A\u7A7A\u3002");
+  if (content === null) return /* @__PURE__ */ import_react17.default.createElement("p", { role: "status" }, "\u6B63\u5728\u8BFB\u53D6\u6587\u4EF6\u2026");
+  if (!content.trim()) return /* @__PURE__ */ import_react17.default.createElement("p", null, "\u6587\u4EF6\u5185\u5BB9\u4E3A\u7A7A\u3002");
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(content);
@@ -7453,26 +7561,26 @@ function FilePreview({ taskId, file, onNotify }) {
     }
   };
   const preview = content.slice(0, 6e4);
-  return /* @__PURE__ */ import_react16.default.createElement(import_react16.default.Fragment, null, /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-file-top" }, /* @__PURE__ */ import_react16.default.createElement("button", { className: "hb-proc-link", type: "button", onClick: copy }, /* @__PURE__ */ import_react16.default.createElement(CopyIcon, null), "\u590D\u5236\u5168\u6587"), preview.length < content.length && /* @__PURE__ */ import_react16.default.createElement("small", null, "\u4EC5\u9884\u89C8\u524D 6 \u4E07\u5B57\uFF0C\u4E0B\u8F7D\u53EF\u67E5\u770B\u5168\u6587\u3002")), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-file-body", tabIndex: 0, "aria-label": file + " \u5185\u5BB9" }, file.endsWith(".md") && !["input.md", "prd.md"].includes(file) ? /* @__PURE__ */ import_react16.default.createElement(Markdown, { source: preview }) : /* @__PURE__ */ import_react16.default.createElement("pre", { className: "hb-proc-raw" }, preview)));
+  return /* @__PURE__ */ import_react17.default.createElement(import_react17.default.Fragment, null, /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-file-top" }, /* @__PURE__ */ import_react17.default.createElement("button", { className: "hb-proc-link", type: "button", onClick: copy }, /* @__PURE__ */ import_react17.default.createElement(CopyIcon, null), "\u590D\u5236\u5168\u6587"), preview.length < content.length && /* @__PURE__ */ import_react17.default.createElement("small", null, "\u4EC5\u9884\u89C8\u524D 6 \u4E07\u5B57\uFF0C\u4E0B\u8F7D\u53EF\u67E5\u770B\u5168\u6587\u3002")), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-file-body", tabIndex: 0, "aria-label": file + " \u5185\u5BB9" }, file.endsWith(".md") && !["input.md", "prd.md"].includes(file) ? /* @__PURE__ */ import_react17.default.createElement(Markdown, { source: preview }) : /* @__PURE__ */ import_react17.default.createElement("pre", { className: "hb-proc-raw" }, preview)));
 }
 function FileRow({ item, task, onNotify, onOpenTab }) {
-  const [open, setOpen] = (0, import_react16.useState)(false);
-  return /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-file" }, /* @__PURE__ */ import_react16.default.createElement("button", { type: "button", className: "hb-proc-file-title", "aria-expanded": open, onClick: () => setOpen((v) => !v) }, /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-proc-doc-icon", "aria-hidden": "true" }, item.file.endsWith(".json") ? /* @__PURE__ */ import_react16.default.createElement(IconBraces, { size: 20, stroke: 1.75, className: "hb-icon" }) : /* @__PURE__ */ import_react16.default.createElement(IconFileText, { size: 20, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-proc-description" }, /* @__PURE__ */ import_react16.default.createElement("strong", null, item.title), /* @__PURE__ */ import_react16.default.createElement("small", null, item.file)), /* @__PURE__ */ import_react16.default.createElement("span", null, open ? "\u6536\u8D77" : "\u67E5\u770B"), /* @__PURE__ */ import_react16.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react16.default.createElement("a", { className: "hb-proc-link", href: artifactUrl(task.id, item.file, true), download: item.file, "aria-label": "\u4E0B\u8F7D" + item.file }, /* @__PURE__ */ import_react16.default.createElement(DownloadIcon, null), "\u4E0B\u8F7D"), open && /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-preview" }, item.rows && /* @__PURE__ */ import_react16.default.createElement(Fields, { rows: item.rows }), item.tab && task.status === "completed" && /* @__PURE__ */ import_react16.default.createElement("button", { className: "hb-proc-link", type: "button", onClick: () => onOpenTab(item.tab) }, item.tab === "prd" ? "\u6253\u5F00\u9700\u6C42\u6587\u6863" : "\u6253\u5F00\u5B8C\u6574\u62A5\u544A", /* @__PURE__ */ import_react16.default.createElement(ArrowRightIcon, null)), /* @__PURE__ */ import_react16.default.createElement(FilePreview, { taskId: task.id, file: item.file, onNotify })));
+  const [open, setOpen] = (0, import_react17.useState)(false);
+  return /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-file" }, /* @__PURE__ */ import_react17.default.createElement("button", { type: "button", className: "hb-proc-file-title", "aria-expanded": open, onClick: () => setOpen((v) => !v) }, /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-proc-doc-icon", "aria-hidden": "true" }, item.file.endsWith(".json") ? /* @__PURE__ */ import_react17.default.createElement(IconBraces, { size: 20, stroke: 1.75, className: "hb-icon" }) : /* @__PURE__ */ import_react17.default.createElement(IconFileText, { size: 20, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-proc-description" }, /* @__PURE__ */ import_react17.default.createElement("strong", null, item.title), /* @__PURE__ */ import_react17.default.createElement("small", null, item.file)), /* @__PURE__ */ import_react17.default.createElement("span", null, open ? "\u6536\u8D77" : "\u67E5\u770B"), /* @__PURE__ */ import_react17.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react17.default.createElement("a", { className: "hb-proc-link", href: artifactUrl(task.id, item.file, true), download: item.file, "aria-label": "\u4E0B\u8F7D" + item.file }, /* @__PURE__ */ import_react17.default.createElement(DownloadIcon, null), "\u4E0B\u8F7D"), open && /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-preview" }, item.rows && /* @__PURE__ */ import_react17.default.createElement(Fields, { rows: item.rows }), item.tab && task.status === "completed" && /* @__PURE__ */ import_react17.default.createElement("button", { className: "hb-proc-link", type: "button", onClick: () => onOpenTab(item.tab) }, item.tab === "prd" ? "\u6253\u5F00\u9700\u6C42\u6587\u6863" : "\u6253\u5F00\u5B8C\u6574\u62A5\u544A", /* @__PURE__ */ import_react17.default.createElement(ArrowRightIcon, null)), /* @__PURE__ */ import_react17.default.createElement(FilePreview, { taskId: task.id, file: item.file, onNotify })));
 }
 function OutputView({ task, allComponents, storageScopeKey = "local", onOpenComponent, onOpenTab, onNotify }) {
   const { outputs, files, previews, materials: materials2, decisions } = processData(task);
-  const fileRow = (item) => /* @__PURE__ */ import_react16.default.createElement(FileRow, { key: task.id + "/" + item.file, ...{ item, task, onNotify, onOpenTab } });
-  return /* @__PURE__ */ import_react16.default.createElement("section", { className: "hb-proc-paper", "aria-label": "\u5DF2\u4EA7\u51FA" }, /* @__PURE__ */ import_react16.default.createElement("header", { className: "hb-proc-head" }, /* @__PURE__ */ import_react16.default.createElement("div", null, /* @__PURE__ */ import_react16.default.createElement("h2", null, outputs.length ? "\u5DF2\u4EA7\u51FA " + outputs.length + " \u9879" : "\u6682\u65E0\u4EA7\u51FA"), outputs.length > 0 && /* @__PURE__ */ import_react16.default.createElement("p", null, files.length, " \u4EFD\u6587\u4EF6 \xB7 ", previews.length, " \u4EFD\u9636\u6BB5\u6458\u8981", active(task) && " \xB7 \u751F\u6210\u4E2D\uFF0C\u5185\u5BB9\u81EA\u52A8\u66F4\u65B0")), /* @__PURE__ */ import_react16.default.createElement("button", { className: "hb-proc-link", type: "button", onClick: () => onOpenTab("process") }, "\u67E5\u770B\u8BE6\u7EC6\u8FDB\u7A0B ", /* @__PURE__ */ import_react16.default.createElement(ArrowRightIcon, null))), !outputs.length && /* @__PURE__ */ import_react16.default.createElement("p", { className: "hb-proc-empty" }, active(task) ? "\u7B2C\u4E00\u6B65\u6709\u7ED3\u679C\u540E\uFF0C\u4F1A\u81EA\u52A8\u663E\u793A\u5728\u8FD9\u91CC\u3002" : "\u6CA1\u6709\u627E\u5230\u53EF\u67E5\u770B\u7684\u9636\u6BB5\u6458\u8981\u6216\u6587\u4EF6\u3002"), /* @__PURE__ */ import_react16.default.createElement(RelatedQuestions, { task, storageScopeKey, onOpenTab }), files.length > 0 && /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-section" }, /* @__PURE__ */ import_react16.default.createElement("h3", null, "\u5DF2\u4FDD\u5B58\u7684\u6587\u4EF6"), files.map(fileRow)), previews.length > 0 && /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-section" }, /* @__PURE__ */ import_react16.default.createElement("h3", null, "\u9636\u6BB5\u6458\u8981"), previews.map((item) => /* @__PURE__ */ import_react16.default.createElement("details", { className: "hb-proc-result", key: item.id }, /* @__PURE__ */ import_react16.default.createElement("summary", null, /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-proc-description" }, /* @__PURE__ */ import_react16.default.createElement("strong", null, item.title, item.cached && " \xB7 \u5DF2\u590D\u7528"), /* @__PURE__ */ import_react16.default.createElement("small", null, item.preview)), /* @__PURE__ */ import_react16.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react16.default.createElement("div", { className: "hb-proc-preview" }, /* @__PURE__ */ import_react16.default.createElement(Fields, { rows: item.rows }), /* @__PURE__ */ import_react16.default.createElement(RelatedQuestions, { task, stage: item.id, storageScopeKey, onOpenTab }), item.id === "rules" && /* @__PURE__ */ import_react16.default.createElement(ComponentChoices, { ...{ allComponents, decisions, onOpenComponent } }))))), materials2.length > 0 && /* @__PURE__ */ import_react16.default.createElement("details", { className: "hb-proc-more" }, /* @__PURE__ */ import_react16.default.createElement("summary", null, "\u539F\u59CB\u6750\u6599", /* @__PURE__ */ import_react16.default.createElement("span", null, materials2.length, " \u4EFD\uFF0C\u4E0D\u8BA1\u5165\u4EA7\u51FA"), /* @__PURE__ */ import_react16.default.createElement(ChevronDownIcon, null)), materials2.map(fileRow)));
+  const fileRow = (item) => /* @__PURE__ */ import_react17.default.createElement(FileRow, { key: task.id + "/" + item.file, ...{ item, task, onNotify, onOpenTab } });
+  return /* @__PURE__ */ import_react17.default.createElement("section", { className: "hb-proc-paper", "aria-label": "\u5DF2\u4EA7\u51FA" }, /* @__PURE__ */ import_react17.default.createElement("header", { className: "hb-proc-head" }, /* @__PURE__ */ import_react17.default.createElement("div", null, /* @__PURE__ */ import_react17.default.createElement("h2", null, outputs.length ? "\u5DF2\u4EA7\u51FA " + outputs.length + " \u9879" : "\u6682\u65E0\u4EA7\u51FA"), outputs.length > 0 && /* @__PURE__ */ import_react17.default.createElement("p", null, files.length, " \u4EFD\u6587\u4EF6 \xB7 ", previews.length, " \u4EFD\u9636\u6BB5\u6458\u8981", active(task) && " \xB7 \u751F\u6210\u4E2D\uFF0C\u5185\u5BB9\u81EA\u52A8\u66F4\u65B0")), /* @__PURE__ */ import_react17.default.createElement("button", { className: "hb-proc-link", type: "button", onClick: () => onOpenTab("process") }, "\u67E5\u770B\u8BE6\u7EC6\u8FDB\u7A0B ", /* @__PURE__ */ import_react17.default.createElement(ArrowRightIcon, null))), !outputs.length && /* @__PURE__ */ import_react17.default.createElement("p", { className: "hb-proc-empty" }, active(task) ? "\u7B2C\u4E00\u6B65\u6709\u7ED3\u679C\u540E\uFF0C\u4F1A\u81EA\u52A8\u663E\u793A\u5728\u8FD9\u91CC\u3002" : "\u6CA1\u6709\u627E\u5230\u53EF\u67E5\u770B\u7684\u9636\u6BB5\u6458\u8981\u6216\u6587\u4EF6\u3002"), /* @__PURE__ */ import_react17.default.createElement(RelatedQuestions, { task, storageScopeKey, onOpenTab }), files.length > 0 && /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-section" }, /* @__PURE__ */ import_react17.default.createElement("h3", null, "\u5DF2\u4FDD\u5B58\u7684\u6587\u4EF6"), files.map(fileRow)), previews.length > 0 && /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-section" }, /* @__PURE__ */ import_react17.default.createElement("h3", null, "\u9636\u6BB5\u6458\u8981"), previews.map((item) => /* @__PURE__ */ import_react17.default.createElement("details", { className: "hb-proc-result", key: item.id }, /* @__PURE__ */ import_react17.default.createElement("summary", null, /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-proc-description" }, /* @__PURE__ */ import_react17.default.createElement("strong", null, item.title, item.cached && " \xB7 \u5DF2\u590D\u7528"), /* @__PURE__ */ import_react17.default.createElement("small", null, item.preview)), /* @__PURE__ */ import_react17.default.createElement(ChevronDownIcon, null)), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-proc-preview" }, /* @__PURE__ */ import_react17.default.createElement(Fields, { rows: item.rows }), /* @__PURE__ */ import_react17.default.createElement(RelatedQuestions, { task, stage: item.id, storageScopeKey, onOpenTab }), item.id === "rules" && /* @__PURE__ */ import_react17.default.createElement(ComponentChoices, { ...{ allComponents, decisions, onOpenComponent } }))))), materials2.length > 0 && /* @__PURE__ */ import_react17.default.createElement("details", { className: "hb-proc-more" }, /* @__PURE__ */ import_react17.default.createElement("summary", null, "\u539F\u59CB\u6750\u6599", /* @__PURE__ */ import_react17.default.createElement("span", null, materials2.length, " \u4EFD\uFF0C\u4E0D\u8BA1\u5165\u4EA7\u51FA"), /* @__PURE__ */ import_react17.default.createElement(ChevronDownIcon, null)), materials2.map(fileRow)));
 }
 function OutputSummary({ task, onOpenTab }) {
   const { outputs, stages, files } = processData(task);
   if (!outputs.length) return null;
   const latest = files.find((item) => item.tab === "report") || stages.at(-1) || files[0];
-  return /* @__PURE__ */ import_react16.default.createElement("button", { type: "button", className: "hb-proc-summary", onClick: () => onOpenTab("outputs") }, /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-proc-description" }, /* @__PURE__ */ import_react16.default.createElement("strong", null, "\u5DF2\u4EA7\u51FA ", outputs.length, " \u9879\u3000", outputs.slice(-3).map((item) => item.title).join(" \xB7 ")), /* @__PURE__ */ import_react16.default.createElement("small", null, latest.preview)), /* @__PURE__ */ import_react16.default.createElement("span", { className: "hb-proc-link" }, "\u67E5\u770B\u5168\u90E8 ", /* @__PURE__ */ import_react16.default.createElement(ArrowRightIcon, null)));
+  return /* @__PURE__ */ import_react17.default.createElement("button", { type: "button", className: "hb-proc-summary", onClick: () => onOpenTab("outputs") }, /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-proc-description" }, /* @__PURE__ */ import_react17.default.createElement("strong", null, "\u5DF2\u4EA7\u51FA ", outputs.length, " \u9879\u3000", outputs.slice(-3).map((item) => item.title).join(" \xB7 ")), /* @__PURE__ */ import_react17.default.createElement("small", null, latest.preview)), /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-proc-link" }, "\u67E5\u770B\u5168\u90E8 ", /* @__PURE__ */ import_react17.default.createElement(ArrowRightIcon, null)));
 }
 
 // src/client/components/PlaygroundPanel.jsx
-var import_react17 = __toESM(require("react"), 1);
+var import_react18 = __toESM(require("react"), 1);
 var PERM_META = {
   allow: { label: "\u81EA\u52A8\u6267\u884C", cls: "is-allow" },
   ask: { label: "\u4EBA\u5DE5\u786E\u8BA4", cls: "is-ask" },
@@ -7491,30 +7599,30 @@ function toolHumanLabel(tool) {
 }
 function StepCard({ step, toolLabelMap }) {
   if (step.kind === "blocked") {
-    return /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-step is-blocked" }, /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-v2-play-step-badge" }, /* @__PURE__ */ import_react17.default.createElement(IconLock, { size: 14, stroke: 1.75, className: "hb-icon" }), " \u7EA2\u7EBF\u62E6\u4E0B\uFF08\u4EE3\u7801\u5F3A\u5236\uFF09"), /* @__PURE__ */ import_react17.default.createElement("p", null, step.rule));
+    return /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-step is-blocked" }, /* @__PURE__ */ import_react18.default.createElement("span", { className: "hb-v2-play-step-badge" }, /* @__PURE__ */ import_react18.default.createElement(IconLock, { size: 14, stroke: 1.75, className: "hb-icon" }), " \u7EA2\u7EBF\u62E6\u4E0B\uFF08\u4EE3\u7801\u5F3A\u5236\uFF09"), /* @__PURE__ */ import_react18.default.createElement("p", null, step.rule));
   }
   if (step.kind === "ask_owner") {
-    return /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-step is-ask" }, /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-v2-play-step-badge" }, /* @__PURE__ */ import_react17.default.createElement(IconShieldCheck, { size: 14, stroke: 1.75, className: "hb-icon" }), " \u7B49\u5F85\u300C", step.who || "\u8D1F\u8D23\u4EBA", "\u300D\u786E\u8BA4"), /* @__PURE__ */ import_react17.default.createElement("p", null, step.action));
+    return /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-step is-ask" }, /* @__PURE__ */ import_react18.default.createElement("span", { className: "hb-v2-play-step-badge" }, /* @__PURE__ */ import_react18.default.createElement(IconShieldCheck, { size: 14, stroke: 1.75, className: "hb-icon" }), " \u7B49\u5F85\u300C", step.who || "\u8D1F\u8D23\u4EBA", "\u300D\u786E\u8BA4"), /* @__PURE__ */ import_react18.default.createElement("p", null, step.action));
   }
   const friendly = toolLabelMap?.get(step.tool);
-  return /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-step is-tool" }, /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-v2-play-step-badge" }, /* @__PURE__ */ import_react17.default.createElement(IconTool, { size: 14, stroke: 1.75, className: "hb-icon" }), " \u6A21\u62DF\u8C03\u7528 ", friendly ? `${friendly} ` : "", /* @__PURE__ */ import_react17.default.createElement("code", null, step.tool)), step.input && /* @__PURE__ */ import_react17.default.createElement("small", null, "\u8F93\u5165\uFF1A", step.input), step.result && /* @__PURE__ */ import_react17.default.createElement("p", null, "\u6A21\u62DF\u7ED3\u679C\uFF1A", step.result));
+  return /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-step is-tool" }, /* @__PURE__ */ import_react18.default.createElement("span", { className: "hb-v2-play-step-badge" }, /* @__PURE__ */ import_react18.default.createElement(IconTool, { size: 14, stroke: 1.75, className: "hb-icon" }), " \u6A21\u62DF\u8C03\u7528 ", friendly ? `${friendly} ` : "", /* @__PURE__ */ import_react18.default.createElement("code", null, step.tool)), step.input && /* @__PURE__ */ import_react18.default.createElement("small", null, "\u8F93\u5165\uFF1A", step.input), step.result && /* @__PURE__ */ import_react18.default.createElement("p", null, "\u6A21\u62DF\u7ED3\u679C\uFF1A", step.result));
 }
 function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFeedback, onApplyFeedback, onNotify }) {
-  const [intro, setIntro] = (0, import_react17.useState)(null);
-  const [loadingIntro, setLoadingIntro] = (0, import_react17.useState)(true);
-  const [introError, setIntroError] = (0, import_react17.useState)("");
-  const [turns, setTurns] = (0, import_react17.useState)([]);
-  const [input, setInput] = (0, import_react17.useState)("");
-  const [sending, setSending] = (0, import_react17.useState)(false);
-  const [flagTurnId, setFlagTurnId] = (0, import_react17.useState)(null);
-  const [flagNote, setFlagNote] = (0, import_react17.useState)("");
-  const [toolsOpen, setToolsOpen] = (0, import_react17.useState)(false);
-  const [feedbackOpen, setFeedbackOpen] = (0, import_react17.useState)(false);
-  const streamRef = (0, import_react17.useRef)(null);
-  const composerRef = (0, import_react17.useRef)(null);
-  const sessionGenRef = (0, import_react17.useRef)(0);
-  const pinnedToBottomRef = (0, import_react17.useRef)(true);
-  (0, import_react17.useEffect)(() => {
+  const [intro, setIntro] = (0, import_react18.useState)(null);
+  const [loadingIntro, setLoadingIntro] = (0, import_react18.useState)(true);
+  const [introError, setIntroError] = (0, import_react18.useState)("");
+  const [turns, setTurns] = (0, import_react18.useState)([]);
+  const [input, setInput] = (0, import_react18.useState)("");
+  const [sending, setSending] = (0, import_react18.useState)(false);
+  const [flagTurnId, setFlagTurnId] = (0, import_react18.useState)(null);
+  const [flagNote, setFlagNote] = (0, import_react18.useState)("");
+  const [toolsOpen, setToolsOpen] = (0, import_react18.useState)(false);
+  const [feedbackOpen, setFeedbackOpen] = (0, import_react18.useState)(false);
+  const streamRef = (0, import_react18.useRef)(null);
+  const composerRef = (0, import_react18.useRef)(null);
+  const sessionGenRef = (0, import_react18.useRef)(0);
+  const pinnedToBottomRef = (0, import_react18.useRef)(true);
+  (0, import_react18.useEffect)(() => {
     let live = true;
     setLoadingIntro(true);
     setIntroError("");
@@ -7533,7 +7641,7 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
       live = false;
     };
   }, [task.id]);
-  (0, import_react17.useEffect)(() => {
+  (0, import_react18.useEffect)(() => {
     pinnedToBottomRef.current = true;
     const el = streamRef.current;
     if (!el) return;
@@ -7543,7 +7651,7 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
     });
     return () => cancelAnimationFrame(raf);
   }, [turns, sending]);
-  (0, import_react17.useEffect)(() => {
+  (0, import_react18.useEffect)(() => {
     if (!flagTurnId || !streamRef.current) return void 0;
     const raf = requestAnimationFrame(() => {
       const box = streamRef.current?.querySelector(".hb-v2-flag-box");
@@ -7553,7 +7661,7 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
     });
     return () => cancelAnimationFrame(raf);
   }, [flagTurnId]);
-  (0, import_react17.useEffect)(() => {
+  (0, import_react18.useEffect)(() => {
     const el = streamRef.current;
     if (!el || typeof ResizeObserver !== "function") return void 0;
     const ro = new ResizeObserver(() => {
@@ -7564,7 +7672,7 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
     ro.observe(el);
     return () => ro.disconnect();
   }, [turns.length > 0]);
-  (0, import_react17.useEffect)(() => {
+  (0, import_react18.useEffect)(() => {
     if (!sending && turns.length > 0 && !flagTurnId) {
       composerRef.current?.focus();
     }
@@ -7630,10 +7738,10 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
     onNotify?.("\u5DF2\u8BB0\u5165\u4FEE\u8BA2\u6E05\u5355\uFF0C\u5E76\u5DF2\u4FDD\u5B58\u5728\u672C\u5730\u8349\u7A3F\u4E2D\u3002");
   }
   if (loadingIntro) {
-    return /* @__PURE__ */ import_react17.default.createElement("section", { className: "hb-v2-play-card" }, /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-empty" }, "\u6B63\u5728\u6309\u5F53\u524D\u84DD\u56FE\u7684\u63D0\u793A\u8BCD\u4E0E\u5DE5\u5177\u6743\u9650\u521D\u59CB\u5316\u8BD5\u73A9\u6C99\u76D2\u2026"));
+    return /* @__PURE__ */ import_react18.default.createElement("section", { className: "hb-v2-play-card" }, /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-empty" }, "\u6B63\u5728\u6309\u5F53\u524D\u84DD\u56FE\u7684\u63D0\u793A\u8BCD\u4E0E\u5DE5\u5177\u6743\u9650\u521D\u59CB\u5316\u8BD5\u73A9\u6C99\u76D2\u2026"));
   }
   if (introError) {
-    return /* @__PURE__ */ import_react17.default.createElement("section", { className: "hb-v2-play-card" }, /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-banner is-err" }, introError));
+    return /* @__PURE__ */ import_react18.default.createElement("section", { className: "hb-v2-play-card" }, /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-banner is-err" }, introError));
   }
   const tools = intro?.tools || task?.result?.design?.tool_list || [];
   const toolLabelMap = new Map(tools.map((t) => [t.name, toolHumanLabel(t)]));
@@ -7642,7 +7750,7 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
   const hasInput = Boolean(input.trim());
   const askCount = tools.filter((t) => t.permission === "ask").length;
   const denyCount = tools.filter((t) => t.permission === "deny").length;
-  return /* @__PURE__ */ import_react17.default.createElement("section", { className: "hb-v2-play-card", "aria-label": "\u65B9\u6848\u4EA4\u4E92\u8BD5\u73A9\u6C99\u76D2" }, /* @__PURE__ */ import_react17.default.createElement("header", { className: "hb-v2-play-head" }, /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-title-group" }, /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-title-row" }, /* @__PURE__ */ import_react17.default.createElement("h2", null, "\u626E\u6F14\u300C", role, "\u300D\u8BD5\u73A9"), task.mock && /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-badge is-muted" }, "\u79BB\u7EBF\u6F14\u793A")), /* @__PURE__ */ import_react17.default.createElement("p", null, "\u6309\u5F53\u524D\u84DD\u56FE\u63D0\u793A\u8BCD\u4E0E\u6743\u9650\u8FD0\u884C\uFF1A\u67E5\u8D44\u6599\u7531\u6A21\u578B\u6A21\u62DF\uFF0C", /* @__PURE__ */ import_react17.default.createElement("strong", null, /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-nowrap" }, "\u4EBA\u5DE5\u786E\u8BA4\uFF08ask\uFF09"), "\u4E0E", /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-nowrap" }, "\u7EA2\u7EBF\u7981\u6B62\uFF08deny\uFF09"), "\u7531\u4EE3\u7801\u5F3A\u5236\u62E6\u622A"), "\u3002")), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-head-actions" }, tools.length > 0 && /* @__PURE__ */ import_react17.default.createElement(
+  return /* @__PURE__ */ import_react18.default.createElement("section", { className: "hb-v2-play-card", "aria-label": "\u65B9\u6848\u4EA4\u4E92\u8BD5\u73A9\u6C99\u76D2" }, /* @__PURE__ */ import_react18.default.createElement("header", { className: "hb-v2-play-head" }, /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-title-group" }, /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-title-row" }, /* @__PURE__ */ import_react18.default.createElement("h2", null, "\u626E\u6F14\u300C", role, "\u300D\u8BD5\u73A9"), task.mock && /* @__PURE__ */ import_react18.default.createElement("span", { className: "hb-badge is-muted" }, "\u79BB\u7EBF\u6F14\u793A")), /* @__PURE__ */ import_react18.default.createElement("p", null, "\u6309\u5F53\u524D\u84DD\u56FE\u63D0\u793A\u8BCD\u4E0E\u6743\u9650\u8FD0\u884C\uFF1A\u67E5\u8D44\u6599\u7531\u6A21\u578B\u6A21\u62DF\uFF0C", /* @__PURE__ */ import_react18.default.createElement("strong", null, /* @__PURE__ */ import_react18.default.createElement("span", { className: "hb-nowrap" }, "\u4EBA\u5DE5\u786E\u8BA4\uFF08ask\uFF09"), "\u4E0E", /* @__PURE__ */ import_react18.default.createElement("span", { className: "hb-nowrap" }, "\u7EA2\u7EBF\u7981\u6B62\uFF08deny\uFF09"), "\u7531\u4EE3\u7801\u5F3A\u5236\u62E6\u622A"), "\u3002")), /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-head-actions" }, tools.length > 0 && /* @__PURE__ */ import_react18.default.createElement(
     "button",
     {
       type: "button",
@@ -7651,15 +7759,15 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
       onClick: () => setToolsOpen((v) => !v),
       title: "\u5C55\u5F00\u6216\u6536\u8D77\u5DF2\u6302\u8F7D\u7684\u6A21\u62DF\u5DE5\u5177\u53CA\u6743\u9650\u6E05\u5355"
     },
-    /* @__PURE__ */ import_react17.default.createElement(IconTool, { size: 14, stroke: 1.75, className: "hb-icon" }),
-    /* @__PURE__ */ import_react17.default.createElement("span", null, "\u5DF2\u6302\u8F7D\u5DE5\u5177 (", tools.length, ")"),
-    (askCount > 0 || denyCount > 0) && /* @__PURE__ */ import_react17.default.createElement("em", { className: "hb-v2-tools-guard" }, [askCount ? `${askCount} \u786E\u8BA4` : "", denyCount ? `${denyCount} \u7981` : ""].filter(Boolean).join("\xB7")),
-    /* @__PURE__ */ import_react17.default.createElement(IconChevronDown, { size: 14, stroke: 1.75, className: "hb-icon hb-v2-tools-chev" })
-  ), turns.length > 0 && /* @__PURE__ */ import_react17.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: clearConversation }, /* @__PURE__ */ import_react17.default.createElement(IconRefresh, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u6E05\u7A7A\u5BF9\u8BDD"))), tools.length > 0 && toolsOpen && /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-tools" }, /* @__PURE__ */ import_react17.default.createElement("div", null, tools.map((t) => {
+    /* @__PURE__ */ import_react18.default.createElement(IconTool, { size: 14, stroke: 1.75, className: "hb-icon" }),
+    /* @__PURE__ */ import_react18.default.createElement("span", null, "\u5DF2\u6302\u8F7D\u5DE5\u5177 (", tools.length, ")"),
+    (askCount > 0 || denyCount > 0) && /* @__PURE__ */ import_react18.default.createElement("em", { className: "hb-v2-tools-guard" }, [askCount ? `${askCount} \u786E\u8BA4` : "", denyCount ? `${denyCount} \u7981` : ""].filter(Boolean).join("\xB7")),
+    /* @__PURE__ */ import_react18.default.createElement(IconChevronDown, { size: 14, stroke: 1.75, className: "hb-icon hb-v2-tools-chev" })
+  ), turns.length > 0 && /* @__PURE__ */ import_react18.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: clearConversation }, /* @__PURE__ */ import_react18.default.createElement(IconRefresh, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u6E05\u7A7A\u5BF9\u8BDD"))), tools.length > 0 && toolsOpen && /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-tools" }, /* @__PURE__ */ import_react18.default.createElement("div", null, tools.map((t) => {
     const meta = PERM_META[t.permission] || { label: t.permission, cls: "" };
     const friendly = toolLabelMap.get(t.name);
-    return /* @__PURE__ */ import_react17.default.createElement("span", { key: t.name, className: `hb-v2-tool-pill ${meta.cls}`, title: `${t.name} \xB7 ${t.side_effect || "\u65E0\u526F\u4F5C\u7528"} \xB7 \u6743\u9650 ${t.permission}` }, friendly ? /* @__PURE__ */ import_react17.default.createElement("span", null, friendly) : /* @__PURE__ */ import_react17.default.createElement("code", null, t.name), /* @__PURE__ */ import_react17.default.createElement("em", null, meta.label));
-  }))), feedbackList.length > 0 && /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-feedback-tray" }, /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-feedback-head" }, /* @__PURE__ */ import_react17.default.createElement("span", null, /* @__PURE__ */ import_react17.default.createElement(IconFlag, { size: 14, stroke: 1.75, className: "hb-icon" }), " \u5DF2\u6536\u96C6 ", feedbackList.length, " \u6761\u8BD5\u73A9\u4FEE\u6539\u610F\u89C1"), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-feedback-actions" }, /* @__PURE__ */ import_react17.default.createElement(
+    return /* @__PURE__ */ import_react18.default.createElement("span", { key: t.name, className: `hb-v2-tool-pill ${meta.cls}`, title: `${t.name} \xB7 ${t.side_effect || "\u65E0\u526F\u4F5C\u7528"} \xB7 \u6743\u9650 ${t.permission}` }, friendly ? /* @__PURE__ */ import_react18.default.createElement("span", null, friendly) : /* @__PURE__ */ import_react18.default.createElement("code", null, t.name), /* @__PURE__ */ import_react18.default.createElement("em", null, meta.label));
+  }))), feedbackList.length > 0 && /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-feedback-tray" }, /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-feedback-head" }, /* @__PURE__ */ import_react18.default.createElement("span", null, /* @__PURE__ */ import_react18.default.createElement(IconFlag, { size: 14, stroke: 1.75, className: "hb-icon" }), " \u5DF2\u6536\u96C6 ", feedbackList.length, " \u6761\u8BD5\u73A9\u4FEE\u6539\u610F\u89C1"), /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-feedback-actions" }, /* @__PURE__ */ import_react18.default.createElement(
     "button",
     {
       type: "button",
@@ -7668,16 +7776,16 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
       onClick: () => setFeedbackOpen((v) => !v)
     },
     feedbackOpen ? "\u6536\u8D77\u660E\u7EC6" : "\u67E5\u770B\u660E\u7EC6",
-    /* @__PURE__ */ import_react17.default.createElement(IconChevronDown, { size: 14, stroke: 1.75, className: `hb-icon hb-v2-tools-chev${feedbackOpen ? " is-open" : ""}` })
-  ), canRefine && /* @__PURE__ */ import_react17.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: onApplyFeedback }, "\u5E26\u5165\u4FEE\u8BA2\uFF0C\u751F\u6210\u65B0\u7248 ", /* @__PURE__ */ import_react17.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" })))), feedbackOpen && /* @__PURE__ */ import_react17.default.createElement("ul", null, feedbackList.map((item, idx) => /* @__PURE__ */ import_react17.default.createElement("li", { key: idx }, /* @__PURE__ */ import_react17.default.createElement("span", null, item), /* @__PURE__ */ import_react17.default.createElement(
+    /* @__PURE__ */ import_react18.default.createElement(IconChevronDown, { size: 14, stroke: 1.75, className: `hb-icon hb-v2-tools-chev${feedbackOpen ? " is-open" : ""}` })
+  ), canRefine && /* @__PURE__ */ import_react18.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: onApplyFeedback }, "\u5E26\u5165\u4FEE\u8BA2\uFF0C\u751F\u6210\u65B0\u7248 ", /* @__PURE__ */ import_react18.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" })))), feedbackOpen && /* @__PURE__ */ import_react18.default.createElement("ul", null, feedbackList.map((item, idx) => /* @__PURE__ */ import_react18.default.createElement("li", { key: idx }, /* @__PURE__ */ import_react18.default.createElement("span", null, item), /* @__PURE__ */ import_react18.default.createElement(
     "button",
     {
       type: "button",
       "aria-label": "\u79FB\u9664\u8BE5\u6761\u53CD\u9988",
       onClick: () => onChangeFeedback?.(feedbackList.filter((_, i) => i !== idx))
     },
-    /* @__PURE__ */ import_react17.default.createElement(IconX, { size: 14, stroke: 1.75, className: "hb-icon" })
-  ))))), turns.length === 0 ? /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-starters" }, /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-starters-inner" }, scenarios.length > 0 ? /* @__PURE__ */ import_react17.default.createElement(import_react17.default.Fragment, null, /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-quick-title" }, /* @__PURE__ */ import_react17.default.createElement(IconPlayerPlay, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react17.default.createElement("strong", null, "\u9009\u62E9\u4E00\u4E2A\u573A\u666F\uFF0C\u7ACB\u5373\u8BD5\u73A9"), hasInput && /* @__PURE__ */ import_react17.default.createElement("span", { role: "status" }, "\u8BF7\u5148\u53D1\u9001\u6216\u6E05\u7A7A\u8F93\u5165\uFF0C\u518D\u9009\u573A\u666F\u3002")), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-starter-grid" }, scenarios.map((sc, i) => /* @__PURE__ */ import_react17.default.createElement("button", { key: i, type: "button", disabled: sending || hasInput, onClick: () => send(sc) }, /* @__PURE__ */ import_react17.default.createElement("span", null, "\u573A\u666F ", i + 1), /* @__PURE__ */ import_react17.default.createElement("strong", null, sc), /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-v2-starter-action" }, /* @__PURE__ */ import_react17.default.createElement(IconPlayerPlay, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u7ACB\u5373\u8BD5\u73A9"))))) : /* @__PURE__ */ import_react17.default.createElement("p", null, "\u5728\u4E0B\u65B9\u8F93\u5165\u4E00\u6761\u8BF7\u6C42\uFF0C\u770B\u770B\u65B9\u6848\u4F1A\u600E\u4E48\u56DE\u5E94\u3002"))) : /* @__PURE__ */ import_react17.default.createElement("div", { ref: streamRef, className: "hb-v2-play-stream", role: "log", "aria-live": "polite", onScroll: handleStreamScroll }, turns.map((turn) => /* @__PURE__ */ import_react17.default.createElement("div", { key: turn.id, className: `hb-v2-play-msg is-${turn.role}` }, turn.role === "assistant" && turn.steps?.length > 0 && /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-steps" }, turn.steps.map((s, idx) => /* @__PURE__ */ import_react17.default.createElement(StepCard, { key: idx, step: s, toolLabelMap }))), turn.role === "assistant" && (!turn.steps || turn.steps.length === 0) && /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-direct-tag" }, "\u76F4\u63A5\u56DE\u7B54\uFF08\u672A\u8C03\u7528\u5DE5\u5177\uFF09"), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-bubble" }, turn.role === "assistant" ? /* @__PURE__ */ import_react17.default.createElement(Markdown, { source: turn.text }) : /* @__PURE__ */ import_react17.default.createElement("p", null, turn.text)), turn.role === "assistant" && /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-foot" }, /* @__PURE__ */ import_react17.default.createElement(
+    /* @__PURE__ */ import_react18.default.createElement(IconX, { size: 14, stroke: 1.75, className: "hb-icon" })
+  ))))), turns.length === 0 ? /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-starters" }, /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-starters-inner" }, scenarios.length > 0 ? /* @__PURE__ */ import_react18.default.createElement(import_react18.default.Fragment, null, /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-quick-title" }, /* @__PURE__ */ import_react18.default.createElement(IconPlayerPlay, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react18.default.createElement("strong", null, "\u9009\u62E9\u4E00\u4E2A\u573A\u666F\uFF0C\u7ACB\u5373\u8BD5\u73A9"), hasInput && /* @__PURE__ */ import_react18.default.createElement("span", { role: "status" }, "\u8BF7\u5148\u53D1\u9001\u6216\u6E05\u7A7A\u8F93\u5165\uFF0C\u518D\u9009\u573A\u666F\u3002")), /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-starter-grid" }, scenarios.map((sc, i) => /* @__PURE__ */ import_react18.default.createElement("button", { key: i, type: "button", disabled: sending || hasInput, onClick: () => send(sc) }, /* @__PURE__ */ import_react18.default.createElement("span", null, "\u573A\u666F ", i + 1), /* @__PURE__ */ import_react18.default.createElement("strong", null, sc), /* @__PURE__ */ import_react18.default.createElement("span", { className: "hb-v2-starter-action" }, /* @__PURE__ */ import_react18.default.createElement(IconPlayerPlay, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u7ACB\u5373\u8BD5\u73A9"))))) : /* @__PURE__ */ import_react18.default.createElement("p", null, "\u5728\u4E0B\u65B9\u8F93\u5165\u4E00\u6761\u8BF7\u6C42\uFF0C\u770B\u770B\u65B9\u6848\u4F1A\u600E\u4E48\u56DE\u5E94\u3002"))) : /* @__PURE__ */ import_react18.default.createElement("div", { ref: streamRef, className: "hb-v2-play-stream", role: "log", "aria-live": "polite", onScroll: handleStreamScroll }, turns.map((turn) => /* @__PURE__ */ import_react18.default.createElement("div", { key: turn.id, className: `hb-v2-play-msg is-${turn.role}` }, turn.role === "assistant" && turn.steps?.length > 0 && /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-steps" }, turn.steps.map((s, idx) => /* @__PURE__ */ import_react18.default.createElement(StepCard, { key: idx, step: s, toolLabelMap }))), turn.role === "assistant" && (!turn.steps || turn.steps.length === 0) && /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-direct-tag" }, "\u76F4\u63A5\u56DE\u7B54\uFF08\u672A\u8C03\u7528\u5DE5\u5177\uFF09"), /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-bubble" }, turn.role === "assistant" ? /* @__PURE__ */ import_react18.default.createElement(Markdown, { source: turn.text }) : /* @__PURE__ */ import_react18.default.createElement("p", null, turn.text)), turn.role === "assistant" && /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-foot" }, /* @__PURE__ */ import_react18.default.createElement(
     "button",
     {
       type: "button",
@@ -7690,9 +7798,9 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
         setFlagNote("");
       }
     },
-    /* @__PURE__ */ import_react17.default.createElement(IconAlertCircle, { size: 14, stroke: 1.75, className: "hb-icon" }),
+    /* @__PURE__ */ import_react18.default.createElement(IconAlertCircle, { size: 14, stroke: 1.75, className: "hb-icon" }),
     canRefine ? "\u8FD9\u91CC\u4E0D\u5BF9\uFF0C\u8BB0\u5165\u4FEE\u8BA2" : "\u672C\u7248\u6750\u6599\u4E0D\u5B8C\u6574\uFF0C\u65E0\u6CD5\u76F4\u63A5\u4FEE\u8BA2"
-  ), turn.usedToolsApi && /* @__PURE__ */ import_react17.default.createElement("small", null, "\u5B9E\u65F6\u5DE5\u5177\u8C03\u7528\u6A21\u5F0F")), canRefine && flagTurnId === turn.id && /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-flag-box" }, /* @__PURE__ */ import_react17.default.createElement("label", { htmlFor: `hb-flag-${turn.id}` }, /* @__PURE__ */ import_react17.default.createElement(IconFlag, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u4FEE\u8BA2\u610F\u89C1 \xB7 \u4EC5\u8BB0\u5165\u4FEE\u6539\u6E05\u5355"), /* @__PURE__ */ import_react17.default.createElement(
+  ), turn.usedToolsApi && /* @__PURE__ */ import_react18.default.createElement("small", null, "\u5B9E\u65F6\u5DE5\u5177\u8C03\u7528\u6A21\u5F0F")), canRefine && flagTurnId === turn.id && /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-flag-box" }, /* @__PURE__ */ import_react18.default.createElement("label", { htmlFor: `hb-flag-${turn.id}` }, /* @__PURE__ */ import_react18.default.createElement(IconFlag, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u4FEE\u8BA2\u610F\u89C1 \xB7 \u4EC5\u8BB0\u5165\u4FEE\u6539\u6E05\u5355"), /* @__PURE__ */ import_react18.default.createElement(
     "textarea",
     {
       id: `hb-flag-${turn.id}`,
@@ -7709,10 +7817,10 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
         if (!e.repeat) saveFlag(turn);
       }
     }
-  ), /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-flag-actions" }, /* @__PURE__ */ import_react17.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: () => {
+  ), /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-flag-actions" }, /* @__PURE__ */ import_react18.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: () => {
     setFlagTurnId(null);
     setFlagNote("");
-  } }, "\u53D6\u6D88"), /* @__PURE__ */ import_react17.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", disabled: !flagNote.trim(), onClick: () => saveFlag(turn) }, "\u8BB0\u5165\u4FEE\u8BA2"))))), sending && /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-msg is-assistant" }, /* @__PURE__ */ import_react17.default.createElement("div", { className: "hb-v2-play-bubble is-loading" }, "\u6B63\u5728\u6309\u65B9\u6848\u63A8\u5BFC\u52A8\u4F5C\u4E0E\u56DE\u590D\u2026"))), /* @__PURE__ */ import_react17.default.createElement(
+  } }, "\u53D6\u6D88"), /* @__PURE__ */ import_react18.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", disabled: !flagNote.trim(), onClick: () => saveFlag(turn) }, "\u8BB0\u5165\u4FEE\u8BA2"))))), sending && /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-msg is-assistant" }, /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-play-bubble is-loading" }, "\u6B63\u5728\u6309\u65B9\u6848\u63A8\u5BFC\u52A8\u4F5C\u4E0E\u56DE\u590D\u2026"))), /* @__PURE__ */ import_react18.default.createElement(
     ChatComposer,
     {
       ref: composerRef,
@@ -7721,28 +7829,28 @@ function PlaygroundPanel({ task, canRefine = true, feedbackList = [], onChangeFe
       onSend: send,
       sending,
       placeholder: "\u8F93\u5165\u60F3\u8BD5\u73A9\u7684\u8BF7\u6C42\u2026",
-      hint: /* @__PURE__ */ import_react17.default.createElement(import_react17.default.Fragment, null, "\u626E\u6F14\u300C", role, "\u300D \xB7 \u62EC\u53F7\u5185\u5199\u65C1\u767D", /* @__PURE__ */ import_react17.default.createElement("span", { className: "hb-v2-hint-example" }, "\uFF0C\u5982\uFF08\u73B0\u5728\u662F\u5468\u4E00\u65E9\u4E0A\uFF09"))
+      hint: /* @__PURE__ */ import_react18.default.createElement(import_react18.default.Fragment, null, "\u626E\u6F14\u300C", role, "\u300D \xB7 \u62EC\u53F7\u5185\u5199\u65C1\u767D", /* @__PURE__ */ import_react18.default.createElement("span", { className: "hb-v2-hint-example" }, "\uFF0C\u5982\uFF08\u73B0\u5728\u662F\u5468\u4E00\u65E9\u4E0A\uFF09"))
     }
   ));
 }
 
 // src/client/components/RevisionSheet.jsx
-var import_react18 = __toESM(require("react"), 1);
+var import_react19 = __toESM(require("react"), 1);
 function Changes({ entries, previous, current }) {
-  return /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-delta-list" }, entries.map((field) => /* @__PURE__ */ import_react18.default.createElement("article", { key: field.key }, /* @__PURE__ */ import_react18.default.createElement("h3", null, field.key), /* @__PURE__ */ import_react18.default.createElement("div", null, /* @__PURE__ */ import_react18.default.createElement("div", null, /* @__PURE__ */ import_react18.default.createElement("small", null, "\u7B2C ", previous, " \u7248"), /* @__PURE__ */ import_react18.default.createElement("p", null, field.before || "\u672A\u5217\u51FA")), /* @__PURE__ */ import_react18.default.createElement(IconArrowRight, { size: 16, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react18.default.createElement("div", null, /* @__PURE__ */ import_react18.default.createElement("small", null, "\u7B2C ", current, " \u7248"), /* @__PURE__ */ import_react18.default.createElement("p", null, field.after || "\u672C\u7248\u672A\u5217\u51FA"))))));
+  return /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-delta-list" }, entries.map((field) => /* @__PURE__ */ import_react19.default.createElement("article", { key: field.key }, /* @__PURE__ */ import_react19.default.createElement("h3", null, field.key), /* @__PURE__ */ import_react19.default.createElement("div", null, /* @__PURE__ */ import_react19.default.createElement("div", null, /* @__PURE__ */ import_react19.default.createElement("small", null, "\u7B2C ", previous, " \u7248"), /* @__PURE__ */ import_react19.default.createElement("p", null, field.before || "\u672A\u5217\u51FA")), /* @__PURE__ */ import_react19.default.createElement(IconArrowRight, { size: 16, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react19.default.createElement("div", null, /* @__PURE__ */ import_react19.default.createElement("small", null, "\u7B2C ", current, " \u7248"), /* @__PURE__ */ import_react19.default.createElement("p", null, field.after || "\u672C\u7248\u672A\u5217\u51FA"))))));
 }
 function RevisionSheet({ task, onOpenTask }) {
   const candidates = (task.groupVersions || []).filter((v) => v.id !== task.id && v.status === "completed");
   const validParentId = task.parent_id && candidates.some((v) => v.id === task.parent_id) ? task.parent_id : "";
   const defaultCompareId = validParentId || candidates[candidates.length - 1]?.id || "";
-  const [compareId, setCompareId] = (0, import_react18.useState)(defaultCompareId);
-  const [parent, setParent] = (0, import_react18.useState)(null);
-  const [error, setError] = (0, import_react18.useState)("");
-  const [attempt, setAttempt] = (0, import_react18.useState)(0);
-  (0, import_react18.useEffect)(() => {
+  const [compareId, setCompareId] = (0, import_react19.useState)(defaultCompareId);
+  const [parent, setParent] = (0, import_react19.useState)(null);
+  const [error, setError] = (0, import_react19.useState)("");
+  const [attempt, setAttempt] = (0, import_react19.useState)(0);
+  (0, import_react19.useEffect)(() => {
     setCompareId(validParentId || candidates[candidates.length - 1]?.id || "");
   }, [task.id, validParentId, candidates.length]);
-  (0, import_react18.useEffect)(() => {
+  (0, import_react19.useEffect)(() => {
     if (!compareId) {
       setParent(null);
       return void 0;
@@ -7762,19 +7870,19 @@ function RevisionSheet({ task, onOpenTask }) {
   const answers = task.clarification?.answers || [];
   const notes = task.clarification?.notes;
   const diff = parent && compareTasks(parent, task);
-  return /* @__PURE__ */ import_react18.default.createElement("section", { className: "hb-paper hb-delta" }, /* @__PURE__ */ import_react18.default.createElement("header", null, /* @__PURE__ */ import_react18.default.createElement("h2", null, /* @__PURE__ */ import_react18.default.createElement(IconFileDiff, { size: 20, stroke: 1.75, className: "hb-icon" }), "\u7248\u672C\u5BF9\u6BD4"), parent && /* @__PURE__ */ import_react18.default.createElement("button", { type: "button", className: "hb-task-link", onClick: () => onOpenTask(parent.id) }, /* @__PURE__ */ import_react18.default.createElement(IconArrowLeft, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u6253\u5F00\u7B2C ", parent.revision || 1, " \u7248")), candidates.length > 0 && /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-v2-compare-picker" }, /* @__PURE__ */ import_react18.default.createElement("span", null, "\u57FA\u51C6\u7248\u672C\uFF1A"), /* @__PURE__ */ import_react18.default.createElement(
+  return /* @__PURE__ */ import_react19.default.createElement("section", { className: "hb-paper hb-delta" }, /* @__PURE__ */ import_react19.default.createElement("header", null, /* @__PURE__ */ import_react19.default.createElement("h2", null, /* @__PURE__ */ import_react19.default.createElement(IconFileDiff, { size: 20, stroke: 1.75, className: "hb-icon" }), "\u7248\u672C\u5BF9\u6BD4"), parent && /* @__PURE__ */ import_react19.default.createElement("button", { type: "button", className: "hb-task-link", onClick: () => onOpenTask(parent.id) }, /* @__PURE__ */ import_react19.default.createElement(IconArrowLeft, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u6253\u5F00\u7B2C ", parent.revision || 1, " \u7248")), candidates.length > 0 && /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-v2-compare-picker" }, /* @__PURE__ */ import_react19.default.createElement("span", null, "\u57FA\u51C6\u7248\u672C\uFF1A"), /* @__PURE__ */ import_react19.default.createElement(
     "select",
     {
       "aria-label": "\u9009\u62E9\u8981\u5BF9\u6BD4\u7684\u5386\u53F2\u7248\u672C",
       value: compareId,
       onChange: (e) => setCompareId(e.target.value)
     },
-    candidates.map((v) => /* @__PURE__ */ import_react18.default.createElement("option", { key: v.id, value: v.id }, "\u7B2C ", v.revision || 1, " \u7248", v.id === task.parent_id ? "\uFF08\u4E0A\u4E00\u7248\uFF09" : "", " \xB7 ", v.id))
-  ), /* @__PURE__ */ import_react18.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react18.default.createElement("strong", null, "\u5F53\u524D\uFF1A\u7B2C ", task.revision || 1, " \u7248")), /* @__PURE__ */ import_react18.default.createElement("section", { className: "hb-submitted" }, /* @__PURE__ */ import_react18.default.createElement("h3", null, "\u672C\u7248\u63D0\u4EA4\u7684\u4FEE\u6539\u8981\u6C42"), notes && /* @__PURE__ */ import_react18.default.createElement("p", null, notes), !answers.length && !notes && /* @__PURE__ */ import_react18.default.createElement("p", null, "\u672C\u7248\u6CA1\u6709\u4FDD\u5B58\u8865\u5145\u5185\u5BB9\u3002"), answers.map((q) => /* @__PURE__ */ import_react18.default.createElement("div", { key: q.id }, /* @__PURE__ */ import_react18.default.createElement("small", null, q.text), /* @__PURE__ */ import_react18.default.createElement("p", { className: "hb-submitted-answer" }, /* @__PURE__ */ import_react18.default.createElement(IconCheck, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react18.default.createElement("span", null, q.answer))))), !compareId ? /* @__PURE__ */ import_react18.default.createElement("p", { className: "hb-context-note" }, "\u5F53\u524D\u84DD\u56FE\u6682\u65E0\u5176\u4ED6\u5DF2\u5B8C\u6210\u7248\u672C\u53EF\u4F9B\u5BF9\u7167\u3002") : error ? /* @__PURE__ */ import_react18.default.createElement("div", { className: "hb-banner is-warn" }, error, " ", /* @__PURE__ */ import_react18.default.createElement("button", { type: "button", className: "hb-task-link", onClick: () => setAttempt((n) => n + 1) }, "\u91CD\u65B0\u8BFB\u53D6")) : !parent ? /* @__PURE__ */ import_react18.default.createElement("p", { role: "status" }, "\u6B63\u5728\u8BFB\u53D6\u5BF9\u6BD4\u7248\u672C\u2026") : !parent.result || !Object.keys(parent.result).length ? /* @__PURE__ */ import_react18.default.createElement("p", null, "\u8BE5\u5BF9\u6BD4\u7248\u672C\u7F3A\u5C11\u7ED3\u6784\u5316\u7ED3\u679C\uFF0C\u65E0\u6CD5\u9010\u9879\u6BD4\u8F83\u3002") : /* @__PURE__ */ import_react18.default.createElement(import_react18.default.Fragment, null, /* @__PURE__ */ import_react18.default.createElement("h2", null, "\u65B9\u6848\u4E2D\u53D1\u751F\u7684\u53D8\u5316", diff.changed.length > 0 && " \xB7 " + diff.changed.length + " \u9879"), /* @__PURE__ */ import_react18.default.createElement("p", { className: "hb-context-note" }, "\u6309\u4E24\u7248\u7684\u9700\u6C42\u3001\u7EC4\u4EF6\u3001\u5DE5\u5177\u6743\u9650\u548C\u8BC4\u5BA1\u7B49\u5B57\u6BB5\u9010\u9879\u5BF9\u7167\u3002\u5B57\u6BB5\u53D8\u5316\u4E0D\u4EE3\u8868\u8981\u6C42\u5DF2\u7ECF\u5B9E\u73B0\u3002"), diff.changed.length ? /* @__PURE__ */ import_react18.default.createElement(Changes, { entries: diff.changed, previous: parent.revision || 1, current: task.revision || 1 }) : /* @__PURE__ */ import_react18.default.createElement("p", { className: "hb-context-note" }, task.mock ? "\u79BB\u7EBF\u793A\u4F8B\u4F1A\u4FDD\u7559\u4F60\u7684\u56DE\u7B54\u548C\u4FEE\u6539\u8981\u6C42\uFF0C\u4E0D\u4F1A\u7528\u771F\u5B9E\u6A21\u578B\u91CD\u5199\u65B9\u6848\u3002" : "", "\u672C\u6B21\u5BF9\u7167\u7684\u65B9\u6848\u5B57\u6BB5\u6CA1\u6709\u53D8\u5316\uFF0C\u53EF\u5728\u5B8C\u6574\u62A5\u544A\u91CC\u6838\u5BF9\u5176\u4ED6\u5185\u5BB9\u3002"), !!(diff.added.length + diff.removed.length) && /* @__PURE__ */ import_react18.default.createElement("section", null, /* @__PURE__ */ import_react18.default.createElement("h3", null, "\u5F85\u786E\u8BA4\u95EE\u9898\u7684\u53D8\u5316"), diff.added.map((q) => /* @__PURE__ */ import_react18.default.createElement("p", { key: q.id }, "\u65B0\u589E \xB7 ", q.text)), diff.removed.map((q) => /* @__PURE__ */ import_react18.default.createElement("p", { key: q.id }, "\u672C\u7248\u672A\u5217\u51FA \xB7 ", q.text))), !!diff.unchanged.length && /* @__PURE__ */ import_react18.default.createElement("details", null, /* @__PURE__ */ import_react18.default.createElement("summary", null, "\u4FDD\u6301\u4E0D\u53D8\u7684 ", diff.unchanged.length, " \u9879"), diff.unchanged.map((field) => /* @__PURE__ */ import_react18.default.createElement("div", { key: field.key }, /* @__PURE__ */ import_react18.default.createElement("small", null, field.key), /* @__PURE__ */ import_react18.default.createElement("p", null, field.after))))));
+    candidates.map((v) => /* @__PURE__ */ import_react19.default.createElement("option", { key: v.id, value: v.id }, "\u7B2C ", v.revision || 1, " \u7248", v.id === task.parent_id ? "\uFF08\u4E0A\u4E00\u7248\uFF09" : "", " \xB7 ", v.id))
+  ), /* @__PURE__ */ import_react19.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react19.default.createElement("strong", null, "\u5F53\u524D\uFF1A\u7B2C ", task.revision || 1, " \u7248")), /* @__PURE__ */ import_react19.default.createElement("section", { className: "hb-submitted" }, /* @__PURE__ */ import_react19.default.createElement("h3", null, "\u672C\u7248\u63D0\u4EA4\u7684\u4FEE\u6539\u8981\u6C42"), notes && /* @__PURE__ */ import_react19.default.createElement("p", null, notes), !answers.length && !notes && /* @__PURE__ */ import_react19.default.createElement("p", null, "\u672C\u7248\u6CA1\u6709\u4FDD\u5B58\u8865\u5145\u5185\u5BB9\u3002"), answers.map((q) => /* @__PURE__ */ import_react19.default.createElement("div", { key: q.id }, /* @__PURE__ */ import_react19.default.createElement("small", null, q.text), /* @__PURE__ */ import_react19.default.createElement("p", { className: "hb-submitted-answer" }, /* @__PURE__ */ import_react19.default.createElement(IconCheck, { size: 14, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react19.default.createElement("span", null, q.answer))))), !compareId ? /* @__PURE__ */ import_react19.default.createElement("p", { className: "hb-context-note" }, "\u5F53\u524D\u84DD\u56FE\u6682\u65E0\u5176\u4ED6\u5DF2\u5B8C\u6210\u7248\u672C\u53EF\u4F9B\u5BF9\u7167\u3002") : error ? /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-banner is-warn" }, error, " ", /* @__PURE__ */ import_react19.default.createElement("button", { type: "button", className: "hb-task-link", onClick: () => setAttempt((n) => n + 1) }, "\u91CD\u65B0\u8BFB\u53D6")) : !parent ? /* @__PURE__ */ import_react19.default.createElement("p", { role: "status" }, "\u6B63\u5728\u8BFB\u53D6\u5BF9\u6BD4\u7248\u672C\u2026") : !parent.result || !Object.keys(parent.result).length ? /* @__PURE__ */ import_react19.default.createElement("p", null, "\u8BE5\u5BF9\u6BD4\u7248\u672C\u7F3A\u5C11\u7ED3\u6784\u5316\u7ED3\u679C\uFF0C\u65E0\u6CD5\u9010\u9879\u6BD4\u8F83\u3002") : /* @__PURE__ */ import_react19.default.createElement(import_react19.default.Fragment, null, /* @__PURE__ */ import_react19.default.createElement("h2", null, "\u65B9\u6848\u4E2D\u53D1\u751F\u7684\u53D8\u5316", diff.changed.length > 0 && " \xB7 " + diff.changed.length + " \u9879"), /* @__PURE__ */ import_react19.default.createElement("p", { className: "hb-context-note" }, "\u6309\u4E24\u7248\u7684\u9700\u6C42\u3001\u7EC4\u4EF6\u3001\u5DE5\u5177\u6743\u9650\u548C\u8BC4\u5BA1\u7B49\u5B57\u6BB5\u9010\u9879\u5BF9\u7167\u3002\u5B57\u6BB5\u53D8\u5316\u4E0D\u4EE3\u8868\u8981\u6C42\u5DF2\u7ECF\u5B9E\u73B0\u3002"), diff.changed.length ? /* @__PURE__ */ import_react19.default.createElement(Changes, { entries: diff.changed, previous: parent.revision || 1, current: task.revision || 1 }) : /* @__PURE__ */ import_react19.default.createElement("p", { className: "hb-context-note" }, task.mock ? "\u79BB\u7EBF\u793A\u4F8B\u4F1A\u4FDD\u7559\u4F60\u7684\u56DE\u7B54\u548C\u4FEE\u6539\u8981\u6C42\uFF0C\u4E0D\u4F1A\u7528\u771F\u5B9E\u6A21\u578B\u91CD\u5199\u65B9\u6848\u3002" : "", "\u672C\u6B21\u5BF9\u7167\u7684\u65B9\u6848\u5B57\u6BB5\u6CA1\u6709\u53D8\u5316\uFF0C\u53EF\u5728\u5B8C\u6574\u62A5\u544A\u91CC\u6838\u5BF9\u5176\u4ED6\u5185\u5BB9\u3002"), !!(diff.added.length + diff.removed.length) && /* @__PURE__ */ import_react19.default.createElement("section", null, /* @__PURE__ */ import_react19.default.createElement("h3", null, "\u5F85\u786E\u8BA4\u95EE\u9898\u7684\u53D8\u5316"), diff.added.map((q) => /* @__PURE__ */ import_react19.default.createElement("p", { key: q.id }, "\u65B0\u589E \xB7 ", q.text)), diff.removed.map((q) => /* @__PURE__ */ import_react19.default.createElement("p", { key: q.id }, "\u672C\u7248\u672A\u5217\u51FA \xB7 ", q.text))), !!diff.unchanged.length && /* @__PURE__ */ import_react19.default.createElement("details", null, /* @__PURE__ */ import_react19.default.createElement("summary", null, "\u4FDD\u6301\u4E0D\u53D8\u7684 ", diff.unchanged.length, " \u9879"), diff.unchanged.map((field) => /* @__PURE__ */ import_react19.default.createElement("div", { key: field.key }, /* @__PURE__ */ import_react19.default.createElement("small", null, field.key), /* @__PURE__ */ import_react19.default.createElement("p", null, field.after))))));
 }
 
 // src/client/components/TaskOverview.jsx
-var import_react19 = __toESM(require("react"), 1);
+var import_react20 = __toESM(require("react"), 1);
 var CAPABILITIES = {
   s03: "\u654F\u611F\u64CD\u4F5C\u524D\u68C0\u67E5\u6743\u9650",
   s04: "\u8BB0\u5F55\u5173\u952E\u64CD\u4F5C",
@@ -7864,23 +7972,23 @@ function ProductFacts({ result, title, mock, clarification }) {
     const actions = (result.components || []).filter((c) => c.decision === decision).map((c) => CAPABILITIES[c.id]).filter(Boolean);
     if (actions.length) rows.push({ label, value: actions.join("\u3001") });
   }
-  return /* @__PURE__ */ import_react19.default.createElement(import_react19.default.Fragment, null, headline2 && title !== headline2 && /* @__PURE__ */ import_react19.default.createElement("p", { className: "hb-e1-oneliner" }, headline2), rows.length ? /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-e1-spec-table", role: "region", "aria-label": "\u65B9\u6848\u89C4\u683C\u8868" }, /* @__PURE__ */ import_react19.default.createElement("dl", { className: "hb-summary-facts" }, rows.map(({ label, value, pending, boundarySplit }) => /* @__PURE__ */ import_react19.default.createElement("div", { key: label }, /* @__PURE__ */ import_react19.default.createElement("dt", null, label), /* @__PURE__ */ import_react19.default.createElement("dd", null, boundarySplit && /* @__PURE__ */ import_react19.default.createElement(import_react19.default.Fragment, null, /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-e1-boundary-pills" }, boundarySplit.allow.length > 0 && /* @__PURE__ */ import_react19.default.createElement("span", { className: "hb-e1-btag is-allow" }, "\u81EA\u52A8\u53EF\u505A\uFF1A", summarizeTools(boundarySplit.allow, "\u81EA\u52A8\u64CD\u4F5C")), boundarySplit.ask.length > 0 && /* @__PURE__ */ import_react19.default.createElement("span", { className: "hb-e1-btag is-ask" }, "\u5148\u95EE\u4EBA\u786E\u8BA4\uFF1A", summarizeTools(boundarySplit.ask, "\u786E\u8BA4\u64CD\u4F5C")), boundarySplit.deny.length > 0 && /* @__PURE__ */ import_react19.default.createElement("span", { className: "hb-e1-btag is-deny" }, "\u660E\u786E\u7981\u6B62\uFF1A", summarizeTools(boundarySplit.deny, "\u7981\u6B62\u64CD\u4F5C"))), /* @__PURE__ */ import_react19.default.createElement("details", { className: "hb-e1-boundary-more" }, /* @__PURE__ */ import_react19.default.createElement("summary", null, "\u5C55\u5F00 ", boundarySplit.all.length, " \u9879\u5DE5\u5177\u6743\u9650\u660E\u7EC6\uFF08\u7814\u53D1\u53C2\u8003\uFF09"), /* @__PURE__ */ import_react19.default.createElement("ul", null, boundarySplit.all.map((t, idx) => /* @__PURE__ */ import_react19.default.createElement("li", { key: `${t.name || "tool"}-${idx}` }, /* @__PURE__ */ import_react19.default.createElement("span", { className: `hb-e1-btag is-${t.permission || "allow"}` }, PERM_CN[t.permission] || t.permission), /* @__PURE__ */ import_react19.default.createElement("span", null, humanToolAction(t)), t.name && /* @__PURE__ */ import_react19.default.createElement("code", null, t.name)))))), value && /* @__PURE__ */ import_react19.default.createElement("span", null, value), pending && /* @__PURE__ */ import_react19.default.createElement("span", { className: "hb-badge is-warn" }, "\u5F85\u786E\u8BA4")))))) : /* @__PURE__ */ import_react19.default.createElement("p", { className: "hb-context-note" }, "\u8FD8\u7F3A\u5C11\u5177\u4F53\u4FE1\u606F\u3002\u53EF\u4EE5\u8865\u5145\u8C01\u4F1A\u7528\u8FD9\u4E2A\u4EA7\u54C1\uFF0C\u4EE5\u53CA\u5E0C\u671B\u62FF\u5230\u4EC0\u4E48\u7ED3\u679C\u3002"));
+  return /* @__PURE__ */ import_react20.default.createElement(import_react20.default.Fragment, null, headline2 && title !== headline2 && /* @__PURE__ */ import_react20.default.createElement("p", { className: "hb-e1-oneliner" }, headline2), rows.length ? /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-spec-table", role: "region", "aria-label": "\u65B9\u6848\u89C4\u683C\u8868" }, /* @__PURE__ */ import_react20.default.createElement("dl", { className: "hb-summary-facts" }, rows.map(({ label, value, pending, boundarySplit }) => /* @__PURE__ */ import_react20.default.createElement("div", { key: label }, /* @__PURE__ */ import_react20.default.createElement("dt", null, label), /* @__PURE__ */ import_react20.default.createElement("dd", null, boundarySplit && /* @__PURE__ */ import_react20.default.createElement(import_react20.default.Fragment, null, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-boundary-pills" }, boundarySplit.allow.length > 0 && /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-e1-btag is-allow" }, "\u81EA\u52A8\u53EF\u505A\uFF1A", summarizeTools(boundarySplit.allow, "\u81EA\u52A8\u64CD\u4F5C")), boundarySplit.ask.length > 0 && /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-e1-btag is-ask" }, "\u5148\u95EE\u4EBA\u786E\u8BA4\uFF1A", summarizeTools(boundarySplit.ask, "\u786E\u8BA4\u64CD\u4F5C")), boundarySplit.deny.length > 0 && /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-e1-btag is-deny" }, "\u660E\u786E\u7981\u6B62\uFF1A", summarizeTools(boundarySplit.deny, "\u7981\u6B62\u64CD\u4F5C"))), /* @__PURE__ */ import_react20.default.createElement("details", { className: "hb-e1-boundary-more" }, /* @__PURE__ */ import_react20.default.createElement("summary", null, "\u5C55\u5F00 ", boundarySplit.all.length, " \u9879\u5DE5\u5177\u6743\u9650\u660E\u7EC6\uFF08\u7814\u53D1\u53C2\u8003\uFF09"), /* @__PURE__ */ import_react20.default.createElement("ul", null, boundarySplit.all.map((t, idx) => /* @__PURE__ */ import_react20.default.createElement("li", { key: `${t.name || "tool"}-${idx}` }, /* @__PURE__ */ import_react20.default.createElement("span", { className: `hb-e1-btag is-${t.permission || "allow"}` }, PERM_CN[t.permission] || t.permission), /* @__PURE__ */ import_react20.default.createElement("span", null, humanToolAction(t)), t.name && /* @__PURE__ */ import_react20.default.createElement("code", null, t.name)))))), value && /* @__PURE__ */ import_react20.default.createElement("span", null, value), pending && /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-badge is-warn" }, "\u5F85\u786E\u8BA4")))))) : /* @__PURE__ */ import_react20.default.createElement("p", { className: "hb-context-note" }, "\u8FD8\u7F3A\u5C11\u5177\u4F53\u4FE1\u606F\u3002\u53EF\u4EE5\u8865\u5145\u8C01\u4F1A\u7528\u8FD9\u4E2A\u4EA7\u54C1\uFF0C\u4EE5\u53CA\u5E0C\u671B\u62FF\u5230\u4EC0\u4E48\u7ED3\u679C\u3002"));
 }
 function AuditPriorities({ result, onShowGaps }) {
   const gapsValid = Array.isArray(result?.gaps);
   const urgent = gapsValid ? result.gaps.filter((g) => g.priority === "P0" || g.priority === "P1").sort((a, b) => a.priority.localeCompare(b.priority)) : [];
   const first = urgent[0];
-  return /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-e1-audit-summary" }, /* @__PURE__ */ import_react19.default.createElement("h2", null, !gapsValid ? "\u4F53\u68C0\u7ED3\u6784\u5316\u7ED3\u679C\u7F3A\u5931\u6216\u635F\u574F\uFF0C\u6682\u65E0\u6CD5\u6C47\u603B\u5DEE\u8DDD" : first ? `\u6709 ${urgent.length} \u9879\u529F\u80FD\u9700\u8981\u4F18\u5148\u6838\u5B9E` : "\u672C\u6B21\u626B\u63CF\u6CA1\u6709\u53D1\u73B0\u9700\u8981\u4F18\u5148\u6838\u5B9E\u7684\u5DEE\u8DDD"), /* @__PURE__ */ import_react19.default.createElement("p", { className: "hb-scan-basis" }, result?.prd_extract ? "\u5BF9\u7167\u4F60\u63D0\u4F9B\u7684\u9700\u6C42\u68C0\u67E5" : "\u6839\u636E\u9879\u76EE\u6587\u4EF6\u63A8\u6D4B\u9700\u6C42", Number.isFinite(result?.inventory?.file_count) && ` \xB7 \u5DF2\u67E5\u770B ${result.inventory.file_count} \u4E2A\u6587\u4EF6`), !gapsValid && /* @__PURE__ */ import_react19.default.createElement("p", { className: "hb-context-note" }, "\u672A\u5728\u672C\u6B21\u4EA7\u51FA\u4E2D\u8BFB\u53D6\u5230\u6709\u6548\u7684\u5DEE\u8DDD\u6E05\u5355\uFF08audit.json\uFF09\uFF0C\u8BF7\u67E5\u770B\u300C03 \u5B8C\u6574\u8D44\u6599\u300D\u4E2D\u7684\u62A5\u544A\u4E0E\u6267\u884C\u65E5\u5FD7\uFF0C\u6216\u91CD\u65B0\u4F53\u68C0\u3002"), first && /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-first-gap" }, /* @__PURE__ */ import_react19.default.createElement("strong", null, "\u5148\u6838\u5B9E\u300C", CAPABILITIES[first.id] || first.name, "\u300D"), /* @__PURE__ */ import_react19.default.createElement("p", null, first.priority === "P0" ? "\u4EE3\u7801\u91CC\u8FD8\u6CA1\u627E\u5230\u5BF9\u5E94\u5B9E\u73B0\u3002" : "\u4EE3\u7801\u91CC\u53EA\u627E\u5230\u4E86\u90E8\u5206\u7EBF\u7D22\uFF0C\u5EFA\u8BAE\u5B9E\u9645\u8FD0\u884C\u4E00\u6B21\u3002"), first.evidence?.[0] && /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-gap-ev" }, first.evidence[0])), /* @__PURE__ */ import_react19.default.createElement("button", { type: "button", className: "hb-task-link", onClick: onShowGaps }, "\u67E5\u770B\u5168\u90E8\u5DEE\u8DDD\u4E0E\u8BC1\u636E ", /* @__PURE__ */ import_react19.default.createElement(ArrowRightIcon, null)));
+  return /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-audit-summary" }, /* @__PURE__ */ import_react20.default.createElement("h2", null, !gapsValid ? "\u4F53\u68C0\u7ED3\u6784\u5316\u7ED3\u679C\u7F3A\u5931\u6216\u635F\u574F\uFF0C\u6682\u65E0\u6CD5\u6C47\u603B\u5DEE\u8DDD" : first ? `\u6709 ${urgent.length} \u9879\u529F\u80FD\u9700\u8981\u4F18\u5148\u6838\u5B9E` : "\u672C\u6B21\u626B\u63CF\u6CA1\u6709\u53D1\u73B0\u9700\u8981\u4F18\u5148\u6838\u5B9E\u7684\u5DEE\u8DDD"), /* @__PURE__ */ import_react20.default.createElement("p", { className: "hb-scan-basis" }, result?.prd_extract ? "\u5BF9\u7167\u4F60\u63D0\u4F9B\u7684\u9700\u6C42\u68C0\u67E5" : "\u6839\u636E\u9879\u76EE\u6587\u4EF6\u63A8\u6D4B\u9700\u6C42", Number.isFinite(result?.inventory?.file_count) && ` \xB7 \u5DF2\u67E5\u770B ${result.inventory.file_count} \u4E2A\u6587\u4EF6`), !gapsValid && /* @__PURE__ */ import_react20.default.createElement("p", { className: "hb-context-note" }, "\u672A\u5728\u672C\u6B21\u4EA7\u51FA\u4E2D\u8BFB\u53D6\u5230\u6709\u6548\u7684\u5DEE\u8DDD\u6E05\u5355\uFF08audit.json\uFF09\uFF0C\u8BF7\u67E5\u770B\u300C03 \u5B8C\u6574\u8D44\u6599\u300D\u4E2D\u7684\u62A5\u544A\u4E0E\u6267\u884C\u65E5\u5FD7\uFF0C\u6216\u91CD\u65B0\u4F53\u68C0\u3002"), first && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-first-gap" }, /* @__PURE__ */ import_react20.default.createElement("strong", null, "\u5148\u6838\u5B9E\u300C", CAPABILITIES[first.id] || first.name, "\u300D"), /* @__PURE__ */ import_react20.default.createElement("p", null, first.priority === "P0" ? "\u4EE3\u7801\u91CC\u8FD8\u6CA1\u627E\u5230\u5BF9\u5E94\u5B9E\u73B0\u3002" : "\u4EE3\u7801\u91CC\u53EA\u627E\u5230\u4E86\u90E8\u5206\u7EBF\u7D22\uFF0C\u5EFA\u8BAE\u5B9E\u9645\u8FD0\u884C\u4E00\u6B21\u3002"), first.evidence?.[0] && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-gap-ev" }, first.evidence[0])), /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-task-link", onClick: onShowGaps }, "\u67E5\u770B\u5168\u90E8\u5DEE\u8DDD\u4E0E\u8BC1\u636E ", /* @__PURE__ */ import_react20.default.createElement(ArrowRightIcon, null)));
 }
 function SuitabilityCard({ suitability }) {
   if (!suitability) return null;
-  return /* @__PURE__ */ import_react19.default.createElement("div", { className: `hb-v2-suitability is-${suitability.level || "agent"}` }, /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-v2-suitability-head" }, /* @__PURE__ */ import_react19.default.createElement("span", { className: "hb-v2-suitability-badge" }, suitability.badge || "\u9002\u914D\u7ED3\u8BBA"), /* @__PURE__ */ import_react19.default.createElement("strong", null, suitability.label), suitability.recommendedMode && /* @__PURE__ */ import_react19.default.createElement("span", { className: "hb-v2-suitability-mode" }, "\u5EFA\u8BAE\u5F62\u6001\uFF1A", suitability.recommendedMode)), /* @__PURE__ */ import_react19.default.createElement("p", null, suitability.summary));
+  return /* @__PURE__ */ import_react20.default.createElement("div", { className: `hb-v2-suitability is-${suitability.level || "agent"}` }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-v2-suitability-head" }, /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-v2-suitability-badge" }, suitability.badge || "\u9002\u914D\u7ED3\u8BBA"), /* @__PURE__ */ import_react20.default.createElement("strong", null, suitability.label), suitability.recommendedMode && /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-v2-suitability-mode" }, "\u5EFA\u8BAE\u5F62\u6001\uFF1A", suitability.recommendedMode)), /* @__PURE__ */ import_react20.default.createElement("p", null, suitability.summary));
 }
 function TaskOverview({ task, title = task.title, onShowGaps, onOpenComponent }) {
   const result = task.result || {};
   const suitability = task.suitability || result.suitability;
   const designCheck = result.design_check;
-  const root = (0, import_react19.useRef)(null);
+  const root = (0, import_react20.useRef)(null);
   useMotionEffect(root, (_, node) => {
     const items = node.querySelectorAll(".hb-v2-suitability, .hb-e1-spec-table, .hb-e1-audit-summary, .hb-cap-strip");
     if (items.length) animate(items, { y: [6, 0], opacity: [0, 1], duration: 240, ease: "out(3)", delay: stagger(40) });
@@ -7889,7 +7997,7 @@ function TaskOverview({ task, title = task.title, onShowGaps, onOpenComponent })
   const issue = review?.issues?.find((item) => item.severity === "high") || review?.issues?.[0];
   const requiredCaps = (result.components || []).filter((c) => c.decision === "\u5FC5\u9009");
   const phase2Caps = (result.components || []).filter((c) => c.decision === "\u4E8C\u671F");
-  return /* @__PURE__ */ import_react19.default.createElement("section", { ref: root, className: "hb-task-summary", "aria-label": task.kind === "plan" ? "\u4EA7\u54C1\u6982\u89C8" : "\u68C0\u67E5\u7ED3\u8BBA" }, task.kind === "plan" && /* @__PURE__ */ import_react19.default.createElement(SuitabilityCard, { suitability }), task.kind === "audit" ? /* @__PURE__ */ import_react19.default.createElement(AuditPriorities, { result, onShowGaps }) : /* @__PURE__ */ import_react19.default.createElement(ProductFacts, { result, title, mock: task.mock, clarification: task.clarification }), task.kind === "plan" && (requiredCaps.length > 0 || phase2Caps.length > 0) && /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-cap-strip", "aria-label": "\u9009\u4E2D\u7684\u6838\u5FC3\u80FD\u529B" }, /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-cap-strip-head" }, /* @__PURE__ */ import_react19.default.createElement("strong", null, "\u672C\u7248\u9009\u7528\u7684\u6838\u5FC3\u80FD\u529B"), /* @__PURE__ */ import_react19.default.createElement("span", null, "\u70B9\u4EFB\u610F\u80FD\u529B\u67E5\u770B\u901A\u4FD7\u8BF4\u660E\u4E0E DSH \u5B9E\u73B0")), /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-cap-chips" }, requiredCaps.map((c) => /* @__PURE__ */ import_react19.default.createElement(
+  return /* @__PURE__ */ import_react20.default.createElement("section", { ref: root, className: "hb-task-summary", "aria-label": task.kind === "plan" ? "\u4EA7\u54C1\u6982\u89C8" : "\u68C0\u67E5\u7ED3\u8BBA" }, task.kind === "plan" && /* @__PURE__ */ import_react20.default.createElement(SuitabilityCard, { suitability }), task.kind === "audit" ? /* @__PURE__ */ import_react20.default.createElement(AuditPriorities, { result, onShowGaps }) : /* @__PURE__ */ import_react20.default.createElement(ProductFacts, { result, title, mock: task.mock, clarification: task.clarification }), task.kind === "plan" && (requiredCaps.length > 0 || phase2Caps.length > 0) && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-cap-strip", "aria-label": "\u9009\u4E2D\u7684\u6838\u5FC3\u80FD\u529B" }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-cap-strip-head" }, /* @__PURE__ */ import_react20.default.createElement("strong", null, "\u672C\u7248\u9009\u7528\u7684\u6838\u5FC3\u80FD\u529B"), /* @__PURE__ */ import_react20.default.createElement("span", null, "\u70B9\u4EFB\u610F\u80FD\u529B\u67E5\u770B\u901A\u4FD7\u8BF4\u660E\u4E0E DSH \u5B9E\u73B0")), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-cap-chips" }, requiredCaps.map((c) => /* @__PURE__ */ import_react20.default.createElement(
     "button",
     {
       key: c.id,
@@ -7898,9 +8006,9 @@ function TaskOverview({ task, title = task.title, onShowGaps, onOpenComponent })
       title: c.reason || CAPABILITIES[c.id] || c.name,
       onClick: () => onOpenComponent?.(c.id)
     },
-    /* @__PURE__ */ import_react19.default.createElement("span", { className: "hb-cap-id" }, c.id),
-    /* @__PURE__ */ import_react19.default.createElement("span", null, c.name)
-  )), phase2Caps.map((c) => /* @__PURE__ */ import_react19.default.createElement(
+    /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-cap-id" }, c.id),
+    /* @__PURE__ */ import_react20.default.createElement("span", null, c.name)
+  )), phase2Caps.map((c) => /* @__PURE__ */ import_react20.default.createElement(
     "button",
     {
       key: c.id,
@@ -7909,10 +8017,10 @@ function TaskOverview({ task, title = task.title, onShowGaps, onOpenComponent })
       title: `\u4E8C\u671F\u9884\u7559 \xB7 ${c.reason || CAPABILITIES[c.id] || c.name}`,
       onClick: () => onOpenComponent?.(c.id)
     },
-    /* @__PURE__ */ import_react19.default.createElement("span", { className: "hb-cap-id" }, c.id),
-    /* @__PURE__ */ import_react19.default.createElement("span", null, c.name),
-    /* @__PURE__ */ import_react19.default.createElement("em", null, "\u4E8C\u671F")
-  )))), !task.mock && designCheck?.errors?.length > 0 && /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-banner is-warn" }, /* @__PURE__ */ import_react19.default.createElement("strong", null, "\u673A\u68B0\u81EA\u68C0\u63D0\u9192\uFF08", designCheck.errors.length, " \u9879\uFF09\u3000"), designCheck.errors[0]), !task.mock && review?.ok === false && /* @__PURE__ */ import_react19.default.createElement("div", { className: "hb-banner is-warn" }, /* @__PURE__ */ import_react19.default.createElement("strong", null, "\u5EFA\u8BAE\u5148\u6838\u5B9E\u3000"), issue?.problem || review.summary || "\u8BF7\u67E5\u770B\u300C\u5B8C\u6574\u8D44\u6599\u300D\u4E2D\u7684\u539F\u59CB\u65B9\u6848\u4E0E\u8BC4\u5BA1\u610F\u89C1\u3002"));
+    /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-cap-id" }, c.id),
+    /* @__PURE__ */ import_react20.default.createElement("span", null, c.name),
+    /* @__PURE__ */ import_react20.default.createElement("em", null, "\u4E8C\u671F")
+  )))), !task.mock && designCheck?.errors?.length > 0 && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-banner is-warn" }, /* @__PURE__ */ import_react20.default.createElement("strong", null, "\u673A\u68B0\u81EA\u68C0\u63D0\u9192\uFF08", designCheck.errors.length, " \u9879\uFF09\u3000"), designCheck.errors[0]), !task.mock && review?.ok === false && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-banner is-warn" }, /* @__PURE__ */ import_react20.default.createElement("strong", null, "\u5EFA\u8BAE\u5148\u6838\u5B9E\u3000"), issue?.problem || review.summary || "\u8BF7\u67E5\u770B\u300C\u5B8C\u6574\u8D44\u6599\u300D\u4E2D\u7684\u539F\u59CB\u65B9\u6848\u4E0E\u8BC4\u5BA1\u610F\u89C1\u3002"));
 }
 
 // src/client/views/DetailView.jsx
@@ -7938,7 +8046,7 @@ function resolveInitialNav(section) {
   return { stage: "blueprint", fileTab: "report" };
 }
 function LayerDiagram({ result }) {
-  const root = (0, import_react20.useRef)(null);
+  const root = (0, import_react21.useRef)(null);
   useMotionEffect(root, (_, node) => {
     animate(node.querySelectorAll(":scope > div"), { opacity: [0, 1], y: [6, 0], delay: stagger(40), duration: 220, ease: "out(3)" });
   }, []);
@@ -7956,16 +8064,16 @@ function LayerDiagram({ result }) {
     ["06", "\u6570\u636E\u5C42", layer6Tools.join(" \xB7 ") || "\u4F1A\u8BDD\u5386\u53F2 \xB7 \u8FD0\u884C\u8BB0\u5F55 \xB7 \u65E5\u5FD7\u6307\u6807"],
     ["07", "\u57FA\u7840\u8BBE\u65BD\u5C42", result?.design?.tech_stack_and_deployment || "\u90E8\u7F72\u5F62\u6001\u5F85\u786E\u8BA4"]
   ];
-  return /* @__PURE__ */ import_react20.default.createElement("div", { ref: root, className: "hb-layers" }, /* @__PURE__ */ import_react20.default.createElement("p", { className: "hb-meta-muted", style: { margin: "0 0 8px" } }, "\u4F9D\u636E\u672C\u6B21\u65B9\u6848\u7684\u7EC4\u4EF6\u9009\u578B\u4E0E\u5DE5\u5177\u6E05\u5355\u7531\u4EE3\u7801\u81EA\u52A8\u751F\u6210\u3002\u8BE6\u7EC6\u7EA6\u675F\u4EE5\u300C\u5B8C\u6574\u65B9\u6848\u539F\u6587\u300D\u4E3A\u51C6\u3002"), rows.map(([num, name2, desc]) => /* @__PURE__ */ import_react20.default.createElement("div", { key: num, className: "hb-layer-row" }, /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-layer-num" }, num), /* @__PURE__ */ import_react20.default.createElement("div", null, /* @__PURE__ */ import_react20.default.createElement("h3", null, name2), /* @__PURE__ */ import_react20.default.createElement("p", null, desc)))));
+  return /* @__PURE__ */ import_react21.default.createElement("div", { ref: root, className: "hb-layers" }, /* @__PURE__ */ import_react21.default.createElement("p", { className: "hb-meta-muted", style: { margin: "0 0 8px" } }, "\u4F9D\u636E\u672C\u6B21\u65B9\u6848\u7684\u7EC4\u4EF6\u9009\u578B\u4E0E\u5DE5\u5177\u6E05\u5355\u7531\u4EE3\u7801\u81EA\u52A8\u751F\u6210\u3002\u8BE6\u7EC6\u7EA6\u675F\u4EE5\u300C\u5B8C\u6574\u65B9\u6848\u539F\u6587\u300D\u4E3A\u51C6\u3002"), rows.map(([num, name2, desc]) => /* @__PURE__ */ import_react21.default.createElement("div", { key: num, className: "hb-layer-row" }, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-layer-num" }, num), /* @__PURE__ */ import_react21.default.createElement("div", null, /* @__PURE__ */ import_react21.default.createElement("h3", null, name2), /* @__PURE__ */ import_react21.default.createElement("p", null, desc)))));
 }
 function GapOverview({ result, onOpenComponent }) {
   const gaps = result?.gaps || [];
   const priClass = (p) => p === "P0" ? "is-p0" : p === "P1" ? "is-p1" : p === "P2" ? "is-p2" : "";
   if (!gaps.length) return null;
-  return /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-gaps" }, gaps.map((g) => /* @__PURE__ */ import_react20.default.createElement("div", { key: g.id, className: "hb-gap-row" }, /* @__PURE__ */ import_react20.default.createElement("span", { className: `hb-gap-pri ${priClass(g.priority)}` }, g.priority), /* @__PURE__ */ import_react20.default.createElement("div", { style: { flex: 1, minWidth: 0 } }, /* @__PURE__ */ import_react20.default.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8 } }, /* @__PURE__ */ import_react20.default.createElement("h3", null, g.id, " ", g.name, " \xB7 ", g.verdict), /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: () => onOpenComponent?.(g.id) }, /* @__PURE__ */ import_react20.default.createElement("span", null, "\u770B\u80FD\u529B"), /* @__PURE__ */ import_react20.default.createElement(ExternalIcon, { size: 14 }))), /* @__PURE__ */ import_react20.default.createElement("p", null, g.reason), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-gap-ev" }, g.evidence?.length ? g.evidence.join("  /  ") : "\u672A\u626B\u63CF\u5230\u53EF\u5F15\u7528\u7684\u4EE3\u7801\u8BC1\u636E")))));
+  return /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-gaps" }, gaps.map((g) => /* @__PURE__ */ import_react21.default.createElement("div", { key: g.id, className: "hb-gap-row" }, /* @__PURE__ */ import_react21.default.createElement("span", { className: `hb-gap-pri ${priClass(g.priority)}` }, g.priority), /* @__PURE__ */ import_react21.default.createElement("div", { style: { flex: 1, minWidth: 0 } }, /* @__PURE__ */ import_react21.default.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8 } }, /* @__PURE__ */ import_react21.default.createElement("h3", null, g.id, " ", g.name, " \xB7 ", g.verdict), /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: () => onOpenComponent?.(g.id) }, /* @__PURE__ */ import_react21.default.createElement("span", null, "\u770B\u80FD\u529B"), /* @__PURE__ */ import_react21.default.createElement(ExternalIcon, { size: 14 }))), /* @__PURE__ */ import_react21.default.createElement("p", null, g.reason), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-gap-ev" }, g.evidence?.length ? g.evidence.join("  /  ") : "\u672A\u626B\u63CF\u5230\u53EF\u5F15\u7528\u7684\u4EE3\u7801\u8BC1\u636E")))));
 }
 function DetailView(props) {
-  return /* @__PURE__ */ import_react20.default.createElement(TaskDetail, { key: props.taskId, ...props });
+  return /* @__PURE__ */ import_react21.default.createElement(TaskDetail, { key: props.taskId, ...props });
 }
 function TaskDetail({
   ctx,
@@ -7991,39 +8099,39 @@ function TaskDetail({
   Portal
 }) {
   const initNav = resolveInitialNav(initialSection);
-  const [task, setTask] = (0, import_react20.useState)(initialTask);
-  const [handoff, setHandoff] = (0, import_react20.useState)(false);
-  const [delivOpen, setDelivOpen] = (0, import_react20.useState)(false);
-  const [handoffNote, setHandoffNote] = (0, import_react20.useState)("");
-  const [stage, setStage] = (0, import_react20.useState)(initNav.stage);
-  const [fileTab, setFileTab] = (0, import_react20.useState)(initNav.fileTab);
-  const [runningTab, setRunningTab] = (0, import_react20.useState)(initialSection === "process" ? "process" : "status");
-  const [focusKey, setFocusKey] = (0, import_react20.useState)(() => ({ id: null }));
-  const [playFeedback, setPlayFeedback] = (0, import_react20.useState)(() => readPlayFeedback({ id: taskId }, void 0, storageScopeKey));
-  const [versionOpen, setVersionOpen] = (0, import_react20.useState)(false);
-  const [loading, setLoading] = (0, import_react20.useState)(true);
-  const [error, setError] = (0, import_react20.useState)("");
-  const [doc2, setDoc] = (0, import_react20.useState)(null);
-  const [busyAction, setBusyAction] = (0, import_react20.useState)("");
-  const [openApps, setOpenApps] = (0, import_react20.useState)([]);
-  const [openMenu, setOpenMenu] = (0, import_react20.useState)(false);
-  const [renameOpen, setRenameOpen] = (0, import_react20.useState)(false);
-  const [deleteOpen, setDeleteOpen] = (0, import_react20.useState)(false);
-  const [resumeCalls, setResumeCalls] = (0, import_react20.useState)(24);
-  const [resumeTokens, setResumeTokens] = (0, import_react20.useState)(6e5);
+  const [task, setTask] = (0, import_react21.useState)(initialTask);
+  const [handoff, setHandoff] = (0, import_react21.useState)(false);
+  const [delivOpen, setDelivOpen] = (0, import_react21.useState)(false);
+  const [handoffNote, setHandoffNote] = (0, import_react21.useState)("");
+  const [stage, setStage] = (0, import_react21.useState)(initNav.stage);
+  const [fileTab, setFileTab] = (0, import_react21.useState)(initNav.fileTab);
+  const [runningTab, setRunningTab] = (0, import_react21.useState)(initialSection === "process" ? "process" : "status");
+  const [focusKey, setFocusKey] = (0, import_react21.useState)(() => ({ id: null }));
+  const [playFeedback, setPlayFeedback] = (0, import_react21.useState)(() => readPlayFeedback({ id: taskId }, void 0, storageScopeKey));
+  const [versionOpen, setVersionOpen] = (0, import_react21.useState)(false);
+  const [loading, setLoading] = (0, import_react21.useState)(true);
+  const [error, setError] = (0, import_react21.useState)("");
+  const [doc2, setDoc] = (0, import_react21.useState)(null);
+  const [busyAction, setBusyAction] = (0, import_react21.useState)("");
+  const [openApps, setOpenApps] = (0, import_react21.useState)([]);
+  const [openMenu, setOpenMenu] = (0, import_react21.useState)(false);
+  const [renameOpen, setRenameOpen] = (0, import_react21.useState)(false);
+  const [deleteOpen, setDeleteOpen] = (0, import_react21.useState)(false);
+  const [resumeCalls, setResumeCalls] = (0, import_react21.useState)(24);
+  const [resumeTokens, setResumeTokens] = (0, import_react21.useState)(6e5);
   const initialIsLive = initialTask?.status === "running" || initialTask?.status === "stopping";
-  const [pathOpen, setPathOpen] = (0, import_react20.useState)(initialIsLive);
-  const userToggledPathRef = (0, import_react20.useRef)(false);
-  const scrollRef = (0, import_react20.useRef)(null);
-  const processSectionRef = (0, import_react20.useRef)(null);
-  const outputsSectionRef = (0, import_react20.useRef)(null);
-  const stepperRef = (0, import_react20.useRef)(null);
-  const prevStatusRef = (0, import_react20.useRef)(null);
-  const stateVersionRef = (0, import_react20.useRef)(-1);
-  const openMenuRef = (0, import_react20.useRef)(null);
-  const prevLeftIntentRef = (0, import_react20.useRef)(leftOpenIntentSeq);
+  const [pathOpen, setPathOpen] = (0, import_react21.useState)(initialIsLive);
+  const userToggledPathRef = (0, import_react21.useRef)(false);
+  const scrollRef = (0, import_react21.useRef)(null);
+  const processSectionRef = (0, import_react21.useRef)(null);
+  const outputsSectionRef = (0, import_react21.useRef)(null);
+  const stepperRef = (0, import_react21.useRef)(null);
+  const prevStatusRef = (0, import_react21.useRef)(null);
+  const stateVersionRef = (0, import_react21.useRef)(-1);
+  const openMenuRef = (0, import_react21.useRef)(null);
+  const prevLeftIntentRef = (0, import_react21.useRef)(leftOpenIntentSeq);
   useTopEscape(openMenu, () => setOpenMenu(false));
-  (0, import_react20.useEffect)(() => {
+  (0, import_react21.useEffect)(() => {
     setPlayFeedback(readPlayFeedback({ id: taskId }, void 0, storageScopeKey));
   }, [taskId, storageScopeKey]);
   const updatePlayFeedback = (next) => {
@@ -8031,17 +8139,17 @@ function TaskDetail({
     setPlayFeedback(clean);
     savePlayFeedback({ id: taskId }, clean, void 0, storageScopeKey);
   };
-  (0, import_react20.useEffect)(() => {
+  (0, import_react21.useEffect)(() => {
     if (!task) return;
     const curCalls = Number(task.max_calls) || 16;
     const curTokens = Number(task.max_tokens) || 4e5;
     setResumeCalls(Math.min(100, Math.max(curCalls + 8, 24)));
     setResumeTokens(Math.min(2e6, Math.max(curTokens + 2e5, 6e5)));
   }, [task?.id, task?.max_calls, task?.max_tokens]);
-  (0, import_react20.useEffect)(() => {
+  (0, import_react21.useEffect)(() => {
     listOpenApps().then(setOpenApps);
   }, []);
-  (0, import_react20.useEffect)(() => {
+  (0, import_react21.useEffect)(() => {
     const onDocClick = (e) => {
       if (openMenuRef.current && !openMenuRef.current.contains(e.target)) setOpenMenu(false);
     };
@@ -8061,7 +8169,7 @@ function TaskDetail({
     setError("");
     return true;
   };
-  (0, import_react20.useEffect)(() => {
+  (0, import_react21.useEffect)(() => {
     let active2 = true;
     setLoading(true);
     setError("");
@@ -8122,8 +8230,8 @@ function TaskDetail({
     }
     setPathOpen(true);
   };
-  const prevShellWidthRef = (0, import_react20.useRef)(shellWidth);
-  (0, import_react20.useEffect)(() => {
+  const prevShellWidthRef = (0, import_react21.useRef)(shellWidth);
+  (0, import_react21.useEffect)(() => {
     const userOpenedLeft = leftOpenIntentSeq !== prevLeftIntentRef.current;
     prevLeftIntentRef.current = leftOpenIntentSeq;
     const prevW = prevShellWidthRef.current;
@@ -8138,7 +8246,7 @@ function TaskDetail({
       onCloseLeft?.();
     }
   }, [leftOpenIntentSeq, shellWidth, isNarrow, leftOpen, pathOpen, onCloseLeft]);
-  (0, import_react20.useEffect)(() => {
+  (0, import_react21.useEffect)(() => {
     const activeTab = stepperRef.current?.querySelector('[aria-selected="true"]');
     if (activeTab && typeof activeTab.scrollIntoView === "function") {
       activeTab.scrollIntoView({ inline: "nearest", block: "nearest" });
@@ -8201,7 +8309,7 @@ function TaskDetail({
   const activeFile = stage === "files" ? activeFileTab === "prd" ? "\u672C\u8BE5\u6709\u7684PRD.md" : activeFileTab === "report" ? reportFile : null : null;
   const docText = doc2?.file === activeFile ? doc2?.text : "";
   const docError = doc2?.file === activeFile ? doc2?.error : null;
-  (0, import_react20.useEffect)(() => {
+  (0, import_react21.useEffect)(() => {
     if (!activeFile) return void 0;
     let active2 = true;
     apiText(artifactUrl(taskId, activeFile)).then((text3) => {
@@ -8277,7 +8385,7 @@ function TaskDetail({
       onNotify("\u590D\u5236\u5931\u8D25\u3002", true);
     }
   };
-  const { userQuestions } = (0, import_react20.useMemo)(() => classifyQuestions(task), [task]);
+  const { userQuestions } = (0, import_react21.useMemo)(() => classifyQuestions(task), [task]);
   const userQuestionCount = userQuestions.length;
   const trace = Array.isArray(task?.trace) ? task.trace : [];
   const includedSteps = trace.filter((n) => n.included);
@@ -8316,7 +8424,7 @@ function TaskDetail({
     const nextIdx = e.key === "ArrowRight" ? (idx + 1) % primarySteps.length : (idx - 1 + primarySteps.length) % primarySteps.length;
     goStage(primarySteps[nextIdx].id);
   };
-  return /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-detail-shell" }, /* @__PURE__ */ import_react20.default.createElement("header", { className: "hb-topbar hb-e1-detail-topbar" }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-topbar-left" }, (!leftOpen || isNarrow) && /* @__PURE__ */ import_react20.default.createElement(
+  return /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-e1-detail-shell" }, /* @__PURE__ */ import_react21.default.createElement("header", { className: "hb-topbar hb-e1-detail-topbar" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-topbar-left" }, (!leftOpen || isNarrow) && /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8325,8 +8433,8 @@ function TaskDetail({
       title: "\u5C55\u5F00\u5BFC\u822A\u680F",
       onClick: onToggleLeft
     },
-    /* @__PURE__ */ import_react20.default.createElement(IconLayoutSidebarLeftExpand, { size: 16, stroke: 1.75, className: "hb-icon" })
-  ), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-topbar-title" }, /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-e1-topbar-name", title: heading }, heading), task && /* @__PURE__ */ import_react20.default.createElement(import_react20.default.Fragment, null, /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-e1-topbar-sep", "aria-hidden": "true" }, "/"), /* @__PURE__ */ import_react20.default.createElement(
+    /* @__PURE__ */ import_react21.default.createElement(IconLayoutSidebarLeftExpand, { size: 16, stroke: 1.75, className: "hb-icon" })
+  ), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-e1-topbar-title" }, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-e1-topbar-name", title: heading }, heading), task && /* @__PURE__ */ import_react21.default.createElement(import_react21.default.Fragment, null, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-e1-topbar-sep", "aria-hidden": "true" }, "/"), /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8336,8 +8444,8 @@ function TaskDetail({
     },
     "V",
     revision,
-    /* @__PURE__ */ import_react20.default.createElement(ChevronDownIcon, { size: 14 })
-  )))), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-topbar-right" }, task && /* @__PURE__ */ import_react20.default.createElement(
+    /* @__PURE__ */ import_react21.default.createElement(ChevronDownIcon, { size: 14 })
+  )))), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-topbar-right" }, task && /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8346,11 +8454,11 @@ function TaskDetail({
       onClick: togglePathSidebar,
       title: pathOpen ? "\u6536\u8D77\u53F3\u4FA7\u6267\u884C\u8DEF\u5F84\u680F" : "\u5C55\u5F00\u67E5\u770B\u6267\u884C\u8DEF\u5F84"
     },
-    /* @__PURE__ */ import_react20.default.createElement("span", { className: `hb-e1-toggle-spark ${isRunning ? "is-spin" : ""}` }, /* @__PURE__ */ import_react20.default.createElement(IconSparkles, { size: 14, stroke: 1.75, className: "hb-icon" })),
-    /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-e1-toggle-label" }, "\u6267\u884C\u8DEF\u5F84"),
-    totalSteps > 0 && /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-e1-toggle-count" }, `${doneSteps}/${totalSteps}`),
-    /* @__PURE__ */ import_react20.default.createElement(ChevronDownIcon, { size: 14 })
-  ), isRunning && /* @__PURE__ */ import_react20.default.createElement(
+    /* @__PURE__ */ import_react21.default.createElement("span", { className: `hb-e1-toggle-spark ${isRunning ? "is-spin" : ""}` }, /* @__PURE__ */ import_react21.default.createElement(IconSparkles, { size: 14, stroke: 1.75, className: "hb-icon" })),
+    /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-e1-toggle-label" }, "\u6267\u884C\u8DEF\u5F84"),
+    totalSteps > 0 && /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-e1-toggle-count" }, `${doneSteps}/${totalSteps}`),
+    /* @__PURE__ */ import_react21.default.createElement(ChevronDownIcon, { size: 14 })
+  ), isRunning && /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8358,9 +8466,9 @@ function TaskDetail({
       disabled: task?.status === "stopping" || busyAction === "stop",
       onClick: () => runAction("stop")
     },
-    /* @__PURE__ */ import_react20.default.createElement(StopIcon, null),
+    /* @__PURE__ */ import_react21.default.createElement(StopIcon, null),
     task?.status === "stopping" ? "\u505C\u6B62\u4E2D\u2026" : "\u505C\u6B62"
-  ), task && !isCompleted && !isRunning && task.resumable && /* @__PURE__ */ import_react20.default.createElement(
+  ), task && !isCompleted && !isRunning && task.resumable && /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8368,9 +8476,9 @@ function TaskDetail({
       disabled: !!busyAction,
       onClick: () => runAction("resume", budgetExhausted ? { max_calls: Number(resumeCalls), max_tokens: Number(resumeTokens) } : {})
     },
-    /* @__PURE__ */ import_react20.default.createElement(PlayIcon, null),
+    /* @__PURE__ */ import_react21.default.createElement(PlayIcon, null),
     budgetExhausted ? "\u63D0\u9AD8\u9884\u7B97\u7EE7\u7EED" : "\u4ECE\u65AD\u70B9\u7EE7\u7EED"
-  ), outputReady && (!isAudit ? /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: () => setDelivOpen(true) }, /* @__PURE__ */ import_react20.default.createElement(IconPackage, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u5BFC\u51FA\u4EA4\u4ED8\u5305") : /* @__PURE__ */ import_react20.default.createElement("a", { className: "hb-btn hb-btn-primary hb-btn-sm", href: artifactUrl(task.id, reportFile, true), download: reportFile }, /* @__PURE__ */ import_react20.default.createElement(DownloadIcon, null), "\u4E0B\u8F7D\u62A5\u544A")), task && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-model-wrap", ref: openMenuRef }, /* @__PURE__ */ import_react20.default.createElement(
+  ), outputReady && (!isAudit ? /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: () => setDelivOpen(true) }, /* @__PURE__ */ import_react21.default.createElement(IconPackage, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u5BFC\u51FA\u4EA4\u4ED8\u5305") : /* @__PURE__ */ import_react21.default.createElement("a", { className: "hb-btn hb-btn-primary hb-btn-sm", href: artifactUrl(task.id, reportFile, true), download: reportFile }, /* @__PURE__ */ import_react21.default.createElement(DownloadIcon, null), "\u4E0B\u8F7D\u62A5\u544A")), task && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-model-wrap", ref: openMenuRef }, /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8380,18 +8488,18 @@ function TaskDetail({
       "aria-expanded": openMenu,
       onClick: () => setOpenMenu((v) => !v)
     },
-    /* @__PURE__ */ import_react20.default.createElement(IconDots, { size: 16, stroke: 1.75, className: "hb-icon" })
-  ), openMenu && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-menu", role: "menu" }, outputReady && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-menu-item", onClick: () => {
+    /* @__PURE__ */ import_react21.default.createElement(IconDots, { size: 16, stroke: 1.75, className: "hb-icon" })
+  ), openMenu && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-menu", role: "menu" }, outputReady && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-menu-item", onClick: () => {
     setOpenMenu(false);
     setHandoffNote("");
     setHandoff(true);
-  } }, /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-menu-label" }, /* @__PURE__ */ import_react20.default.createElement(ChatIcon, { size: 14 }), "\u5728 DSH \u5BF9\u8BDD\u4E2D\u7EE7\u7EED\u5F00\u53D1")), /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-menu-item", onClick: () => {
+  } }, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-menu-label" }, /* @__PURE__ */ import_react21.default.createElement(ChatIcon, { size: 14 }), "\u5728 DSH \u5BF9\u8BDD\u4E2D\u7EE7\u7EED\u5F00\u53D1")), /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-menu-item", onClick: () => {
     setOpenMenu(false);
     setVersionOpen(true);
-  } }, "\u7248\u672C\u8BB0\u5F55"), task.path && primaryApp && openApps.map((app) => /* @__PURE__ */ import_react20.default.createElement("button", { key: app, type: "button", className: "hb-menu-item", onClick: () => handleOpenInApp(app) }, /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-menu-label" }, /* @__PURE__ */ import_react20.default.createElement(ExternalIcon, { size: 14 }), "\u7528 ", appDisplayName(app), " \u6253\u5F00\u76EE\u5F55"))), task.path && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-menu-item", onClick: () => {
+  } }, "\u7248\u672C\u8BB0\u5F55"), task.path && primaryApp && openApps.map((app) => /* @__PURE__ */ import_react21.default.createElement("button", { key: app, type: "button", className: "hb-menu-item", onClick: () => handleOpenInApp(app) }, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-menu-label" }, /* @__PURE__ */ import_react21.default.createElement(ExternalIcon, { size: 14 }), "\u7528 ", appDisplayName(app), " \u6253\u5F00\u76EE\u5F55"))), task.path && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-menu-item", onClick: () => {
     setOpenMenu(false);
     copyPath();
-  } }, /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-menu-label" }, /* @__PURE__ */ import_react20.default.createElement(CopyIcon, { size: 14 }), "\u590D\u5236\u672C\u5730\u8DEF\u5F84")), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-menu-sep" }), /* @__PURE__ */ import_react20.default.createElement(
+  } }, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-menu-label" }, /* @__PURE__ */ import_react21.default.createElement(CopyIcon, { size: 14 }), "\u590D\u5236\u672C\u5730\u8DEF\u5F84")), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-menu-sep" }), /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8403,8 +8511,8 @@ function TaskDetail({
         setRenameOpen(true);
       }
     },
-    /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-menu-label" }, /* @__PURE__ */ import_react20.default.createElement(IconPencil, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u91CD\u547D\u540D\u84DD\u56FE")
-  ), /* @__PURE__ */ import_react20.default.createElement(
+    /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-menu-label" }, /* @__PURE__ */ import_react21.default.createElement(IconPencil, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u91CD\u547D\u540D\u84DD\u56FE")
+  ), /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8416,8 +8524,8 @@ function TaskDetail({
         setDeleteOpen(true);
       }
     },
-    /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-menu-label" }, /* @__PURE__ */ import_react20.default.createElement(IconTrash, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u5220\u9664\u84DD\u56FE\u2026")
-  ))))), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-detail-body" }, /* @__PURE__ */ import_react20.default.createElement("main", { ref: scrollRef, className: "hb-scroll", "data-view": "task", "data-stage": isPlayStage ? "play" : stage }, loading && !task ? /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-doc-canvas" }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-empty" }, "\u6B63\u5728\u8BFB\u53D6\u84DD\u56FE\u2026")) : error || !task ? /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-doc-canvas" }, /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: onBack }, /* @__PURE__ */ import_react20.default.createElement(ArrowLeftIcon, null), backLabel), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-banner is-err", style: { marginTop: 14 } }, error || "\u4EFB\u52A1\u4E0D\u5B58\u5728\u3002")) : /* @__PURE__ */ import_react20.default.createElement("div", { className: `hb-e1-doc-canvas hb-detail${isPlayStage ? " is-play-stage" : ""}` }, /* @__PURE__ */ import_react20.default.createElement("div", { className: `hb-e1-doc-head${isPlayStage ? " is-compact" : ""}` }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-doc-title-row" }, /* @__PURE__ */ import_react20.default.createElement("h1", null, heading), /* @__PURE__ */ import_react20.default.createElement("span", { className: `hb-badge ${statusBadgeCls}` }, "V", revision, " \xB7 ", isCompleted ? reviewLabel || completedLabel : STATUS_TEXT[task.status] || task.status)), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-task-meta" }, /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-task-meta-item" }, isAudit ? "\u5DF2\u6709\u9879\u76EE\u4F53\u68C0" : "\u4EA7\u54C1\u84DD\u56FE"), task.mock && /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-task-meta-item" }, "\u79BB\u7EBF\u6F14\u793A"), task.created && /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-task-meta-item" }, fmtDateTime(task.created)), hasCompare && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-e1-meta-link", onClick: () => goStage("compare") }, "\u5BF9\u6BD4\u5386\u53F2\u7248\u672C\u6539\u52A8"))), task.error && task.status !== "stopped" && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-banner is-err", role: "alert" }, task.error), budgetExhausted && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-resume-budget-box", role: "region", "aria-label": "\u8C03\u6574\u7EED\u8DD1\u9884\u7B97" }, /* @__PURE__ */ import_react20.default.createElement("label", null, "\u65B0\u8C03\u7528\u4E0A\u9650", /* @__PURE__ */ import_react20.default.createElement(
+    /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-menu-label" }, /* @__PURE__ */ import_react21.default.createElement(IconTrash, { size: 14, stroke: 1.75, className: "hb-icon" }), "\u5220\u9664\u84DD\u56FE\u2026")
+  ))))), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-e1-detail-body" }, /* @__PURE__ */ import_react21.default.createElement("main", { ref: scrollRef, className: "hb-scroll", "data-view": "task", "data-stage": isPlayStage ? "play" : stage }, loading && !task ? /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-e1-doc-canvas" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-empty" }, "\u6B63\u5728\u8BFB\u53D6\u84DD\u56FE\u2026")) : error || !task ? /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-e1-doc-canvas" }, /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: onBack }, /* @__PURE__ */ import_react21.default.createElement(ArrowLeftIcon, null), backLabel), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-banner is-err", style: { marginTop: 14 } }, error || "\u4EFB\u52A1\u4E0D\u5B58\u5728\u3002")) : /* @__PURE__ */ import_react21.default.createElement("div", { className: `hb-e1-doc-canvas hb-detail${isPlayStage ? " is-play-stage" : ""}` }, /* @__PURE__ */ import_react21.default.createElement("div", { className: `hb-e1-doc-head${isPlayStage ? " is-compact" : ""}` }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-e1-doc-title-row" }, /* @__PURE__ */ import_react21.default.createElement("h1", null, heading), /* @__PURE__ */ import_react21.default.createElement("span", { className: `hb-badge ${statusBadgeCls}` }, "V", revision, " \xB7 ", isCompleted ? reviewLabel || completedLabel : STATUS_TEXT[task.status] || task.status)), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-task-meta" }, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-task-meta-item" }, isAudit ? "\u5DF2\u6709\u9879\u76EE\u4F53\u68C0" : "\u4EA7\u54C1\u84DD\u56FE"), task.mock && /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-task-meta-item" }, "\u79BB\u7EBF\u6F14\u793A"), task.created && /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-task-meta-item" }, fmtDateTime(task.created)), hasCompare && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-e1-meta-link", onClick: () => goStage("compare") }, "\u5BF9\u6BD4\u5386\u53F2\u7248\u672C\u6539\u52A8"))), task.error && task.status !== "stopped" && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-banner is-err", role: "alert" }, task.error), budgetExhausted && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-resume-budget-box", role: "region", "aria-label": "\u8C03\u6574\u7EED\u8DD1\u9884\u7B97" }, /* @__PURE__ */ import_react21.default.createElement("label", null, "\u65B0\u8C03\u7528\u4E0A\u9650", /* @__PURE__ */ import_react21.default.createElement(
     "input",
     {
       type: "number",
@@ -8426,7 +8534,7 @@ function TaskDetail({
       value: resumeCalls,
       onChange: (e) => setResumeCalls(e.target.value)
     }
-  )), /* @__PURE__ */ import_react20.default.createElement("label", null, "\u65B0 Token \u4E0A\u9650", /* @__PURE__ */ import_react20.default.createElement(
+  )), /* @__PURE__ */ import_react21.default.createElement("label", null, "\u65B0 Token \u4E0A\u9650", /* @__PURE__ */ import_react21.default.createElement(
     "input",
     {
       type: "number",
@@ -8436,7 +8544,7 @@ function TaskDetail({
       value: resumeTokens,
       onChange: (e) => setResumeTokens(e.target.value)
     }
-  )), /* @__PURE__ */ import_react20.default.createElement(
+  )), /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8444,9 +8552,9 @@ function TaskDetail({
       disabled: !!busyAction,
       onClick: () => runAction("resume", { max_calls: Number(resumeCalls), max_tokens: Number(resumeTokens) })
     },
-    /* @__PURE__ */ import_react20.default.createElement(PlayIcon, null),
+    /* @__PURE__ */ import_react21.default.createElement(PlayIcon, null),
     "\u63D0\u9AD8\u9884\u7B97\u5E76\u7EED\u8DD1"
-  )), isCompleted && !reportFile && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-banner is-warn" }, "\u672A\u627E\u5230\u62A5\u544A\u6587\u4EF6\uFF0C\u8BF7\u68C0\u67E5\u4FDD\u5B58\u76EE\u5F55\u3002"), !isCompleted && /* @__PURE__ */ import_react20.default.createElement(import_react20.default.Fragment, null, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-stepper-bar is-compact", role: "tablist", "aria-label": "\u6267\u884C\u89C6\u56FE" }, /* @__PURE__ */ import_react20.default.createElement(
+  )), isCompleted && !reportFile && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-banner is-warn" }, "\u672A\u627E\u5230\u62A5\u544A\u6587\u4EF6\uFF0C\u8BF7\u68C0\u67E5\u4FDD\u5B58\u76EE\u5F55\u3002"), !isCompleted && /* @__PURE__ */ import_react21.default.createElement(import_react21.default.Fragment, null, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-stepper-bar is-compact", role: "tablist", "aria-label": "\u6267\u884C\u89C6\u56FE" }, /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8455,9 +8563,9 @@ function TaskDetail({
       className: `hb-step-tab ${runningTab === "status" ? "is-active" : ""}`,
       onClick: () => setRunningTab("status")
     },
-    /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-step-num" }, "01"),
-    /* @__PURE__ */ import_react20.default.createElement("span", null, "\u5B9E\u65F6\u8FDB\u5EA6")
-  ), /* @__PURE__ */ import_react20.default.createElement(
+    /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-step-num" }, "01"),
+    /* @__PURE__ */ import_react21.default.createElement("span", null, "\u5B9E\u65F6\u8FDB\u5EA6")
+  ), /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8466,10 +8574,10 @@ function TaskDetail({
       className: `hb-step-tab ${runningTab === "process" ? "is-active" : ""}`,
       onClick: () => setRunningTab("process")
     },
-    /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-step-num" }, "02"),
-    /* @__PURE__ */ import_react20.default.createElement("span", null, "\u8BE6\u7EC6\u65E5\u5FD7\u4E0E\u6587\u4EF6"),
-    filesCount > 0 && /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-step-badge" }, filesCount)
-  )), runningTab === "status" ? /* @__PURE__ */ import_react20.default.createElement("section", { className: "hb-e1-running-card" }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-running-head" }, /* @__PURE__ */ import_react20.default.createElement("span", { className: `hb-e1-running-orb ${isRunning ? "is-live" : ""}` }, /* @__PURE__ */ import_react20.default.createElement(IconSparkles, { size: 20, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react20.default.createElement("div", null, /* @__PURE__ */ import_react20.default.createElement("h2", null, isRunning ? runningStep ? `\u6B63\u5728\u6267\u884C\uFF1A${runningStep.label}` : doneSteps > 0 ? "\u4E3B\u6B65\u9AA4\u5DF2\u5B8C\u6210\uFF0C\u6B63\u5728\u6536\u5C3E\u4EA4\u4ED8\u2026" : "\u6B63\u5728\u542F\u52A8\u84DD\u56FE\u63A8\u5BFC\u2026" : task.status === "failed" ? "\u751F\u6210\u9047\u5230\u95EE\u9898\uFF0C\u5DF2\u5B8C\u6210\u6B65\u9AA4\u5DF2\u81EA\u52A8\u4FDD\u7559" : "\u4EFB\u52A1\u5DF2\u6682\u505C\uFF0C\u53EF\u968F\u65F6\u4ECE\u65AD\u70B9\u7EE7\u7EED"), /* @__PURE__ */ import_react20.default.createElement("p", null, isRunning ? runningStep?.detail || runningStep?.summary || (doneSteps > 0 ? "\u65B9\u6848\u5185\u5BB9\u5DF2\u751F\u6210\uFF0C\u6B63\u5728\u5199\u5165\u6700\u7EC8\u6587\u4EF6\u5E76\u5207\u5165\u84DD\u56FE\u89C6\u56FE\u3002" : "\u53F3\u4FA7\u300C\u6267\u884C\u8DEF\u5F84\u300D\u4FA7\u8FB9\u680F\u6B63\u5728\u5B9E\u65F6\u70B9\u4EAE\u6BCF\u4E00\u6B65\uFF0C\u5B8C\u6210\u540E\u4F1A\u81EA\u52A8\u6536\u8D77\u5E76\u5207\u5165\u84DD\u56FE\u65B9\u6848\u3002") : "\u70B9\u51FB\u53F3\u4E0A\u89D2\u300C\u6267\u884C\u8DEF\u5F84\u300D\u53EF\u56DE\u770B\u5404\u9636\u6BB5\u72B6\u6001\uFF0C\u6216\u70B9\u51FB\u300C\u4ECE\u65AD\u70B9\u7EE7\u7EED\u300D\u590D\u7528\u5DF2\u5B8C\u6210\u6B65\u9AA4\u3002"))), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-e1-running-actions" }, /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: togglePathSidebar }, /* @__PURE__ */ import_react20.default.createElement(IconSparkles, { size: 14, stroke: 1.75, className: "hb-icon" }), pathOpen ? "\u6536\u8D77\u53F3\u4FA7\u8DEF\u5F84" : "\u5C55\u5F00\u53F3\u4FA7\u6267\u884C\u8DEF\u5F84"), /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-task-link", onClick: () => setRunningTab("process") }, "\u67E5\u770B\u8BE6\u7EC6\u65E5\u5FD7\u4E0E\u5DF2\u4EA7\u51FA\u6587\u4EF6 ", /* @__PURE__ */ import_react20.default.createElement(IconChevronRight, { size: 14, stroke: 1.75, className: "hb-icon" }))), /* @__PURE__ */ import_react20.default.createElement(OutputSummary, { task, onOpenTab: () => goStage("outputs") })) : /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-running-logs" }, /* @__PURE__ */ import_react20.default.createElement("div", { ref: processSectionRef }, /* @__PURE__ */ import_react20.default.createElement(ProcessView, { ...shared })), /* @__PURE__ */ import_react20.default.createElement("div", { ref: outputsSectionRef }, /* @__PURE__ */ import_react20.default.createElement(OutputView, { ...shared })))), isCompleted && /* @__PURE__ */ import_react20.default.createElement(import_react20.default.Fragment, null, /* @__PURE__ */ import_react20.default.createElement(
+    /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-step-num" }, "02"),
+    /* @__PURE__ */ import_react21.default.createElement("span", null, "\u8BE6\u7EC6\u65E5\u5FD7\u4E0E\u6587\u4EF6"),
+    filesCount > 0 && /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-step-badge" }, filesCount)
+  )), runningTab === "status" ? /* @__PURE__ */ import_react21.default.createElement("section", { className: "hb-e1-running-card" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-e1-running-head" }, /* @__PURE__ */ import_react21.default.createElement("span", { className: `hb-e1-running-orb ${isRunning ? "is-live" : ""}` }, /* @__PURE__ */ import_react21.default.createElement(IconSparkles, { size: 20, stroke: 1.75, className: "hb-icon" })), /* @__PURE__ */ import_react21.default.createElement("div", null, /* @__PURE__ */ import_react21.default.createElement("h2", null, isRunning ? runningStep ? `\u6B63\u5728\u6267\u884C\uFF1A${runningStep.label}` : doneSteps > 0 ? "\u4E3B\u6B65\u9AA4\u5DF2\u5B8C\u6210\uFF0C\u6B63\u5728\u6536\u5C3E\u4EA4\u4ED8\u2026" : "\u6B63\u5728\u542F\u52A8\u84DD\u56FE\u63A8\u5BFC\u2026" : task.status === "failed" ? "\u751F\u6210\u9047\u5230\u95EE\u9898\uFF0C\u5DF2\u5B8C\u6210\u6B65\u9AA4\u5DF2\u81EA\u52A8\u4FDD\u7559" : "\u4EFB\u52A1\u5DF2\u6682\u505C\uFF0C\u53EF\u968F\u65F6\u4ECE\u65AD\u70B9\u7EE7\u7EED"), /* @__PURE__ */ import_react21.default.createElement("p", null, isRunning ? runningStep?.detail || runningStep?.summary || (doneSteps > 0 ? "\u65B9\u6848\u5185\u5BB9\u5DF2\u751F\u6210\uFF0C\u6B63\u5728\u5199\u5165\u6700\u7EC8\u6587\u4EF6\u5E76\u5207\u5165\u84DD\u56FE\u89C6\u56FE\u3002" : "\u53F3\u4FA7\u300C\u6267\u884C\u8DEF\u5F84\u300D\u4FA7\u8FB9\u680F\u6B63\u5728\u5B9E\u65F6\u70B9\u4EAE\u6BCF\u4E00\u6B65\uFF0C\u5B8C\u6210\u540E\u4F1A\u81EA\u52A8\u6536\u8D77\u5E76\u5207\u5165\u84DD\u56FE\u65B9\u6848\u3002") : "\u70B9\u51FB\u53F3\u4E0A\u89D2\u300C\u6267\u884C\u8DEF\u5F84\u300D\u53EF\u56DE\u770B\u5404\u9636\u6BB5\u72B6\u6001\uFF0C\u6216\u70B9\u51FB\u300C\u4ECE\u65AD\u70B9\u7EE7\u7EED\u300D\u590D\u7528\u5DF2\u5B8C\u6210\u6B65\u9AA4\u3002"))), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-e1-running-actions" }, /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: togglePathSidebar }, /* @__PURE__ */ import_react21.default.createElement(IconSparkles, { size: 14, stroke: 1.75, className: "hb-icon" }), pathOpen ? "\u6536\u8D77\u53F3\u4FA7\u8DEF\u5F84" : "\u5C55\u5F00\u53F3\u4FA7\u6267\u884C\u8DEF\u5F84"), /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-task-link", onClick: () => setRunningTab("process") }, "\u67E5\u770B\u8BE6\u7EC6\u65E5\u5FD7\u4E0E\u5DF2\u4EA7\u51FA\u6587\u4EF6 ", /* @__PURE__ */ import_react21.default.createElement(IconChevronRight, { size: 14, stroke: 1.75, className: "hb-icon" }))), /* @__PURE__ */ import_react21.default.createElement(OutputSummary, { task, onOpenTab: () => goStage("outputs") })) : /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-running-logs" }, /* @__PURE__ */ import_react21.default.createElement("div", { ref: processSectionRef }, /* @__PURE__ */ import_react21.default.createElement(ProcessView, { ...shared })), /* @__PURE__ */ import_react21.default.createElement("div", { ref: outputsSectionRef }, /* @__PURE__ */ import_react21.default.createElement(OutputView, { ...shared })))), isCompleted && /* @__PURE__ */ import_react21.default.createElement(import_react21.default.Fragment, null, /* @__PURE__ */ import_react21.default.createElement(
     "nav",
     {
       ref: stepperRef,
@@ -8480,7 +8588,7 @@ function TaskDetail({
     },
     primarySteps.map((s) => {
       const active2 = stage === s.id;
-      return /* @__PURE__ */ import_react20.default.createElement(
+      return /* @__PURE__ */ import_react21.default.createElement(
         "button",
         {
           key: s.id,
@@ -8490,12 +8598,12 @@ function TaskDetail({
           className: `hb-step-tab ${active2 ? "is-active" : ""}`,
           onClick: () => goStage(s.id)
         },
-        /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-step-num" }, s.num),
-        /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-step-label" }, s.label),
-        s.badge != null && /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-step-badge" }, s.badge)
+        /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-step-num" }, s.num),
+        /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-step-label" }, s.label),
+        s.badge != null && /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-step-badge" }, s.badge)
       );
     })
-  ), stage === "blueprint" && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-step-pane" }, !isAudit ? /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-next-strip" }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-next-strip-copy" }, /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-next-dot", "aria-hidden": "true" }), /* @__PURE__ */ import_react20.default.createElement("span", null, userQuestionCount > 0 ? `\u84DD\u56FE\u5DF2\u5C31\u7EEA\uFF0C\u8FD8\u6709 ${userQuestionCount} \u9879\u4E1A\u52A1\u7EC6\u8282\u5F85\u4F60\u62CD\u677F\uFF0C\u62CD\u677F\u540E\u53EF\u5347\u7EA7\u66F4\u7CBE\u51C6\u7684\u65B0\u7248\u3002` : "\u6838\u5FC3\u4E1A\u52A1\u5DF2\u786E\u8BA4\u5B8C\u6BD5\uFF0C\u53EF\u4EE5\u5728\u6C99\u76D2\u91CC\u8BD5\u8DD1\u8FB9\u754C\uFF0C\u6216\u76F4\u63A5\u5BFC\u51FA\u591A\u89D2\u8272\u4EA4\u4ED8\u5305\u3002")), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-next-strip-actions" }, userQuestionCount > 0 && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: () => goStage("refine") }, "\u53BB\u62CD\u677F\u6F84\u6E05 ", /* @__PURE__ */ import_react20.default.createElement(IconArrowRight, { size: 14 })), canPlay && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => goStage("play") }, /* @__PURE__ */ import_react20.default.createElement(IconPlayerPlay, { size: 14 }), "\u6C99\u76D2\u8BD5\u73A9"))) : /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-next-strip" }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-next-strip-copy" }, /* @__PURE__ */ import_react20.default.createElement("span", { className: "hb-next-dot", "aria-hidden": "true" }), /* @__PURE__ */ import_react20.default.createElement("span", null, "\u5DF2\u5B8C\u6210\u4EE3\u7801\u53EA\u8BFB\u4F53\u68C0\u3002\u4F60\u53EF\u4EE5\u6838\u5BF9\u4E0B\u65B9\u5DEE\u8DDD\u8BC1\u636E\uFF0C\u6216\u76F4\u63A5\u57FA\u4E8E\u53CD\u63A8\u9700\u6C42\u751F\u6210\u6539\u9020\u84DD\u56FE\u3002")), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-next-strip-actions" }, hasInferredPrd && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: () => goStage("prd") }, "\u67E5\u770B\u53CD\u63A8\u9700\u6C42\u5E76\u5EFA\u84DD\u56FE ", /* @__PURE__ */ import_react20.default.createElement(IconArrowRight, { size: 14 })), canRefine && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => goStage("refine") }, "\u8865\u5145\u91CD\u70B9\u91CD\u67E5"))), isAudit && /* @__PURE__ */ import_react20.default.createElement("p", { className: "hb-context-note" }, "\u7ED3\u8BBA\u6765\u81EA\u53EA\u8BFB\u9759\u6001\u626B\u63CF\uFF0C\u5B9E\u9645\u8FD0\u884C\u8868\u73B0\u4ECD\u9700\u542F\u52A8\u9A8C\u8BC1\u3002"), /* @__PURE__ */ import_react20.default.createElement(
+  ), stage === "blueprint" && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-step-pane" }, !isAudit ? /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-next-strip" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-next-strip-copy" }, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-next-dot", "aria-hidden": "true" }), /* @__PURE__ */ import_react21.default.createElement("span", null, userQuestionCount > 0 ? `\u84DD\u56FE\u5DF2\u5C31\u7EEA\uFF0C\u8FD8\u6709 ${userQuestionCount} \u9879\u4E1A\u52A1\u7EC6\u8282\u5F85\u4F60\u62CD\u677F\uFF0C\u62CD\u677F\u540E\u53EF\u5347\u7EA7\u66F4\u7CBE\u51C6\u7684\u65B0\u7248\u3002` : "\u6838\u5FC3\u4E1A\u52A1\u5DF2\u786E\u8BA4\u5B8C\u6BD5\uFF0C\u53EF\u4EE5\u5728\u6C99\u76D2\u91CC\u8BD5\u8DD1\u8FB9\u754C\uFF0C\u6216\u76F4\u63A5\u5BFC\u51FA\u591A\u89D2\u8272\u4EA4\u4ED8\u5305\u3002")), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-next-strip-actions" }, userQuestionCount > 0 && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: () => goStage("refine") }, "\u53BB\u62CD\u677F\u6F84\u6E05 ", /* @__PURE__ */ import_react21.default.createElement(IconArrowRight, { size: 14 })), canPlay && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => goStage("play") }, /* @__PURE__ */ import_react21.default.createElement(IconPlayerPlay, { size: 14 }), "\u6C99\u76D2\u8BD5\u73A9"))) : /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-next-strip" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-next-strip-copy" }, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-next-dot", "aria-hidden": "true" }), /* @__PURE__ */ import_react21.default.createElement("span", null, "\u5DF2\u5B8C\u6210\u4EE3\u7801\u53EA\u8BFB\u4F53\u68C0\u3002\u4F60\u53EF\u4EE5\u6838\u5BF9\u4E0B\u65B9\u5DEE\u8DDD\u8BC1\u636E\uFF0C\u6216\u76F4\u63A5\u57FA\u4E8E\u53CD\u63A8\u9700\u6C42\u751F\u6210\u6539\u9020\u84DD\u56FE\u3002")), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-next-strip-actions" }, hasInferredPrd && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: () => goStage("prd") }, "\u67E5\u770B\u53CD\u63A8\u9700\u6C42\u5E76\u5EFA\u84DD\u56FE ", /* @__PURE__ */ import_react21.default.createElement(IconArrowRight, { size: 14 })), canRefine && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => goStage("refine") }, "\u8865\u5145\u91CD\u70B9\u91CD\u67E5"))), isAudit && /* @__PURE__ */ import_react21.default.createElement("p", { className: "hb-context-note" }, "\u7ED3\u8BBA\u6765\u81EA\u53EA\u8BFB\u9759\u6001\u626B\u63CF\uFF0C\u5B9E\u9645\u8FD0\u884C\u8868\u73B0\u4ECD\u9700\u542F\u52A8\u9A8C\u8BC1\u3002"), /* @__PURE__ */ import_react21.default.createElement(
     TaskOverview,
     {
       task,
@@ -8503,7 +8611,7 @@ function TaskDetail({
       onShowGaps: () => goStage("report"),
       onOpenComponent
     }
-  ), isAudit && result?.gaps?.length > 0 && /* @__PURE__ */ import_react20.default.createElement("section", { className: "hb-audit-gaps-section", "aria-label": "\u5168\u90E8\u5DEE\u8DDD\u4E0E\u4EE3\u7801\u4F9D\u636E" }, /* @__PURE__ */ import_react20.default.createElement("h2", { className: "hb-section-heading" }, "\u9010\u9879\u5DEE\u8DDD\u4E0E\u4EE3\u7801\u8BC1\u636E"), /* @__PURE__ */ import_react20.default.createElement(GapOverview, { result, onOpenComponent })), /* @__PURE__ */ import_react20.default.createElement("footer", { className: "hb-step-footer" }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-step-footer-info" }, /* @__PURE__ */ import_react20.default.createElement("strong", null, "\u4E0B\u4E00\u6B65\u505A\u4EC0\u4E48\uFF1F"), /* @__PURE__ */ import_react20.default.createElement("span", null, isAudit ? "\u53EF\u8865\u5145\u68C0\u67E5\u91CD\u70B9\u751F\u6210\u4E0B\u4E00\u7248\u4F53\u68C0\u62A5\u544A\uFF0C\u6216\u5728\u300C\u5B8C\u6574\u8D44\u6599\u300D\u67E5\u770B\u53CD\u63A8 PRD\u3002" : userQuestionCount > 0 ? `\u5EFA\u8BAE\u5148\u53BB\u300C02 \u62CD\u677F\u4E0E\u4FEE\u8BA2\u300D\u6572\u5B9A\u5173\u952E\u4E1A\u52A1\u95EE\u9898\uFF08\u53EF\u7528\u300C\u5E2E\u6211\u60F3\u60F3\u300D\u5FEB\u901F\u9009\u65B9\u5411\uFF09\uFF0C\u518D\u53BB\u8BD5\u73A9\u5E76\u5BFC\u51FA\u3002` : "\u53EF\u4EE5\u5728\u6C99\u76D2\u91CC\u6A21\u62DF\u771F\u5B9E\u7528\u6237\u6D4B\u8BD5\u6743\u9650\u7EA2\u7EBF\uFF0C\u786E\u8BA4\u65E0\u8BEF\u540E\u5BFC\u51FA\u4EA4\u4ED8\u5305\u7ED9\u7814\u53D1\u3002")), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-step-footer-actions" }, canRefine && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary", onClick: () => goStage("refine") }, /* @__PURE__ */ import_react20.default.createElement(IconMessageQuestion, { size: 16 }), isAudit ? "02 \u8865\u5145\u91CD\u67E5" : `02 \u62CD\u677F\u4E0E\u4FEE\u8BA2${userQuestionCount ? `\uFF08${userQuestionCount}\uFF09` : ""}`, /* @__PURE__ */ import_react20.default.createElement(IconArrowRight, { size: 15 })), canPlay && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn", onClick: () => goStage("play") }, /* @__PURE__ */ import_react20.default.createElement(IconPlayerPlay, { size: 16 }), "03 \u6C99\u76D2\u8BD5\u73A9"), !isAudit && outputReady && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost", onClick: () => setDelivOpen(true) }, /* @__PURE__ */ import_react20.default.createElement(IconPackage, { size: 16 }), "\u5BFC\u51FA\u4EA4\u4ED8\u5305")))), stage === "refine" && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-step-pane hb-e1-qa-mode" }, playFeedback.length > 0 && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-next-strip is-info" }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-next-strip-copy" }, /* @__PURE__ */ import_react20.default.createElement(IconCheck, { size: 16 }), /* @__PURE__ */ import_react20.default.createElement("span", null, "\u5DF2\u4ECE\u300C\u6C99\u76D2\u8BD5\u73A9\u300D\u5E26\u5165 ", /* @__PURE__ */ import_react20.default.createElement("strong", null, playFeedback.length, " \u6761"), " \u4FEE\u6539\u610F\u89C1\uFF0C\u53EF\u76F4\u63A5\u63D0\u4EA4\u751F\u6210\u7B2C ", revision + 1, " \u7248\uFF0C\u4E5F\u53EF\u987A\u624B\u62CD\u677F\u4E0B\u65B9\u95EE\u9898\u3002"))), /* @__PURE__ */ import_react20.default.createElement("section", { className: "hb-e1-decisions-block is-dedicated", "aria-label": "\u62CD\u677F\u4E0E\u4FEE\u8BA2" }, /* @__PURE__ */ import_react20.default.createElement(
+  ), isAudit && result?.gaps?.length > 0 && /* @__PURE__ */ import_react21.default.createElement("section", { className: "hb-audit-gaps-section", "aria-label": "\u5168\u90E8\u5DEE\u8DDD\u4E0E\u4EE3\u7801\u4F9D\u636E" }, /* @__PURE__ */ import_react21.default.createElement("h2", { className: "hb-section-heading" }, "\u9010\u9879\u5DEE\u8DDD\u4E0E\u4EE3\u7801\u8BC1\u636E"), /* @__PURE__ */ import_react21.default.createElement(GapOverview, { result, onOpenComponent })), /* @__PURE__ */ import_react21.default.createElement("footer", { className: "hb-step-footer" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-step-footer-info" }, /* @__PURE__ */ import_react21.default.createElement("strong", null, "\u4E0B\u4E00\u6B65\u505A\u4EC0\u4E48\uFF1F"), /* @__PURE__ */ import_react21.default.createElement("span", null, isAudit ? "\u53EF\u8865\u5145\u68C0\u67E5\u91CD\u70B9\u751F\u6210\u4E0B\u4E00\u7248\u4F53\u68C0\u62A5\u544A\uFF0C\u6216\u5728\u300C\u5B8C\u6574\u8D44\u6599\u300D\u67E5\u770B\u53CD\u63A8 PRD\u3002" : userQuestionCount > 0 ? `\u5EFA\u8BAE\u5148\u53BB\u300C02 \u62CD\u677F\u4E0E\u4FEE\u8BA2\u300D\u6572\u5B9A\u5173\u952E\u4E1A\u52A1\u95EE\u9898\uFF08\u53EF\u7528\u300C\u5E2E\u6211\u60F3\u60F3\u300D\u5FEB\u901F\u9009\u65B9\u5411\uFF09\uFF0C\u518D\u53BB\u8BD5\u73A9\u5E76\u5BFC\u51FA\u3002` : "\u53EF\u4EE5\u5728\u6C99\u76D2\u91CC\u6A21\u62DF\u771F\u5B9E\u7528\u6237\u6D4B\u8BD5\u6743\u9650\u7EA2\u7EBF\uFF0C\u786E\u8BA4\u65E0\u8BEF\u540E\u5BFC\u51FA\u4EA4\u4ED8\u5305\u7ED9\u7814\u53D1\u3002")), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-step-footer-actions" }, canRefine && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary", onClick: () => goStage("refine") }, /* @__PURE__ */ import_react21.default.createElement(IconMessageQuestion, { size: 16 }), isAudit ? "02 \u8865\u5145\u91CD\u67E5" : `02 \u62CD\u677F\u4E0E\u4FEE\u8BA2${userQuestionCount ? `\uFF08${userQuestionCount}\uFF09` : ""}`, /* @__PURE__ */ import_react21.default.createElement(IconArrowRight, { size: 15 })), canPlay && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn", onClick: () => goStage("play") }, /* @__PURE__ */ import_react21.default.createElement(IconPlayerPlay, { size: 16 }), "03 \u6C99\u76D2\u8BD5\u73A9"), !isAudit && outputReady && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost", onClick: () => setDelivOpen(true) }, /* @__PURE__ */ import_react21.default.createElement(IconPackage, { size: 16 }), "\u5BFC\u51FA\u4EA4\u4ED8\u5305")))), stage === "refine" && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-step-pane hb-e1-qa-mode" }, playFeedback.length > 0 && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-next-strip is-info" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-next-strip-copy" }, /* @__PURE__ */ import_react21.default.createElement(IconCheck, { size: 16 }), /* @__PURE__ */ import_react21.default.createElement("span", null, "\u5DF2\u4ECE\u300C\u6C99\u76D2\u8BD5\u73A9\u300D\u5E26\u5165 ", /* @__PURE__ */ import_react21.default.createElement("strong", null, playFeedback.length, " \u6761"), " \u4FEE\u6539\u610F\u89C1\uFF0C\u53EF\u76F4\u63A5\u63D0\u4EA4\u751F\u6210\u7B2C ", revision + 1, " \u7248\uFF0C\u4E5F\u53EF\u987A\u624B\u62CD\u677F\u4E0B\u65B9\u95EE\u9898\u3002"))), /* @__PURE__ */ import_react21.default.createElement("section", { className: "hb-e1-decisions-block is-dedicated", "aria-label": "\u62CD\u677F\u4E0E\u4FEE\u8BA2" }, /* @__PURE__ */ import_react21.default.createElement(
     DecisionPanel,
     {
       task,
@@ -8523,7 +8631,7 @@ function TaskDetail({
         onOpenTask(next.id, next);
       }
     }
-  ))), stage === "play" && canPlay && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-step-pane is-play" }, /* @__PURE__ */ import_react20.default.createElement(
+  ))), stage === "play" && canPlay && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-step-pane is-play" }, /* @__PURE__ */ import_react21.default.createElement(
     PlaygroundPanel,
     {
       task,
@@ -8536,7 +8644,7 @@ function TaskDetail({
       },
       onNotify
     }
-  )), stage === "files" && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-step-pane" }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-subpill-bar", role: "tablist", "aria-label": "\u8D44\u6599\u5206\u7C7B" }, fileSubTabs.map(([id, label, Icon]) => /* @__PURE__ */ import_react20.default.createElement(
+  )), stage === "files" && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-step-pane" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-subpill-bar", role: "tablist", "aria-label": "\u8D44\u6599\u5206\u7C7B" }, fileSubTabs.map(([id, label, Icon]) => /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       key: id,
@@ -8546,18 +8654,18 @@ function TaskDetail({
       className: `hb-subpill ${activeFileTab === id ? "is-active" : ""}`,
       onClick: () => setFileTab(id)
     },
-    /* @__PURE__ */ import_react20.default.createElement(Icon, { size: 14, stroke: 1.75, className: "hb-icon" }),
-    /* @__PURE__ */ import_react20.default.createElement("span", null, label)
-  ))), activeFileTab === "arch" && !isAudit && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-paper" }, /* @__PURE__ */ import_react20.default.createElement(LayerDiagram, { result })), activeFileTab === "compare" && hasCompare && /* @__PURE__ */ import_react20.default.createElement(RevisionSheet, { task, onOpenTask }), activeFileTab === "outputs" && /* @__PURE__ */ import_react20.default.createElement(OutputView, { ...shared }), activeFileTab === "process" && /* @__PURE__ */ import_react20.default.createElement(ProcessView, { ...shared }), (activeFileTab === "report" || activeFileTab === "prd") && activeFile && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-paper" }, /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-actions-row hb-studio-doc-actions" }, activeFileTab === "prd" && docText && /* @__PURE__ */ import_react20.default.createElement(
+    /* @__PURE__ */ import_react21.default.createElement(Icon, { size: 14, stroke: 1.75, className: "hb-icon" }),
+    /* @__PURE__ */ import_react21.default.createElement("span", null, label)
+  ))), activeFileTab === "arch" && !isAudit && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-paper" }, /* @__PURE__ */ import_react21.default.createElement(LayerDiagram, { result })), activeFileTab === "compare" && hasCompare && /* @__PURE__ */ import_react21.default.createElement(RevisionSheet, { task, onOpenTask }), activeFileTab === "outputs" && /* @__PURE__ */ import_react21.default.createElement(OutputView, { ...shared }), activeFileTab === "process" && /* @__PURE__ */ import_react21.default.createElement(ProcessView, { ...shared }), (activeFileTab === "report" || activeFileTab === "prd") && activeFile && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-paper" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-actions-row hb-studio-doc-actions" }, activeFileTab === "prd" && docText && /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
       className: "hb-btn hb-btn-sm hb-btn-primary",
       onClick: () => onPlanFromPrd?.({ kind: "plan", title: task.title + " \xB7 \u65B9\u6848", input: docText })
     },
-    /* @__PURE__ */ import_react20.default.createElement(SparkIcon, null),
+    /* @__PURE__ */ import_react21.default.createElement(SparkIcon, null),
     "\u7528\u8FD9\u4EFD\u9700\u6C42\u65B0\u5EFA\u84DD\u56FE"
-  ), /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: handleCopyDoc, disabled: !docText }, /* @__PURE__ */ import_react20.default.createElement(CopyIcon, null), "\u590D\u5236\u5168\u6587"), /* @__PURE__ */ import_react20.default.createElement("a", { className: "hb-btn hb-btn-sm", href: artifactUrl(task.id, activeFile, true), download: activeFile }, /* @__PURE__ */ import_react20.default.createElement(DownloadIcon, null), "\u4E0B\u8F7D Markdown"), task.files?.includes(task.kind + ".json") && /* @__PURE__ */ import_react20.default.createElement("a", { className: "hb-btn hb-btn-sm", href: artifactUrl(task.id, task.kind + ".json", true), download: task.kind + ".json" }, "JSON")), docError ? /* @__PURE__ */ import_react20.default.createElement("p", { role: "alert" }, docError) : doc2?.file !== activeFile ? /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-empty" }, "\u6B63\u5728\u8BFB\u53D6\u6587\u6863\u2026") : /* @__PURE__ */ import_react20.default.createElement(Markdown, { source: docText })))))), task && /* @__PURE__ */ import_react20.default.createElement(
+  ), /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: handleCopyDoc, disabled: !docText }, /* @__PURE__ */ import_react21.default.createElement(CopyIcon, null), "\u590D\u5236\u5168\u6587"), /* @__PURE__ */ import_react21.default.createElement("a", { className: "hb-btn hb-btn-sm", href: artifactUrl(task.id, activeFile, true), download: activeFile }, /* @__PURE__ */ import_react21.default.createElement(DownloadIcon, null), "\u4E0B\u8F7D Markdown"), task.files?.includes(task.kind + ".json") && /* @__PURE__ */ import_react21.default.createElement("a", { className: "hb-btn hb-btn-sm", href: artifactUrl(task.id, task.kind + ".json", true), download: task.kind + ".json" }, "JSON")), docError ? /* @__PURE__ */ import_react21.default.createElement("p", { role: "alert" }, docError) : doc2?.file !== activeFile ? /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-empty" }, "\u6B63\u5728\u8BFB\u53D6\u6587\u6863\u2026") : /* @__PURE__ */ import_react21.default.createElement(Markdown, { source: docText })))))), task && /* @__PURE__ */ import_react21.default.createElement(
     ExecutionPathSidebar,
     {
       task,
@@ -8571,16 +8679,16 @@ function TaskDetail({
       onOpenComponent,
       Portal
     }
-  )), versionOpen && task && /* @__PURE__ */ import_react20.default.createElement(SheetDialog, { title: "\u7248\u672C\u8BB0\u5F55", onClose: () => setVersionOpen(false) }, /* @__PURE__ */ import_react20.default.createElement("p", null, "\u5F53\u524D\u4E3A\u7B2C ", revision, " \u7248 \xB7 ", fmtDateTime(task.created)), (parentExists || hasCompare) && /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-actions-row", style: { marginBottom: 12 } }, parentExists && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => {
+  )), versionOpen && task && /* @__PURE__ */ import_react21.default.createElement(SheetDialog, { title: "\u7248\u672C\u8BB0\u5F55", onClose: () => setVersionOpen(false) }, /* @__PURE__ */ import_react21.default.createElement("p", null, "\u5F53\u524D\u4E3A\u7B2C ", revision, " \u7248 \xB7 ", fmtDateTime(task.created)), (parentExists || hasCompare) && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-actions-row", style: { marginBottom: 12 } }, parentExists && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => {
     setVersionOpen(false);
     onOpenTask(task.parent_id);
-  } }, /* @__PURE__ */ import_react20.default.createElement(ArrowLeftIcon, null), "\u67E5\u770B\u4E0A\u4E00\u7248"), hasCompare && /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: () => {
+  } }, /* @__PURE__ */ import_react21.default.createElement(ArrowLeftIcon, null), "\u67E5\u770B\u4E0A\u4E00\u7248"), hasCompare && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: () => {
     setVersionOpen(false);
     goStage("compare");
-  } }, "\u5BF9\u6BD4\u6539\u52A8")), groupVersions.length > 1 ? groupVersions.map((ver) => /* @__PURE__ */ import_react20.default.createElement("p", { key: ver.id }, ver.id === task.id ? /* @__PURE__ */ import_react20.default.createElement("strong", null, "\u7B2C ", ver.revision || 1, " \u7248 \xB7 \u5F53\u524D\u67E5\u770B \xB7 ", fmtDateTime(ver.created)) : /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-task-link", onClick: () => {
+  } }, "\u5BF9\u6BD4\u6539\u52A8")), groupVersions.length > 1 ? groupVersions.map((ver) => /* @__PURE__ */ import_react21.default.createElement("p", { key: ver.id }, ver.id === task.id ? /* @__PURE__ */ import_react21.default.createElement("strong", null, "\u7B2C ", ver.revision || 1, " \u7248 \xB7 \u5F53\u524D\u67E5\u770B \xB7 ", fmtDateTime(ver.created)) : /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-task-link", onClick: () => {
     setVersionOpen(false);
     onOpenTask(ver.id);
-  } }, "\u7B2C ", ver.revision || 1, " \u7248 \xB7 ", STATUS_TEXT[ver.status] || ver.status, " \xB7 ", fmtDateTime(ver.created), " ", /* @__PURE__ */ import_react20.default.createElement(ArrowRightIcon, null)))) : /* @__PURE__ */ import_react20.default.createElement("p", null, "\u8FD9\u662F\u76EE\u524D\u552F\u4E00\u7684\u7248\u672C\u3002\u62CD\u677F\u5F85\u5B9A\u6216\u8865\u5145\u9700\u6C42\u540E\uFF0C\u70B9\u51FB\u751F\u6210\u65B0\u7248\u5373\u53EF\u4FDD\u7559\u5386\u53F2\u5BF9\u6BD4\u3002")), renameOpen && task && /* @__PURE__ */ import_react20.default.createElement(
+  } }, "\u7B2C ", ver.revision || 1, " \u7248 \xB7 ", STATUS_TEXT[ver.status] || ver.status, " \xB7 ", fmtDateTime(ver.created), " ", /* @__PURE__ */ import_react21.default.createElement(ArrowRightIcon, null)))) : /* @__PURE__ */ import_react21.default.createElement("p", null, "\u8FD9\u662F\u76EE\u524D\u552F\u4E00\u7684\u7248\u672C\u3002\u62CD\u677F\u5F85\u5B9A\u6216\u8865\u5145\u9700\u6C42\u540E\uFF0C\u70B9\u51FB\u751F\u6210\u65B0\u7248\u5373\u53EF\u4FDD\u7559\u5386\u53F2\u5BF9\u6BD4\u3002")), renameOpen && task && /* @__PURE__ */ import_react21.default.createElement(
     RenameTaskDialog,
     {
       task,
@@ -8593,7 +8701,7 @@ function TaskDetail({
       },
       onNotify
     }
-  ), deleteOpen && task && /* @__PURE__ */ import_react20.default.createElement(
+  ), deleteOpen && task && /* @__PURE__ */ import_react21.default.createElement(
     DeleteTaskDialog,
     {
       task,
@@ -8609,7 +8717,7 @@ function TaskDetail({
       },
       onNotify
     }
-  ), delivOpen && task && !isAudit && /* @__PURE__ */ import_react20.default.createElement(
+  ), delivOpen && task && !isAudit && /* @__PURE__ */ import_react21.default.createElement(
     DeliverablesSheet,
     {
       task,
@@ -8620,7 +8728,7 @@ function TaskDetail({
       },
       onNotify
     }
-  ), handoff && task && /* @__PURE__ */ import_react20.default.createElement(SheetDialog, { title: "\u4EA4\u63A5\u9884\u89C8", onClose: () => setHandoff(false) }, /* @__PURE__ */ import_react20.default.createElement("p", null, "\u5C06\u65B0\u5EFA DSH \u5BF9\u8BDD\u5E76\u5C1D\u8BD5\u586B\u5165\u4EA4\u63A5\u6307\u4EE4\uFF0C\u7531\u4F60\u786E\u8BA4\u53D1\u9001\u3002\u53EA\u4EA4\u63A5\u5DF2\u751F\u6210\u7684\u7B2C ", revision, " \u7248\u3002"), task.mock && /* @__PURE__ */ import_react20.default.createElement("p", null, "\u8FD9\u662F\u79BB\u7EBF\u6F14\u793A\u751F\u6210\u7684\u65B9\u6848\uFF0C\u5C1A\u672A\u7ECF\u8FC7\u6A21\u578B\u8BC4\u5BA1\u3002"), /* @__PURE__ */ import_react20.default.createElement("textarea", { className: "hb-textarea", readOnly: true, "aria-label": "\u4EA4\u63A5\u8349\u7A3F", rows: 8, value: buildHandoffPrompt(task), onFocus: (e) => e.target.select() }), handoffNote && /* @__PURE__ */ import_react20.default.createElement("p", { role: "alert" }, handoffNote), /* @__PURE__ */ import_react20.default.createElement("div", { className: "hb-actions-row", style: { marginTop: 12 } }, /* @__PURE__ */ import_react20.default.createElement(
+  ), handoff && task && /* @__PURE__ */ import_react21.default.createElement(SheetDialog, { title: "\u4EA4\u63A5\u9884\u89C8", onClose: () => setHandoff(false) }, /* @__PURE__ */ import_react21.default.createElement("p", null, "\u5C06\u65B0\u5EFA DSH \u5BF9\u8BDD\u5E76\u5C1D\u8BD5\u586B\u5165\u4EA4\u63A5\u6307\u4EE4\uFF0C\u7531\u4F60\u786E\u8BA4\u53D1\u9001\u3002\u53EA\u4EA4\u63A5\u5DF2\u751F\u6210\u7684\u7B2C ", revision, " \u7248\u3002"), task.mock && /* @__PURE__ */ import_react21.default.createElement("p", null, "\u8FD9\u662F\u79BB\u7EBF\u6F14\u793A\u751F\u6210\u7684\u65B9\u6848\uFF0C\u5C1A\u672A\u7ECF\u8FC7\u6A21\u578B\u8BC4\u5BA1\u3002"), /* @__PURE__ */ import_react21.default.createElement("textarea", { className: "hb-textarea", readOnly: true, "aria-label": "\u4EA4\u63A5\u8349\u7A3F", rows: 8, value: buildHandoffPrompt(task), onFocus: (e) => e.target.select() }), handoffNote && /* @__PURE__ */ import_react21.default.createElement("p", { role: "alert" }, handoffNote), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-actions-row", style: { marginTop: 12 } }, /* @__PURE__ */ import_react21.default.createElement(
     "button",
     {
       type: "button",
@@ -8636,12 +8744,12 @@ function TaskDetail({
       }
     },
     "\u6253\u5F00 DSH \u5BF9\u8BDD ",
-    /* @__PURE__ */ import_react20.default.createElement(ArrowRightIcon, null)
-  ), /* @__PURE__ */ import_react20.default.createElement("button", { type: "button", className: "hb-btn", onClick: () => setHandoff(false) }, "\u8FD4\u56DE\u84DD\u56FE"))));
+    /* @__PURE__ */ import_react21.default.createElement(ArrowRightIcon, null)
+  ), /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn", onClick: () => setHandoff(false) }, "\u8FD4\u56DE\u84DD\u56FE"))));
 }
 
 // src/client/views/HistoryView.jsx
-var import_react21 = __toESM(require("react"), 1);
+var import_react22 = __toESM(require("react"), 1);
 
 // src/client/versions.js
 function groupBlueprints(tasks) {
@@ -8734,7 +8842,7 @@ function VersionRow({
   const hasRisk = task.summary?.reviewOk === false || task.summary?.designCheckOk === false;
   const badgeCls = task.status === "completed" ? task.mock ? "is-muted" : hasRisk ? "is-warn" : "is-completed" : `is-${task.status}`;
   const badgeLabel = task.status === "completed" ? task.mock ? "\u79BB\u7EBF\u6F14\u793A" : hasRisk ? "\u5F85\u6838\u5B9E" : STATUS_TEXT2.completed : STATUS_TEXT2[task.status] || task.status;
-  return /* @__PURE__ */ import_react21.default.createElement("div", { className: `hb-version${manageMode ? " is-manage" : ""}${checked ? " is-selected" : ""}` }, manageMode && /* @__PURE__ */ import_react21.default.createElement("label", { className: "hb-version-check", title: running ? "\u8FD0\u884C\u4E2D\u7684\u4EFB\u52A1\u9700\u5148\u505C\u6B62\u624D\u80FD\u5220\u9664" : `\u9009\u62E9\u300C${title}\u300D\u7B2C ${task.revision || 1} \u7248` }, /* @__PURE__ */ import_react21.default.createElement(
+  return /* @__PURE__ */ import_react22.default.createElement("div", { className: `hb-version${manageMode ? " is-manage" : ""}${checked ? " is-selected" : ""}` }, manageMode && /* @__PURE__ */ import_react22.default.createElement("label", { className: "hb-version-check", title: running ? "\u8FD0\u884C\u4E2D\u7684\u4EFB\u52A1\u9700\u5148\u505C\u6B62\u624D\u80FD\u5220\u9664" : `\u9009\u62E9\u300C${title}\u300D\u7B2C ${task.revision || 1} \u7248` }, /* @__PURE__ */ import_react22.default.createElement(
     "input",
     {
       type: "checkbox",
@@ -8743,7 +8851,7 @@ function VersionRow({
       "aria-label": `\u9009\u62E9\u300C${title}\u300D\u7B2C ${task.revision || 1} \u7248`,
       onChange: () => onToggleSelect(task.id)
     }
-  )), /* @__PURE__ */ import_react21.default.createElement(
+  )), /* @__PURE__ */ import_react22.default.createElement(
     "button",
     {
       type: "button",
@@ -8751,9 +8859,9 @@ function VersionRow({
       title: task.title + " \xB7 " + task.id,
       onClick: () => manageMode ? !running && onToggleSelect(task.id) : onOpen(task.id)
     },
-    /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-version-copy" }, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-version-title" }, /* @__PURE__ */ import_react21.default.createElement("strong", null, title), /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-badge " + badgeCls }, badgeLabel), pendingCount > 0 && /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-badge" }, "\u5F85\u62CD\u677F ", pendingCount)), /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-version-meta" }, infoParts.map((part, idx) => /* @__PURE__ */ import_react21.default.createElement("span", { key: idx, className: "hb-version-meta-item" }, part))), summary && /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-version-summary" }, summary)),
-    !manageMode && /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-version-action" }, action, /* @__PURE__ */ import_react21.default.createElement(ArrowRightIcon, { size: 14 }))
-  ), !manageMode && !running && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-version-tools" }, /* @__PURE__ */ import_react21.default.createElement(
+    /* @__PURE__ */ import_react22.default.createElement("span", { className: "hb-version-copy" }, /* @__PURE__ */ import_react22.default.createElement("span", { className: "hb-version-title" }, /* @__PURE__ */ import_react22.default.createElement("strong", null, title), /* @__PURE__ */ import_react22.default.createElement("span", { className: "hb-badge " + badgeCls }, badgeLabel), pendingCount > 0 && /* @__PURE__ */ import_react22.default.createElement("span", { className: "hb-badge" }, "\u5F85\u62CD\u677F ", pendingCount)), /* @__PURE__ */ import_react22.default.createElement("span", { className: "hb-version-meta" }, infoParts.map((part, idx) => /* @__PURE__ */ import_react22.default.createElement("span", { key: idx, className: "hb-version-meta-item" }, part))), summary && /* @__PURE__ */ import_react22.default.createElement("span", { className: "hb-version-summary" }, summary)),
+    !manageMode && /* @__PURE__ */ import_react22.default.createElement("span", { className: "hb-version-action" }, action, /* @__PURE__ */ import_react22.default.createElement(ArrowRightIcon, { size: 14 }))
+  ), !manageMode && !running && /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-version-tools" }, /* @__PURE__ */ import_react22.default.createElement(
     "button",
     {
       type: "button",
@@ -8762,8 +8870,8 @@ function VersionRow({
       title: "\u91CD\u547D\u540D\u84DD\u56FE",
       onClick: () => onRename(task, group)
     },
-    /* @__PURE__ */ import_react21.default.createElement(IconPencil, { size: 16, stroke: 1.75, className: "hb-icon" })
-  ), /* @__PURE__ */ import_react21.default.createElement(
+    /* @__PURE__ */ import_react22.default.createElement(IconPencil, { size: 16, stroke: 1.75, className: "hb-icon" })
+  ), /* @__PURE__ */ import_react22.default.createElement(
     "button",
     {
       type: "button",
@@ -8772,7 +8880,7 @@ function VersionRow({
       title: latest && group.length > 1 ? "\u5220\u9664\u6B64\u7248\u6216\u6574\u7EC4\u84DD\u56FE" : "\u5220\u9664\u8FD9\u4E00\u7248",
       onClick: () => onDelete(task, latest ? group : [task])
     },
-    /* @__PURE__ */ import_react21.default.createElement(IconTrash, { size: 16, stroke: 1.75, className: "hb-icon" })
+    /* @__PURE__ */ import_react22.default.createElement(IconTrash, { size: 16, stroke: 1.75, className: "hb-icon" })
   )));
 }
 function HistoryView({
@@ -8786,14 +8894,14 @@ function HistoryView({
   onTasksDeleted,
   onNotify
 }) {
-  const [query, setQuery] = (0, import_react21.useState)("");
-  const [kindFilter, setKindFilter] = (0, import_react21.useState)("all");
-  const [importing, setImporting] = (0, import_react21.useState)(false);
-  const [manageMode, setManageMode] = (0, import_react21.useState)(false);
-  const [selectedIds, setSelectedIds] = (0, import_react21.useState)(() => /* @__PURE__ */ new Set());
-  const [renameTarget, setRenameTarget] = (0, import_react21.useState)(null);
-  const [deleteTarget, setDeleteTarget] = (0, import_react21.useState)(null);
-  const groups = (0, import_react21.useMemo)(() => groupBlueprints(tasks), [tasks]);
+  const [query, setQuery] = (0, import_react22.useState)("");
+  const [kindFilter, setKindFilter] = (0, import_react22.useState)("all");
+  const [importing, setImporting] = (0, import_react22.useState)(false);
+  const [manageMode, setManageMode] = (0, import_react22.useState)(false);
+  const [selectedIds, setSelectedIds] = (0, import_react22.useState)(() => /* @__PURE__ */ new Set());
+  const [renameTarget, setRenameTarget] = (0, import_react22.useState)(null);
+  const [deleteTarget, setDeleteTarget] = (0, import_react22.useState)(null);
+  const groups = (0, import_react22.useMemo)(() => groupBlueprints(tasks), [tasks]);
   const q = query.trim().toLowerCase();
   const matches = (t) => !q || (t.title || "").toLowerCase().includes(q) || t.id.toLowerCase().includes(q);
   const filtered = groups.filter((group) => {
@@ -8803,7 +8911,7 @@ function HistoryView({
     if (kindFilter === "mock" && !group.some((t) => t.mock)) return false;
     return group.some(matches);
   });
-  const visibleDeletableTasks = (0, import_react21.useMemo)(() => {
+  const visibleDeletableTasks = (0, import_react22.useMemo)(() => {
     const out = [];
     for (const group of filtered) {
       for (const t of group) {
@@ -8812,18 +8920,18 @@ function HistoryView({
     }
     return out;
   }, [filtered, kindFilter, q]);
-  const allDeletableMocks = (0, import_react21.useMemo)(
+  const allDeletableMocks = (0, import_react22.useMemo)(
     () => tasks.filter((t) => t.mock && !isRunningTask(t)),
     [tasks]
   );
-  const selectedTasks = (0, import_react21.useMemo)(
+  const selectedTasks = (0, import_react22.useMemo)(
     () => tasks.filter((t) => selectedIds.has(t.id) && !isRunningTask(t)),
     [tasks, selectedIds]
   );
-  const historyRef = (0, import_react21.useRef)(null);
-  const beforeFilter = (0, import_react21.useRef)(null);
+  const historyRef = (0, import_react22.useRef)(null);
+  const beforeFilter = (0, import_react22.useRef)(null);
   const reducedMotion = useReducedMotion();
-  const newestTime = (0, import_react21.useRef)(0);
+  const newestTime = (0, import_react22.useRef)(0);
   const newest = groups[0]?.[0];
   const revision = newest?.status === "completed" && !newest.imported && newest.revision > 1 && groups[0].some((t) => t !== newest && t.id === newest.parent_id) ? newest.id : null;
   useMotionEffect(historyRef, (_, root) => {
@@ -8922,7 +9030,7 @@ function HistoryView({
     else await onRefresh();
   }
   const allVisibleChecked = visibleDeletableTasks.length > 0 && visibleDeletableTasks.every((t) => selectedIds.has(t.id));
-  return /* @__PURE__ */ import_react21.default.createElement("div", { ref: historyRef, className: "hb-container hb-history" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-page-head" }, /* @__PURE__ */ import_react21.default.createElement("h1", null, "\u6211\u7684\u84DD\u56FE"), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-actions-row" }, tasks.length > 0 && /* @__PURE__ */ import_react21.default.createElement(
+  return /* @__PURE__ */ import_react22.default.createElement("div", { ref: historyRef, className: "hb-container hb-history" }, /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-page-head" }, /* @__PURE__ */ import_react22.default.createElement("h1", null, "\u6211\u7684\u84DD\u56FE"), /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-actions-row" }, tasks.length > 0 && /* @__PURE__ */ import_react22.default.createElement(
     "button",
     {
       type: "button",
@@ -8930,9 +9038,9 @@ function HistoryView({
       "aria-pressed": manageMode,
       onClick: toggleManageMode
     },
-    manageMode ? /* @__PURE__ */ import_react21.default.createElement(IconX, { size: 16, stroke: 1.75, className: "hb-icon" }) : /* @__PURE__ */ import_react21.default.createElement(IconChecklist, { size: 16, stroke: 1.75, className: "hb-icon" }),
+    manageMode ? /* @__PURE__ */ import_react22.default.createElement(IconX, { size: 16, stroke: 1.75, className: "hb-icon" }) : /* @__PURE__ */ import_react22.default.createElement(IconChecklist, { size: 16, stroke: 1.75, className: "hb-icon" }),
     manageMode ? "\u5B8C\u6210\u7BA1\u7406" : "\u6279\u91CF\u7BA1\u7406"
-  ), bootstrap?.importAvailable && /* @__PURE__ */ import_react21.default.createElement(
+  ), bootstrap?.importAvailable && /* @__PURE__ */ import_react22.default.createElement(
     "button",
     {
       type: "button",
@@ -8941,23 +9049,23 @@ function HistoryView({
       title: bootstrap.defaultImportSource,
       onClick: handleImport
     },
-    /* @__PURE__ */ import_react21.default.createElement(UploadIcon, null),
+    /* @__PURE__ */ import_react22.default.createElement(UploadIcon, null),
     importing ? "\u6B63\u5728\u5BFC\u5165\u2026" : `\u5BFC\u5165\u5386\u53F2\u84DD\u56FE\uFF08${bootstrap.importCount}\uFF09`
-  ), /* @__PURE__ */ import_react21.default.createElement(
+  ), /* @__PURE__ */ import_react22.default.createElement(
     "button",
     {
       type: "button",
       className: "hb-btn hb-btn-primary",
       onClick: () => onStartCreate ? onStartCreate("direct") : onNavigate("new")
     },
-    /* @__PURE__ */ import_react21.default.createElement(PlusIcon, null),
+    /* @__PURE__ */ import_react22.default.createElement(PlusIcon, null),
     "\u65B0\u5EFA\u84DD\u56FE"
-  ))), tasks.length > 0 && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-toolbar" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-seg", role: "group", "aria-label": "\u6309\u7C7B\u578B\u7B5B\u9009" }, [
+  ))), tasks.length > 0 && /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-toolbar" }, /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-seg", role: "group", "aria-label": "\u6309\u7C7B\u578B\u7B5B\u9009" }, [
     ["all", "\u5168\u90E8"],
     ["plan", "\u4EA7\u54C1\u65B9\u6848"],
     ["audit", "\u9879\u76EE\u68C0\u67E5"],
     ...allDeletableMocks.length > 0 ? [["mock", `\u79BB\u7EBF\u6F14\u793A (${allDeletableMocks.length})`]] : []
-  ].map(([val, label]) => /* @__PURE__ */ import_react21.default.createElement(
+  ].map(([val, label]) => /* @__PURE__ */ import_react22.default.createElement(
     "button",
     {
       key: val,
@@ -8967,7 +9075,7 @@ function HistoryView({
       onClick: () => filterBy(val, query)
     },
     label
-  ))), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-search" }, /* @__PURE__ */ import_react21.default.createElement(SearchIcon, null), /* @__PURE__ */ import_react21.default.createElement(
+  ))), /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-search" }, /* @__PURE__ */ import_react22.default.createElement(SearchIcon, null), /* @__PURE__ */ import_react22.default.createElement(
     "input",
     {
       type: "search",
@@ -8977,7 +9085,7 @@ function HistoryView({
       placeholder: "\u641C\u7D22\u6807\u9898\u6216\u7F16\u53F7",
       "aria-label": "\u641C\u7D22\u84DD\u56FE\u6807\u9898\u6216\u7F16\u53F7"
     }
-  ))), manageMode && tasks.length > 0 && /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-batch-bar", role: "region", "aria-label": "\u6279\u91CF\u7BA1\u7406\u64CD\u4F5C\u680F" }, /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-batch-left" }, /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: selectAllVisible, disabled: visibleDeletableTasks.length === 0 }, allVisibleChecked ? "\u53D6\u6D88\u5168\u9009" : `\u5168\u9009\u5F53\u524D\u5217\u8868 (${visibleDeletableTasks.length})`), allDeletableMocks.length > 0 && /* @__PURE__ */ import_react21.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: selectAllMocks }, "\u9009\u4E2D\u5168\u90E8\u79BB\u7EBF\u6F14\u793A (", allDeletableMocks.length, ")")), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-batch-right" }, /* @__PURE__ */ import_react21.default.createElement("span", { className: "hb-meta-muted" }, "\u5DF2\u9009 ", selectedTasks.length, " \u9879"), /* @__PURE__ */ import_react21.default.createElement(
+  ))), manageMode && tasks.length > 0 && /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-batch-bar", role: "region", "aria-label": "\u6279\u91CF\u7BA1\u7406\u64CD\u4F5C\u680F" }, /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-batch-left" }, /* @__PURE__ */ import_react22.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: selectAllVisible, disabled: visibleDeletableTasks.length === 0 }, allVisibleChecked ? "\u53D6\u6D88\u5168\u9009" : `\u5168\u9009\u5F53\u524D\u5217\u8868 (${visibleDeletableTasks.length})`), allDeletableMocks.length > 0 && /* @__PURE__ */ import_react22.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: selectAllMocks }, "\u9009\u4E2D\u5168\u90E8\u79BB\u7EBF\u6F14\u793A (", allDeletableMocks.length, ")")), /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-batch-right" }, /* @__PURE__ */ import_react22.default.createElement("span", { className: "hb-meta-muted" }, "\u5DF2\u9009 ", selectedTasks.length, " \u9879"), /* @__PURE__ */ import_react22.default.createElement(
     "button",
     {
       type: "button",
@@ -8985,16 +9093,16 @@ function HistoryView({
       disabled: selectedTasks.length === 0,
       onClick: () => setDeleteTarget({ batchTasks: selectedTasks })
     },
-    /* @__PURE__ */ import_react21.default.createElement(IconTrash, { size: 14, stroke: 1.75, className: "hb-icon" }),
+    /* @__PURE__ */ import_react22.default.createElement(IconTrash, { size: 14, stroke: 1.75, className: "hb-icon" }),
     "\u6279\u91CF\u5220\u9664",
     selectedTasks.length > 0 ? ` (${selectedTasks.length})` : ""
-  ))), filtered.length === 0 ? /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-empty" }, tasks.length === 0 ? "\u8FD8\u6CA1\u6709\u84DD\u56FE\u3002\u70B9\u300C\u65B0\u5EFA\u84DD\u56FE\u300D\uFF0C\u5199\u4E0B\u60F3\u6CD5\u6216\u5148\u770B\u4E00\u4EFD\u793A\u4F8B\u3002" : /* @__PURE__ */ import_react21.default.createElement(import_react21.default.Fragment, null, "\u6CA1\u6709\u5339\u914D\u7684\u84DD\u56FE\u3002", /* @__PURE__ */ import_react21.default.createElement("button", { className: "hb-btn hb-btn-ghost", type: "button", onClick: () => filterBy("all", "") }, "\u6E05\u9664\u7B5B\u9009"))) : /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-history-list" }, filtered.map((group) => {
+  ))), filtered.length === 0 ? /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-empty" }, tasks.length === 0 ? "\u8FD8\u6CA1\u6709\u84DD\u56FE\u3002\u70B9\u300C\u65B0\u5EFA\u84DD\u56FE\u300D\uFF0C\u5199\u4E0B\u60F3\u6CD5\u6216\u5148\u770B\u4E00\u4EFD\u793A\u4F8B\u3002" : /* @__PURE__ */ import_react22.default.createElement(import_react22.default.Fragment, null, "\u6CA1\u6709\u5339\u914D\u7684\u84DD\u56FE\u3002", /* @__PURE__ */ import_react22.default.createElement("button", { className: "hb-btn hb-btn-ghost", type: "button", onClick: () => filterBy("all", "") }, "\u6E05\u9664\u7B5B\u9009"))) : /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-history-list" }, filtered.map((group) => {
     const [latest, ...older] = group;
     const oldMatch = !matches(latest);
     const shown = oldMatch ? older.filter(matches) : older;
     const groupDeletable = group.filter((t) => !isRunningTask(t));
     const groupAllSelected = groupDeletable.length > 0 && groupDeletable.every((t) => selectedIds.has(t.id));
-    return /* @__PURE__ */ import_react21.default.createElement("article", { key: latest.id, className: "hb-card hb-history-group", "aria-label": taskShortTitle(latest) }, /* @__PURE__ */ import_react21.default.createElement(
+    return /* @__PURE__ */ import_react22.default.createElement("article", { key: latest.id, className: "hb-card hb-history-group", "aria-label": taskShortTitle(latest) }, /* @__PURE__ */ import_react22.default.createElement(
       VersionRow,
       {
         task: latest,
@@ -9007,7 +9115,7 @@ function HistoryView({
         onRename: (t, g) => setRenameTarget({ task: t, group: g }),
         onDelete: (t, g) => setDeleteTarget({ task: t, group: g })
       }
-    ), older.length > 0 && /* @__PURE__ */ import_react21.default.createElement("details", { key: String(oldMatch || manageMode), className: "hb-history-older", open: oldMatch || manageMode || void 0 }, /* @__PURE__ */ import_react21.default.createElement("summary", null, /* @__PURE__ */ import_react21.default.createElement(ChevronDownIcon, null), /* @__PURE__ */ import_react21.default.createElement("span", null, oldMatch ? "\u5339\u914D\u7684\u5386\u53F2\u7248\u672C" : "\u5386\u53F2\u7248\u672C", "\uFF08", shown.length, "\uFF09"), manageMode && groupDeletable.length > 1 && /* @__PURE__ */ import_react21.default.createElement(
+    ), older.length > 0 && /* @__PURE__ */ import_react22.default.createElement("details", { key: String(oldMatch || manageMode), className: "hb-history-older", open: oldMatch || manageMode || void 0 }, /* @__PURE__ */ import_react22.default.createElement("summary", null, /* @__PURE__ */ import_react22.default.createElement(ChevronDownIcon, null), /* @__PURE__ */ import_react22.default.createElement("span", null, oldMatch ? "\u5339\u914D\u7684\u5386\u53F2\u7248\u672C" : "\u5386\u53F2\u7248\u672C", "\uFF08", shown.length, "\uFF09"), manageMode && groupDeletable.length > 1 && /* @__PURE__ */ import_react22.default.createElement(
       "button",
       {
         type: "button",
@@ -9025,7 +9133,7 @@ function HistoryView({
         }
       },
       groupAllSelected ? "\u53D6\u6D88\u672C\u7EC4\u5168\u9009" : `\u5168\u9009\u672C\u7EC4 (${groupDeletable.length} \u7248)`
-    )), /* @__PURE__ */ import_react21.default.createElement("div", { className: "hb-history-rows" }, shown.map((task) => /* @__PURE__ */ import_react21.default.createElement(
+    )), /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-history-rows" }, shown.map((task) => /* @__PURE__ */ import_react22.default.createElement(
       VersionRow,
       {
         key: task.id,
@@ -9040,7 +9148,7 @@ function HistoryView({
         onDelete: (t, g) => setDeleteTarget({ task: t, group: g })
       }
     )))));
-  })), bootstrap?.runsDir && /* @__PURE__ */ import_react21.default.createElement("details", { className: "hb-local-path" }, /* @__PURE__ */ import_react21.default.createElement("summary", null, "\u672C\u673A\u4FDD\u5B58\u4F4D\u7F6E"), /* @__PURE__ */ import_react21.default.createElement("code", null, bootstrap.runsDir)), renameTarget && /* @__PURE__ */ import_react21.default.createElement(
+  })), bootstrap?.runsDir && /* @__PURE__ */ import_react22.default.createElement("details", { className: "hb-local-path" }, /* @__PURE__ */ import_react22.default.createElement("summary", null, "\u672C\u673A\u4FDD\u5B58\u4F4D\u7F6E"), /* @__PURE__ */ import_react22.default.createElement("code", null, bootstrap.runsDir)), renameTarget && /* @__PURE__ */ import_react22.default.createElement(
     RenameTaskDialog,
     {
       task: renameTarget.task,
@@ -9052,7 +9160,7 @@ function HistoryView({
       },
       onNotify
     }
-  ), deleteTarget && /* @__PURE__ */ import_react21.default.createElement(
+  ), deleteTarget && /* @__PURE__ */ import_react22.default.createElement(
     DeleteTaskDialog,
     {
       task: deleteTarget.task || null,
@@ -9067,19 +9175,19 @@ function HistoryView({
 }
 
 // src/client/views/HomeView.jsx
-var import_react24 = __toESM(require("react"), 1);
+var import_react25 = __toESM(require("react"), 1);
 
 // src/client/components/Examples.jsx
-var import_react22 = __toESM(require("react"), 1);
+var import_react23 = __toESM(require("react"), 1);
 function ExamplePreview({ example, onUse, onClose }) {
-  return /* @__PURE__ */ import_react22.default.createElement(PanelDialog, { title: example.title, eyebrow: `\u793A\u4F8B\u84DD\u56FE \xB7 ${example.type}`, onClose, className: "hb-sample-dialog" }, /* @__PURE__ */ import_react22.default.createElement("article", { tabIndex: 0, "aria-label": "\u793A\u4F8B\u5185\u5BB9", className: "hb-sample-article" }, /* @__PURE__ */ import_react22.default.createElement("h3", null, "\u8C01\u4F1A\u7528\u5B83"), /* @__PURE__ */ import_react22.default.createElement("p", null, example.user), /* @__PURE__ */ import_react22.default.createElement("h3", null, "\u4E00\u6B21\u5B8C\u6574\u7684\u4F7F\u7528\u8FC7\u7A0B"), /* @__PURE__ */ import_react22.default.createElement("ol", null, example.process.map((s) => /* @__PURE__ */ import_react22.default.createElement("li", { key: s }, s))), /* @__PURE__ */ import_react22.default.createElement("h3", null, "\u7528\u6237\u4F1A\u5F97\u5230\u4EC0\u4E48"), /* @__PURE__ */ import_react22.default.createElement("p", null, example.output), /* @__PURE__ */ import_react22.default.createElement("h3", null, "\u9700\u8981\u5B88\u4F4F\u7684\u8FB9\u754C"), /* @__PURE__ */ import_react22.default.createElement("p", null, example.boundary), /* @__PURE__ */ import_react22.default.createElement("h3", null, "\u600E\u4E48\u9A8C\u8BC1\u6548\u679C"), /* @__PURE__ */ import_react22.default.createElement("ul", null, example.checks.map((s) => /* @__PURE__ */ import_react22.default.createElement("li", { key: s }, s))), /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-sample-question" }, /* @__PURE__ */ import_react22.default.createElement("h3", null, "\u5F85\u786E\u8BA4"), /* @__PURE__ */ import_react22.default.createElement("p", null, example.question))), /* @__PURE__ */ import_react22.default.createElement("footer", { className: "hb-sample-footer" }, /* @__PURE__ */ import_react22.default.createElement("span", null, "\u53EA\u586B\u5165\u793A\u4F8B\u6587\u5B57\uFF0C\u4E0D\u8C03\u7528\u6A21\u578B\u3002"), /* @__PURE__ */ import_react22.default.createElement("button", { className: "hb-btn hb-btn-primary", type: "button", onClick: () => {
+  return /* @__PURE__ */ import_react23.default.createElement(PanelDialog, { title: example.title, eyebrow: `\u793A\u4F8B\u84DD\u56FE \xB7 ${example.type}`, onClose, className: "hb-sample-dialog" }, /* @__PURE__ */ import_react23.default.createElement("article", { tabIndex: 0, "aria-label": "\u793A\u4F8B\u5185\u5BB9", className: "hb-sample-article" }, /* @__PURE__ */ import_react23.default.createElement("h3", null, "\u8C01\u4F1A\u7528\u5B83"), /* @__PURE__ */ import_react23.default.createElement("p", null, example.user), /* @__PURE__ */ import_react23.default.createElement("h3", null, "\u4E00\u6B21\u5B8C\u6574\u7684\u4F7F\u7528\u8FC7\u7A0B"), /* @__PURE__ */ import_react23.default.createElement("ol", null, example.process.map((s) => /* @__PURE__ */ import_react23.default.createElement("li", { key: s }, s))), /* @__PURE__ */ import_react23.default.createElement("h3", null, "\u7528\u6237\u4F1A\u5F97\u5230\u4EC0\u4E48"), /* @__PURE__ */ import_react23.default.createElement("p", null, example.output), /* @__PURE__ */ import_react23.default.createElement("h3", null, "\u9700\u8981\u5B88\u4F4F\u7684\u8FB9\u754C"), /* @__PURE__ */ import_react23.default.createElement("p", null, example.boundary), /* @__PURE__ */ import_react23.default.createElement("h3", null, "\u600E\u4E48\u9A8C\u8BC1\u6548\u679C"), /* @__PURE__ */ import_react23.default.createElement("ul", null, example.checks.map((s) => /* @__PURE__ */ import_react23.default.createElement("li", { key: s }, s))), /* @__PURE__ */ import_react23.default.createElement("div", { className: "hb-sample-question" }, /* @__PURE__ */ import_react23.default.createElement("h3", null, "\u5F85\u786E\u8BA4"), /* @__PURE__ */ import_react23.default.createElement("p", null, example.question))), /* @__PURE__ */ import_react23.default.createElement("footer", { className: "hb-sample-footer" }, /* @__PURE__ */ import_react23.default.createElement("span", null, "\u53EA\u586B\u5165\u793A\u4F8B\u6587\u5B57\uFF0C\u4E0D\u8C03\u7528\u6A21\u578B\u3002"), /* @__PURE__ */ import_react23.default.createElement("button", { className: "hb-btn hb-btn-primary", type: "button", onClick: () => {
     onClose();
     onUse(example);
-  } }, "\u586B\u5165\u5E76\u6539\u4E00\u6539 ", /* @__PURE__ */ import_react22.default.createElement(IconArrowRight, { size: 16, stroke: 1.75, className: "hb-icon" }))));
+  } }, "\u586B\u5165\u5E76\u6539\u4E00\u6539 ", /* @__PURE__ */ import_react23.default.createElement(IconArrowRight, { size: 16, stroke: 1.75, className: "hb-icon" }))));
 }
 function Examples({ onUse, onRun, disabled, pending, mock }) {
-  const [preview, setPreview] = (0, import_react22.useState)(null);
-  const gridRef = (0, import_react22.useRef)(null);
+  const [preview, setPreview] = (0, import_react23.useState)(null);
+  const gridRef = (0, import_react23.useRef)(null);
   useMotionEffect(gridRef, (scope2, grid) => {
     animate(grid.querySelectorAll(".hb-idea-card"), {
       opacity: [0, 1],
@@ -9101,7 +9209,7 @@ function Examples({ onUse, onRun, disabled, pending, mock }) {
     grid.addEventListener("click", respond);
     return () => grid.removeEventListener("click", respond);
   }, []);
-  return /* @__PURE__ */ import_react22.default.createElement("section", { className: "hb-examples", "aria-label": "\u793A\u4F8B\u6A21\u677F" }, /* @__PURE__ */ import_react22.default.createElement("header", null, /* @__PURE__ */ import_react22.default.createElement("h2", null, "\u4E0D\u77E5\u9053\u600E\u4E48\u5F00\u5934\uFF1F\u70B9\u4E2A\u73B0\u6210\u4F8B\u5B50\u8BD5\u8BD5"), /* @__PURE__ */ import_react22.default.createElement("span", null, mock ? "\u5F53\u524D\u79BB\u7EBF\u6F14\u793A\uFF0C\u4E0D\u8C03\u7528\u6A21\u578B" : "\u70B9\u51FB\u56FE\u7247\u53EF\u9884\u89C8\u9700\u6C42\u7ED3\u6784\uFF0C\u6216\u76F4\u63A5\u586B\u5165\u6539\u4E00\u6539")), /* @__PURE__ */ import_react22.default.createElement("div", { className: "hb-idea-grid", ref: gridRef }, examples.map((item) => /* @__PURE__ */ import_react22.default.createElement("article", { className: "hb-idea-card", key: item.title }, /* @__PURE__ */ import_react22.default.createElement(
+  return /* @__PURE__ */ import_react23.default.createElement("section", { className: "hb-examples", "aria-label": "\u793A\u4F8B\u6A21\u677F" }, /* @__PURE__ */ import_react23.default.createElement("header", null, /* @__PURE__ */ import_react23.default.createElement("h2", null, "\u4E0D\u77E5\u9053\u600E\u4E48\u5F00\u5934\uFF1F\u70B9\u4E2A\u73B0\u6210\u4F8B\u5B50\u8BD5\u8BD5"), /* @__PURE__ */ import_react23.default.createElement("span", null, mock ? "\u5F53\u524D\u79BB\u7EBF\u6F14\u793A\uFF0C\u4E0D\u8C03\u7528\u6A21\u578B" : "\u70B9\u51FB\u56FE\u7247\u53EF\u9884\u89C8\u9700\u6C42\u7ED3\u6784\uFF0C\u6216\u76F4\u63A5\u586B\u5165\u6539\u4E00\u6539")), /* @__PURE__ */ import_react23.default.createElement("div", { className: "hb-idea-grid", ref: gridRef }, examples.map((item) => /* @__PURE__ */ import_react23.default.createElement("article", { className: "hb-idea-card", key: item.title }, /* @__PURE__ */ import_react23.default.createElement(
     "button",
     {
       type: "button",
@@ -9110,10 +9218,10 @@ function Examples({ onUse, onRun, disabled, pending, mock }) {
       "aria-label": "\u9884\u89C8" + item.title,
       onClick: () => setPreview(item)
     },
-    /* @__PURE__ */ import_react22.default.createElement("img", { src: item.image, alt: "", draggable: false }),
-    /* @__PURE__ */ import_react22.default.createElement("strong", null, item.title),
-    /* @__PURE__ */ import_react22.default.createElement("span", null, item.caption)
-  ), /* @__PURE__ */ import_react22.default.createElement("footer", null, /* @__PURE__ */ import_react22.default.createElement("button", { className: "hb-customize", type: "button", "aria-label": "\u586B\u5165\u5E76\u4FEE\u6539" + item.title, onClick: () => onUse(item) }, "\u586B\u5165\u6539\u4E00\u6539"), /* @__PURE__ */ import_react22.default.createElement(
+    /* @__PURE__ */ import_react23.default.createElement("img", { src: item.image, alt: "", draggable: false }),
+    /* @__PURE__ */ import_react23.default.createElement("strong", null, item.title),
+    /* @__PURE__ */ import_react23.default.createElement("span", null, item.caption)
+  ), /* @__PURE__ */ import_react23.default.createElement("footer", null, /* @__PURE__ */ import_react23.default.createElement("button", { className: "hb-customize", type: "button", "aria-label": "\u586B\u5165\u5E76\u4FEE\u6539" + item.title, onClick: () => onUse(item) }, "\u586B\u5165\u6539\u4E00\u6539"), /* @__PURE__ */ import_react23.default.createElement(
     "button",
     {
       type: "button",
@@ -9124,17 +9232,17 @@ function Examples({ onUse, onRun, disabled, pending, mock }) {
       onClick: () => onRun(item)
     },
     pending === item ? "\u542F\u52A8\u4E2D\u2026" : mock ? "\u79BB\u7EBF\u6F14\u793A" : "\u76F4\u63A5\u751F\u6210",
-    /* @__PURE__ */ import_react22.default.createElement("span", { className: "hb-run-icon", "aria-hidden": "true" }, /* @__PURE__ */ import_react22.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }))
-  ))))), preview && /* @__PURE__ */ import_react22.default.createElement(ExamplePreview, { example: preview, onClose: () => setPreview(null), onUse }));
+    /* @__PURE__ */ import_react23.default.createElement("span", { className: "hb-run-icon", "aria-hidden": "true" }, /* @__PURE__ */ import_react23.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }))
+  ))))), preview && /* @__PURE__ */ import_react23.default.createElement(ExamplePreview, { example: preview, onClose: () => setPreview(null), onUse }));
 }
 
 // src/client/components/SavedIdeas.jsx
-var import_react23 = __toESM(require("react"), 1);
+var import_react24 = __toESM(require("react"), 1);
 function SavedIdeas({ ideas, onUse, onRemove, onRun, disabled, pending, mock }) {
-  const [expanded, setExpanded] = (0, import_react23.useState)(false);
-  const [removing, setRemoving] = (0, import_react23.useState)(null);
+  const [expanded, setExpanded] = (0, import_react24.useState)(false);
+  const [removing, setRemoving] = (0, import_react24.useState)(null);
   if (!ideas?.length) return null;
-  return /* @__PURE__ */ import_react23.default.createElement("section", { className: "hb-saved", "aria-label": "\u5B58\u4E0B\u7684\u60F3\u6CD5" }, /* @__PURE__ */ import_react23.default.createElement("header", null, /* @__PURE__ */ import_react23.default.createElement("h2", null, "\u5B58\u4E0B\u7684\u60F3\u6CD5 ", /* @__PURE__ */ import_react23.default.createElement("small", null, ideas.length)), ideas.length > 3 && /* @__PURE__ */ import_react23.default.createElement(
+  return /* @__PURE__ */ import_react24.default.createElement("section", { className: "hb-saved", "aria-label": "\u5B58\u4E0B\u7684\u60F3\u6CD5" }, /* @__PURE__ */ import_react24.default.createElement("header", null, /* @__PURE__ */ import_react24.default.createElement("h2", null, "\u5B58\u4E0B\u7684\u60F3\u6CD5 ", /* @__PURE__ */ import_react24.default.createElement("small", null, ideas.length)), ideas.length > 3 && /* @__PURE__ */ import_react24.default.createElement(
     "button",
     {
       type: "button",
@@ -9145,10 +9253,10 @@ function SavedIdeas({ ideas, onUse, onRemove, onRun, disabled, pending, mock }) 
     expanded ? "\u6536\u8D77" : "\u67E5\u770B\u5168\u90E8"
   )), (expanded ? ideas : ideas.slice(0, 3)).map((item) => {
     const label = item.title || item.input.trim().split("\n", 1)[0].slice(0, 60);
-    return /* @__PURE__ */ import_react23.default.createElement("div", { className: "hb-idea-row", key: item.input }, /* @__PURE__ */ import_react23.default.createElement("button", { className: "hb-open-idea", type: "button", onClick: () => onUse(item), title: "\u7F16\u8F91\u60F3\u6CD5 \xB7 " + item.input.slice(0, 200) }, /* @__PURE__ */ import_react23.default.createElement(IconBookmark, { size: 16, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react23.default.createElement("strong", null, label)), removing === item ? /* @__PURE__ */ import_react23.default.createElement(import_react23.default.Fragment, null, /* @__PURE__ */ import_react23.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => setRemoving(null) }, "\u53D6\u6D88"), /* @__PURE__ */ import_react23.default.createElement("button", { type: "button", className: "hb-btn hb-btn-danger hb-btn-sm", onClick: () => {
+    return /* @__PURE__ */ import_react24.default.createElement("div", { className: "hb-idea-row", key: item.input }, /* @__PURE__ */ import_react24.default.createElement("button", { className: "hb-open-idea", type: "button", onClick: () => onUse(item), title: "\u7F16\u8F91\u60F3\u6CD5 \xB7 " + item.input.slice(0, 200) }, /* @__PURE__ */ import_react24.default.createElement(IconBookmark, { size: 16, stroke: 1.75, className: "hb-icon" }), /* @__PURE__ */ import_react24.default.createElement("strong", null, label)), removing === item ? /* @__PURE__ */ import_react24.default.createElement(import_react24.default.Fragment, null, /* @__PURE__ */ import_react24.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => setRemoving(null) }, "\u53D6\u6D88"), /* @__PURE__ */ import_react24.default.createElement("button", { type: "button", className: "hb-btn hb-btn-danger hb-btn-sm", onClick: () => {
       onRemove(item);
       setRemoving(null);
-    } }, "\u786E\u8BA4\u79FB\u9664")) : /* @__PURE__ */ import_react23.default.createElement(import_react23.default.Fragment, null, /* @__PURE__ */ import_react23.default.createElement(
+    } }, "\u786E\u8BA4\u79FB\u9664")) : /* @__PURE__ */ import_react24.default.createElement(import_react24.default.Fragment, null, /* @__PURE__ */ import_react24.default.createElement(
       "button",
       {
         type: "button",
@@ -9158,8 +9266,8 @@ function SavedIdeas({ ideas, onUse, onRemove, onRun, disabled, pending, mock }) 
         onClick: () => onRun(item)
       },
       pending === item ? "\u542F\u52A8\u4E2D\u2026" : mock ? "\u79BB\u7EBF\u6F14\u793A" : "\u4E00\u952E\u751F\u6210",
-      /* @__PURE__ */ import_react23.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" })
-    ), /* @__PURE__ */ import_react23.default.createElement(
+      /* @__PURE__ */ import_react24.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" })
+    ), /* @__PURE__ */ import_react24.default.createElement(
       "button",
       {
         className: "hb-btn hb-btn-icon hb-btn-ghost",
@@ -9168,7 +9276,7 @@ function SavedIdeas({ ideas, onUse, onRemove, onRun, disabled, pending, mock }) 
         title: "\u79FB\u9664\u60F3\u6CD5",
         onClick: () => setRemoving(item)
       },
-      /* @__PURE__ */ import_react23.default.createElement(IconX, { size: 16, stroke: 1.75, className: "hb-icon" })
+      /* @__PURE__ */ import_react24.default.createElement(IconX, { size: 16, stroke: 1.75, className: "hb-icon" })
     )));
   }));
 }
@@ -9215,19 +9323,19 @@ function HomeView({
   onNotify
 }) {
   const localPathsAllowed = bootstrap?.localPathsAllowed !== false;
-  const [ideas, setIdeas] = (0, import_react24.useState)(() => readIdeas(void 0, storageScopeKey));
-  const [pending, setPending] = (0, import_react24.useState)(null);
-  const homeRef = (0, import_react24.useRef)(null);
-  const submittingRef = (0, import_react24.useRef)(false);
-  const groups = (0, import_react24.useMemo)(() => groupBlueprints(tasks), [tasks]);
-  const recentGroups = (0, import_react24.useMemo)(() => groups.slice(0, 6), [groups]);
+  const [ideas, setIdeas] = (0, import_react25.useState)(() => readIdeas(void 0, storageScopeKey));
+  const [pending, setPending] = (0, import_react25.useState)(null);
+  const homeRef = (0, import_react25.useRef)(null);
+  const submittingRef = (0, import_react25.useRef)(false);
+  const groups = (0, import_react25.useMemo)(() => groupBlueprints(tasks), [tasks]);
+  const recentGroups = (0, import_react25.useMemo)(() => groups.slice(0, 6), [groups]);
   const active2 = tasks.find((t) => ["running", "stopping"].includes(t.status));
   const missingModel = Boolean(bootstrap && !bootstrap.activeRoute);
   const runDisabled = Boolean(pending || active2 || !bootstrap || missingModel);
-  (0, import_react24.useEffect)(() => {
+  (0, import_react25.useEffect)(() => {
     setIdeas(readIdeas(void 0, storageScopeKey));
   }, [storageScopeKey]);
-  (0, import_react24.useEffect)(() => {
+  (0, import_react25.useEffect)(() => {
     const iKey = ideasStorageKey(storageScopeKey);
     const refresh = (e) => {
       if (!e.key || e.key === iKey) setIdeas(readIdeas(void 0, storageScopeKey));
@@ -9278,7 +9386,7 @@ function HomeView({
     {
       id: "direct",
       title: "\u76F4\u63A5\u5199\u60F3\u6CD5 / \u4F20\u6587\u6863",
-      desc: /* @__PURE__ */ import_react24.default.createElement(import_react24.default.Fragment, null, "\u5DF2\u6709\u6E05\u6670\u70B9\u5B50\u6216 ", /* @__PURE__ */ import_react24.default.createElement("span", { className: "hb-nowrap" }, "PRD\uFF1F"), "\u8FDB\u5165\u4E13\u6CE8\u7F16\u8F91\u5668\uFF0C\u62D6\u5165\u6587\u6863\u4E00\u952E\u63A8\u5BFC\u84DD\u56FE\u3002"),
+      desc: /* @__PURE__ */ import_react25.default.createElement(import_react25.default.Fragment, null, "\u5DF2\u6709\u6E05\u6670\u70B9\u5B50\u6216 ", /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-nowrap" }, "PRD\uFF1F"), "\u8FDB\u5165\u4E13\u6CE8\u7F16\u8F91\u5668\uFF0C\u62D6\u5165\u6587\u6863\u4E00\u952E\u63A8\u5BFC\u84DD\u56FE\u3002"),
       cta: "\u5F00\u59CB\u7F16\u5199",
       Icon: IconPencil,
       accent: true
@@ -9286,19 +9394,19 @@ function HomeView({
     {
       id: "intake",
       title: "AI \u5BF9\u8BDD\u5E2E\u6211\u68B3\u7406",
-      desc: /* @__PURE__ */ import_react24.default.createElement(import_react24.default.Fragment, null, "\u601D\u8DEF\u8FD8\u4E0D\u591F\u6210\u578B\uFF1F", /* @__PURE__ */ import_react24.default.createElement("span", { className: "hb-nowrap" }, "2\u20136 \u8F6E\u5BF9\u8BDD"), "\u5E2E\u4F60\u5398\u6E05\u76EE\u6807\u3001\u4F7F\u7528\u4EBA\u3001\u6D41\u7A0B\u4E0E\u7EA2\u7EBF\u3002"),
+      desc: /* @__PURE__ */ import_react25.default.createElement(import_react25.default.Fragment, null, "\u601D\u8DEF\u8FD8\u4E0D\u591F\u6210\u578B\uFF1F", /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-nowrap" }, "2\u20136 \u8F6E\u5BF9\u8BDD"), "\u5E2E\u4F60\u5398\u6E05\u76EE\u6807\u3001\u4F7F\u7528\u4EBA\u3001\u6D41\u7A0B\u4E0E\u7EA2\u7EBF\u3002"),
       cta: "\u5F00\u59CB\u5BF9\u8BDD",
       Icon: IconMessageCircle
     },
     ...localPathsAllowed ? [{
       id: "audit",
       title: "\u4F53\u68C0\u5DF2\u6709\u9879\u76EE",
-      desc: /* @__PURE__ */ import_react24.default.createElement(import_react24.default.Fragment, null, "\u53EA\u8BFB\u626B\u63CF\u672C\u5730\u4EE3\u7801\uFF0C\u5BF9\u7167 17 \u9879\u80FD\u529B\u627E\u5DEE\u8DDD\uFF0C\u9644\u4EE3\u7801\u8BC1\u636E\u5E76", /* @__PURE__ */ import_react24.default.createElement("span", { className: "hb-nowrap" }, "\u53CD\u63A8 PRD\u3002")),
+      desc: /* @__PURE__ */ import_react25.default.createElement(import_react25.default.Fragment, null, "\u53EA\u8BFB\u626B\u63CF\u672C\u5730\u4EE3\u7801\uFF0C\u5BF9\u7167 17 \u9879\u80FD\u529B\u627E\u5DEE\u8DDD\uFF0C\u9644\u4EE3\u7801\u8BC1\u636E\u5E76", /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-nowrap" }, "\u53CD\u63A8 PRD\u3002")),
       cta: "\u9009\u62E9\u76EE\u5F55",
       Icon: IconFolderSearch
     }] : []
   ];
-  return /* @__PURE__ */ import_react24.default.createElement("div", { ref: homeRef, className: "hb-home-hub" }, /* @__PURE__ */ import_react24.default.createElement("header", { className: "hb-home-hero" }, /* @__PURE__ */ import_react24.default.createElement("h1", null, "\u4EA7\u54C1\u84DD\u56FE\u5DE5\u4F5C\u53F0"), /* @__PURE__ */ import_react24.default.createElement("p", null, "\u628A\u60F3\u6CD5\u3001\u9700\u6C42\u6587\u6863\u6216\u5DF2\u6709\u4EE3\u7801\uFF0C\u53D8\u6210\u53EF\u62CD\u677F\u3001\u53EF\u8BD5\u73A9\u3001\u53EF\u4EA4\u7814\u53D1\u7684\u5B8C\u6574 Agent \u4EA7\u54C1\u65B9\u6848\u3002"), /* @__PURE__ */ import_react24.default.createElement("ol", { className: "hb-flow-strip", "aria-label": "\u5DE5\u4F5C\u53F0\u6D41\u7A0B" }, FLOW_STEPS.map(([num, label], i) => /* @__PURE__ */ import_react24.default.createElement("li", { key: num, className: i === 0 ? "is-start" : "" }, /* @__PURE__ */ import_react24.default.createElement("span", { className: "hb-flow-num" }, num), /* @__PURE__ */ import_react24.default.createElement("span", { className: "hb-flow-label" }, label))))), active2 && /* @__PURE__ */ import_react24.default.createElement("div", { className: "hb-banner hb-busy" }, /* @__PURE__ */ import_react24.default.createElement("span", null, "\u300C", active2.title, "\u300D", active2.status === "stopping" ? "\u6B63\u5728\u505C\u6B62" : "\u6B63\u5728\u751F\u6210\u4E2D", "\uFF0C\u5B8C\u6210\u540E\u53EF\u65B0\u5EFA\u4E0B\u4E00\u4EFD\u84DD\u56FE\u3002"), /* @__PURE__ */ import_react24.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: () => onOpenTask(active2.id, null, "blueprint") }, "\u67E5\u770B\u5F53\u524D\u8FDB\u5EA6 ", /* @__PURE__ */ import_react24.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }))), missingModel && /* @__PURE__ */ import_react24.default.createElement("div", { className: "hb-banner is-warn hb-busy" }, /* @__PURE__ */ import_react24.default.createElement("span", null, "\u5C1A\u672A\u914D\u7F6E\u53EF\u7528\u6A21\u578B\uFF0C\u8BF7\u5728\u5DE6\u4E0B\u89D2\u4FA7\u8FB9\u680F\u5207\u6362\u6A21\u578B\uFF0C\u6216\u8FDB\u5165\u65B0\u5EFA\u9875\u5F00\u542F\u300C\u79BB\u7EBF\u6F14\u793A\u300D\u4F53\u9A8C\u5168\u6D41\u7A0B\u3002"), /* @__PURE__ */ import_react24.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => onStartCreate("direct", { mock: true }) }, "\u79BB\u7EBF\u6F14\u793A\u4F53\u9A8C")), /* @__PURE__ */ import_react24.default.createElement("section", { className: "hb-home-section", "aria-label": "\u5FEB\u901F\u5F00\u59CB" }, /* @__PURE__ */ import_react24.default.createElement("div", { className: `hb-home-entry-grid${entries.length === 2 ? " is-two" : ""}` }, entries.map(({ id, title, desc, cta, Icon, accent }) => /* @__PURE__ */ import_react24.default.createElement(
+  return /* @__PURE__ */ import_react25.default.createElement("div", { ref: homeRef, className: "hb-home-hub" }, /* @__PURE__ */ import_react25.default.createElement("header", { className: "hb-home-hero" }, /* @__PURE__ */ import_react25.default.createElement("h1", null, "\u4EA7\u54C1\u84DD\u56FE\u5DE5\u4F5C\u53F0"), /* @__PURE__ */ import_react25.default.createElement("p", null, "\u628A\u60F3\u6CD5\u3001\u9700\u6C42\u6587\u6863\u6216\u5DF2\u6709\u4EE3\u7801\uFF0C\u53D8\u6210\u53EF\u62CD\u677F\u3001\u53EF\u8BD5\u73A9\u3001\u53EF\u4EA4\u7814\u53D1\u7684\u5B8C\u6574 Agent \u4EA7\u54C1\u65B9\u6848\u3002"), /* @__PURE__ */ import_react25.default.createElement("ol", { className: "hb-flow-strip", "aria-label": "\u5DE5\u4F5C\u53F0\u6D41\u7A0B" }, FLOW_STEPS.map(([num, label], i) => /* @__PURE__ */ import_react25.default.createElement("li", { key: num, className: i === 0 ? "is-start" : "" }, /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-flow-num" }, num), /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-flow-label" }, label))))), active2 && /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-banner hb-busy" }, /* @__PURE__ */ import_react25.default.createElement("span", null, "\u300C", active2.title, "\u300D", active2.status === "stopping" ? "\u6B63\u5728\u505C\u6B62" : "\u6B63\u5728\u751F\u6210\u4E2D", "\uFF0C\u5B8C\u6210\u540E\u53EF\u65B0\u5EFA\u4E0B\u4E00\u4EFD\u84DD\u56FE\u3002"), /* @__PURE__ */ import_react25.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary hb-btn-sm", onClick: () => onOpenTask(active2.id, null, "blueprint") }, "\u67E5\u770B\u5F53\u524D\u8FDB\u5EA6 ", /* @__PURE__ */ import_react25.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }))), missingModel && /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-banner is-warn hb-busy" }, /* @__PURE__ */ import_react25.default.createElement("span", null, "\u5C1A\u672A\u914D\u7F6E\u53EF\u7528\u6A21\u578B\uFF0C\u8BF7\u5728\u5DE6\u4E0B\u89D2\u4FA7\u8FB9\u680F\u5207\u6362\u6A21\u578B\uFF0C\u6216\u8FDB\u5165\u65B0\u5EFA\u9875\u5F00\u542F\u300C\u79BB\u7EBF\u6F14\u793A\u300D\u4F53\u9A8C\u5168\u6D41\u7A0B\u3002"), /* @__PURE__ */ import_react25.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => onStartCreate("direct", { mock: true }) }, "\u79BB\u7EBF\u6F14\u793A\u4F53\u9A8C")), /* @__PURE__ */ import_react25.default.createElement("section", { className: "hb-home-section", "aria-label": "\u5FEB\u901F\u5F00\u59CB" }, /* @__PURE__ */ import_react25.default.createElement("div", { className: `hb-home-entry-grid${entries.length === 2 ? " is-two" : ""}` }, entries.map(({ id, title, desc, cta, Icon, accent }) => /* @__PURE__ */ import_react25.default.createElement(
     "button",
     {
       key: id,
@@ -9306,16 +9414,16 @@ function HomeView({
       className: `hb-home-entry-card${accent ? " is-featured" : ""}`,
       onClick: () => onStartCreate(id)
     },
-    /* @__PURE__ */ import_react24.default.createElement("span", { className: "hb-home-entry-icon" }, /* @__PURE__ */ import_react24.default.createElement(Icon, { size: 20, stroke: 1.75, className: "hb-icon" })),
-    /* @__PURE__ */ import_react24.default.createElement("div", { className: "hb-home-entry-body" }, /* @__PURE__ */ import_react24.default.createElement("strong", null, title), /* @__PURE__ */ import_react24.default.createElement("span", null, desc)),
-    /* @__PURE__ */ import_react24.default.createElement("span", { className: "hb-home-entry-cta" }, cta, " ", /* @__PURE__ */ import_react24.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }))
-  )))), recentGroups.length > 0 && /* @__PURE__ */ import_react24.default.createElement("section", { className: "hb-home-section", "aria-label": "\u8FC7\u5F80\u84DD\u56FE" }, /* @__PURE__ */ import_react24.default.createElement("div", { className: "hb-home-sec-head" }, /* @__PURE__ */ import_react24.default.createElement("div", null, /* @__PURE__ */ import_react24.default.createElement("h2", null, "\u8FC7\u5F80\u84DD\u56FE ", /* @__PURE__ */ import_react24.default.createElement("small", null, groups.length)), /* @__PURE__ */ import_react24.default.createElement("span", null, "\u7EE7\u7EED\u5BA1\u9605\u3001\u62CD\u677F\u5F85\u5B9A\u6216\u8BD5\u73A9\u5DF2\u751F\u6210\u7684\u65B9\u6848")), /* @__PURE__ */ import_react24.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: () => onNavigate("history") }, "\u7BA1\u7406\u5168\u90E8\u84DD\u56FE ", /* @__PURE__ */ import_react24.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }))), /* @__PURE__ */ import_react24.default.createElement("div", { className: "hb-home-recent-grid" }, recentGroups.map((group) => {
+    /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-home-entry-icon" }, /* @__PURE__ */ import_react25.default.createElement(Icon, { size: 20, stroke: 1.75, className: "hb-icon" })),
+    /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-home-entry-body" }, /* @__PURE__ */ import_react25.default.createElement("strong", null, title), /* @__PURE__ */ import_react25.default.createElement("span", null, desc)),
+    /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-home-entry-cta" }, cta, " ", /* @__PURE__ */ import_react25.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }))
+  )))), recentGroups.length > 0 && /* @__PURE__ */ import_react25.default.createElement("section", { className: "hb-home-section", "aria-label": "\u8FC7\u5F80\u84DD\u56FE" }, /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-home-sec-head" }, /* @__PURE__ */ import_react25.default.createElement("div", null, /* @__PURE__ */ import_react25.default.createElement("h2", null, "\u8FC7\u5F80\u84DD\u56FE ", /* @__PURE__ */ import_react25.default.createElement("small", null, groups.length)), /* @__PURE__ */ import_react25.default.createElement("span", null, "\u7EE7\u7EED\u5BA1\u9605\u3001\u62CD\u677F\u5F85\u5B9A\u6216\u8BD5\u73A9\u5DF2\u751F\u6210\u7684\u65B9\u6848")), /* @__PURE__ */ import_react25.default.createElement("button", { type: "button", className: "hb-btn hb-btn-ghost hb-btn-sm", onClick: () => onNavigate("history") }, "\u7BA1\u7406\u5168\u90E8\u84DD\u56FE ", /* @__PURE__ */ import_react25.default.createElement(IconArrowRight, { size: 14, stroke: 1.75, className: "hb-icon" }))), /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-home-recent-grid" }, recentGroups.map((group) => {
     const latest = group[0];
     const title = taskShortTitle(latest);
     const st = statusPill(latest);
     const running = latest.status === "running" || latest.status === "stopping";
     const pendingQ = latest.status === "completed" ? latest.summary?.questionCount || 0 : 0;
-    return /* @__PURE__ */ import_react24.default.createElement("article", { key: latest.id, className: `hb-home-recent-card${!running ? " has-actions" : ""}` }, /* @__PURE__ */ import_react24.default.createElement(
+    return /* @__PURE__ */ import_react25.default.createElement("article", { key: latest.id, className: `hb-home-recent-card${!running ? " has-actions" : ""}` }, /* @__PURE__ */ import_react25.default.createElement(
       "button",
       {
         type: "button",
@@ -9323,10 +9431,10 @@ function HomeView({
         onClick: () => onOpenTask(latest.id),
         title: `${title} \xB7 ${latest.id}`
       },
-      /* @__PURE__ */ import_react24.default.createElement("div", { className: "hb-home-recent-top" }, /* @__PURE__ */ import_react24.default.createElement("span", { className: `hb-badge ${st.cls}` }, st.label), /* @__PURE__ */ import_react24.default.createElement("span", { className: "hb-home-recent-ver" }, group.length > 1 ? `V${latest.revision || 1} \xB7 \u5171 ${group.length} \u7248` : `V${latest.revision || 1}`)),
-      /* @__PURE__ */ import_react24.default.createElement("h3", null, title),
-      /* @__PURE__ */ import_react24.default.createElement("div", { className: "hb-home-recent-foot" }, /* @__PURE__ */ import_react24.default.createElement("span", { className: "hb-home-recent-meta" }, latest.kind === "audit" ? "\u9879\u76EE\u4F53\u68C0" : "\u4EA7\u54C1\u65B9\u6848", " \xB7 ", fmtShortTime(latest.created)), pendingQ > 0 && /* @__PURE__ */ import_react24.default.createElement("span", { className: "hb-home-pending-tag" }, "\u5F85\u62CD\u677F ", pendingQ))
-    ), !running && /* @__PURE__ */ import_react24.default.createElement("div", { className: "hb-home-recent-tools" }, /* @__PURE__ */ import_react24.default.createElement(
+      /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-home-recent-top" }, /* @__PURE__ */ import_react25.default.createElement("span", { className: `hb-badge ${st.cls}` }, st.label), /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-home-recent-ver" }, group.length > 1 ? `V${latest.revision || 1} \xB7 \u5171 ${group.length} \u7248` : `V${latest.revision || 1}`)),
+      /* @__PURE__ */ import_react25.default.createElement("h3", null, title),
+      /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-home-recent-foot" }, /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-home-recent-meta" }, latest.kind === "audit" ? "\u9879\u76EE\u4F53\u68C0" : "\u4EA7\u54C1\u65B9\u6848", " \xB7 ", fmtShortTime(latest.created)), pendingQ > 0 && /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-home-pending-tag" }, "\u5F85\u62CD\u677F ", pendingQ))
+    ), !running && /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-home-recent-tools" }, /* @__PURE__ */ import_react25.default.createElement(
       "button",
       {
         type: "button",
@@ -9335,8 +9443,8 @@ function HomeView({
         title: "\u91CD\u547D\u540D",
         onClick: () => onRenameGroup?.(latest, group)
       },
-      /* @__PURE__ */ import_react24.default.createElement(IconPencil, { size: 14, stroke: 1.75, className: "hb-icon" })
-    ), /* @__PURE__ */ import_react24.default.createElement(
+      /* @__PURE__ */ import_react25.default.createElement(IconPencil, { size: 14, stroke: 1.75, className: "hb-icon" })
+    ), /* @__PURE__ */ import_react25.default.createElement(
       "button",
       {
         type: "button",
@@ -9345,9 +9453,9 @@ function HomeView({
         title: "\u5220\u9664",
         onClick: () => onDeleteGroup?.(latest, group)
       },
-      /* @__PURE__ */ import_react24.default.createElement(IconTrash, { size: 14, stroke: 1.75, className: "hb-icon" })
+      /* @__PURE__ */ import_react25.default.createElement(IconTrash, { size: 14, stroke: 1.75, className: "hb-icon" })
     )));
-  }))), /* @__PURE__ */ import_react24.default.createElement(
+  }))), /* @__PURE__ */ import_react25.default.createElement(
     SavedIdeas,
     {
       ideas,
@@ -9358,7 +9466,7 @@ function HomeView({
       pending,
       mock: false
     }
-  ), /* @__PURE__ */ import_react24.default.createElement(
+  ), /* @__PURE__ */ import_react25.default.createElement(
     Examples,
     {
       onUse: (doc2) => onStartCreate("direct", { prefill: doc2 }),
@@ -9371,7 +9479,7 @@ function HomeView({
 }
 
 // src/client/views/LibraryView.jsx
-var import_react25 = __toESM(require("react"), 1);
+var import_react26 = __toESM(require("react"), 1);
 var DOMAINS = ["\u5168\u90E8", "\u884C\u52A8\u57DF", "\u7EA6\u675F\u57DF", "\u8BA4\u77E5\u57DF", "\u4E0A\u4E0B\u6587\u57DF", "\u534F\u4F5C\u57DF", "\u7F16\u6392\u57DF"];
 var EXAMPLES = {
   s01: "\u8BA9 AI \u6839\u636E\u4E0A\u4E00\u6B65\u7684\u7ED3\u679C\u51B3\u5B9A\u4E0B\u4E00\u6B65\uFF0C\u76F4\u5230\u5B8C\u6210\u4EFB\u52A1\u3002",
@@ -9393,9 +9501,9 @@ var EXAMPLES = {
   s17: "\u6309\u4E8B\u5148\u5B9A\u597D\u7684\u9A8C\u6536\u6761\u4EF6\u68C0\u67E5\u7ED3\u679C\uFF0C\u5224\u65AD\u662F\u5426\u9700\u8981\u7EE7\u7EED\u3002"
 };
 function LibraryView({ components = [], onOpenComponent }) {
-  const [domain2, setDomain] = (0, import_react25.useState)("\u5168\u90E8");
-  const [query, setQuery] = (0, import_react25.useState)("");
-  const filtered = (0, import_react25.useMemo)(() => {
+  const [domain2, setDomain] = (0, import_react26.useState)("\u5168\u90E8");
+  const [query, setQuery] = (0, import_react26.useState)("");
+  const filtered = (0, import_react26.useMemo)(() => {
     const q = query.trim().toLowerCase();
     return components.filter((c) => {
       if (domain2 !== "\u5168\u90E8" && c.domain !== domain2) return false;
@@ -9403,7 +9511,7 @@ function LibraryView({ components = [], onOpenComponent }) {
       return c.id.toLowerCase().includes(q) || c.name.toLowerCase().includes(q) || c.one_liner.toLowerCase().includes(q) || c.domain.includes(q) || c.when?.toLowerCase().includes(q) || EXAMPLES[c.id]?.toLowerCase().includes(q) || c.folder.toLowerCase().includes(q) || (c.dshPackages || []).some((p) => p.toLowerCase().includes(q));
     });
   }, [components, domain2, query]);
-  return /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-container" }, /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-page-head" }, /* @__PURE__ */ import_react25.default.createElement("div", null, /* @__PURE__ */ import_react25.default.createElement("h1", null, "\u80FD\u529B\u767E\u79D1"), /* @__PURE__ */ import_react25.default.createElement("p", null, "\u84DD\u56FE\u5DE5\u4F5C\u53F0\u4F1A\u4ECE\u8FD9 ", components.length, " \u9879 AI \u52A9\u624B\u80FD\u529B\u4E2D\u81EA\u52A8\u9009\u51FA\u9996\u7248\u5FC5\u9009\u4E0E\u4E8C\u671F\u9884\u7559\u9879\u3002\u70B9\u5F00\u53EF\u770B\u901A\u4FD7\u8BF4\u660E\u3001\u9002\u7528\u573A\u666F\u548C\u53C2\u8003\u4EE3\u7801\u3002"))), /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-toolbar" }, /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-seg hb-seg-wrap", role: "group", "aria-label": "\u6309\u529F\u80FD\u57DF\u7B5B\u9009" }, DOMAINS.map((d) => /* @__PURE__ */ import_react25.default.createElement(
+  return /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-container" }, /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-page-head" }, /* @__PURE__ */ import_react26.default.createElement("div", null, /* @__PURE__ */ import_react26.default.createElement("h1", null, "\u80FD\u529B\u767E\u79D1"), /* @__PURE__ */ import_react26.default.createElement("p", null, "\u84DD\u56FE\u5DE5\u4F5C\u53F0\u4F1A\u4ECE\u8FD9 ", components.length, " \u9879 AI \u52A9\u624B\u80FD\u529B\u4E2D\u81EA\u52A8\u9009\u51FA\u9996\u7248\u5FC5\u9009\u4E0E\u4E8C\u671F\u9884\u7559\u9879\u3002\u70B9\u5F00\u53EF\u770B\u901A\u4FD7\u8BF4\u660E\u3001\u9002\u7528\u573A\u666F\u548C\u53C2\u8003\u4EE3\u7801\u3002"))), /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-toolbar" }, /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-seg hb-seg-wrap", role: "group", "aria-label": "\u6309\u529F\u80FD\u57DF\u7B5B\u9009" }, DOMAINS.map((d) => /* @__PURE__ */ import_react26.default.createElement(
     "button",
     {
       key: d,
@@ -9413,7 +9521,7 @@ function LibraryView({ components = [], onOpenComponent }) {
       onClick: () => setDomain(d)
     },
     d
-  ))), /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-search" }, /* @__PURE__ */ import_react25.default.createElement(SearchIcon, null), /* @__PURE__ */ import_react25.default.createElement(
+  ))), /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-search" }, /* @__PURE__ */ import_react26.default.createElement(SearchIcon, null), /* @__PURE__ */ import_react26.default.createElement(
     "input",
     {
       className: "hb-input",
@@ -9422,7 +9530,7 @@ function LibraryView({ components = [], onOpenComponent }) {
       placeholder: "\u641C\u7D22\u7528\u9014\u3001\u7EC4\u4EF6\u6216\u63D2\u4EF6\u5305\u540D\u2026",
       "aria-label": "\u641C\u7D22\u7EC4\u4EF6"
     }
-  ))), filtered.length === 0 ? /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-empty" }, "\u6CA1\u6709\u5339\u914D\u7684\u7EC4\u4EF6\u3002") : /* @__PURE__ */ import_react25.default.createElement("div", { className: "hb-grid" }, filtered.map((c) => /* @__PURE__ */ import_react25.default.createElement("button", { key: c.id, type: "button", className: "hb-lib-card", onClick: () => onOpenComponent(c.id) }, /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-task-card-top" }, /* @__PURE__ */ import_react25.default.createElement("span", null, c.id.toUpperCase(), " \xB7 ", c.domain), c.always && /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-badge is-running" }, "\u57FA\u7840\u5FC5\u9009")), /* @__PURE__ */ import_react25.default.createElement("strong", null, c.name), /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-purpose" }, EXAMPLES[c.id] || c.one_liner), /* @__PURE__ */ import_react25.default.createElement("span", { className: "hb-lib-more" }, "\u67E5\u770B\u7EC4\u4EF6 ", /* @__PURE__ */ import_react25.default.createElement(IconArrowUpRight, { size: 14, stroke: 1.75, className: "hb-icon" }))))));
+  ))), filtered.length === 0 ? /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-empty" }, "\u6CA1\u6709\u5339\u914D\u7684\u7EC4\u4EF6\u3002") : /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-grid" }, filtered.map((c) => /* @__PURE__ */ import_react26.default.createElement("button", { key: c.id, type: "button", className: "hb-lib-card", onClick: () => onOpenComponent(c.id) }, /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-task-card-top" }, /* @__PURE__ */ import_react26.default.createElement("span", null, c.id.toUpperCase(), " \xB7 ", c.domain), c.always && /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-badge is-running" }, "\u57FA\u7840\u5FC5\u9009")), /* @__PURE__ */ import_react26.default.createElement("strong", null, c.name), /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-purpose" }, EXAMPLES[c.id] || c.one_liner), /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-lib-more" }, "\u67E5\u770B\u7EC4\u4EF6 ", /* @__PURE__ */ import_react26.default.createElement(IconArrowUpRight, { size: 14, stroke: 1.75, className: "hb-icon" }))))));
 }
 
 // src/client/App.jsx
@@ -9453,18 +9561,18 @@ function recentDotClass(t) {
   return "is-muted";
 }
 function BrandGlyph() {
-  return /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-e1-brand-glyph", "aria-hidden": "true" }, /* @__PURE__ */ import_react26.default.createElement("svg", { width: "20", height: "20", viewBox: "0 0 24 24", fill: "none" }, /* @__PURE__ */ import_react26.default.createElement("path", { d: "M12 2.5L20.5 7.25V16.75L12 21.5L3.5 16.75V7.25L12 2.5Z", fill: "#2563EB" }), /* @__PURE__ */ import_react26.default.createElement("path", { d: "M12 2.5L20.5 7.25L12 12L3.5 7.25L12 2.5Z", fill: "#FFFFFF", fillOpacity: "0.22" }), /* @__PURE__ */ import_react26.default.createElement("path", { d: "M12 12V21.5L20.5 16.75V7.25L12 12Z", fill: "#0F172A", fillOpacity: "0.16" })));
+  return /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-e1-brand-glyph", "aria-hidden": "true" }, /* @__PURE__ */ import_react27.default.createElement("svg", { width: "20", height: "20", viewBox: "0 0 24 24", fill: "none" }, /* @__PURE__ */ import_react27.default.createElement("path", { d: "M12 2.5L20.5 7.25V16.75L12 21.5L3.5 16.75V7.25L12 2.5Z", fill: "#2563EB" }), /* @__PURE__ */ import_react27.default.createElement("path", { d: "M12 2.5L20.5 7.25L12 12L3.5 7.25L12 2.5Z", fill: "#FFFFFF", fillOpacity: "0.22" }), /* @__PURE__ */ import_react27.default.createElement("path", { d: "M12 12V21.5L20.5 16.75V7.25L12 12Z", fill: "#0F172A", fillOpacity: "0.16" })));
 }
 function App({ ctx, Portal }) {
-  const rootRef = (0, import_react26.useRef)(null);
-  const [shellWidth, setShellWidth] = (0, import_react26.useState)(1024);
-  const [shellHeight, setShellHeight] = (0, import_react26.useState)(760);
+  const rootRef = (0, import_react27.useRef)(null);
+  const [shellWidth, setShellWidth] = (0, import_react27.useState)(1024);
+  const [shellHeight, setShellHeight] = (0, import_react27.useState)(760);
   const isNarrow = shellWidth < 880;
-  const [leftOpen, setLeftOpen] = (0, import_react26.useState)(false);
-  const [leftOpenIntentSeq, setLeftOpenIntentSeq] = (0, import_react26.useState)(0);
-  const layoutMeasuredRef = (0, import_react26.useRef)(false);
-  const prevNarrowRef = (0, import_react26.useRef)(null);
-  (0, import_react26.useLayoutEffect)(() => {
+  const [leftOpen, setLeftOpen] = (0, import_react27.useState)(false);
+  const [leftOpenIntentSeq, setLeftOpenIntentSeq] = (0, import_react27.useState)(0);
+  const layoutMeasuredRef = (0, import_react27.useRef)(false);
+  const prevNarrowRef = (0, import_react27.useRef)(null);
+  (0, import_react27.useLayoutEffect)(() => {
     const el = rootRef.current;
     if (!el) return void 0;
     const measure = (w, h) => {
@@ -9491,14 +9599,14 @@ function App({ ctx, Portal }) {
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
-  const toggleLeft = (0, import_react26.useCallback)(() => {
+  const toggleLeft = (0, import_react27.useCallback)(() => {
     setLeftOpen((prev) => {
       const next = !prev;
       if (next) setLeftOpenIntentSeq((n) => n + 1);
       return next;
     });
   }, []);
-  return /* @__PURE__ */ import_react26.default.createElement("div", { ref: rootRef, className: "hb-root", lang: "zh-CN" }, /* @__PURE__ */ import_react26.default.createElement(PanelOverlayProvider, { rootRef }, /* @__PURE__ */ import_react26.default.createElement(
+  return /* @__PURE__ */ import_react27.default.createElement("div", { ref: rootRef, className: "hb-root", lang: "zh-CN" }, /* @__PURE__ */ import_react27.default.createElement(PanelOverlayProvider, { rootRef }, /* @__PURE__ */ import_react27.default.createElement(
     AppShell,
     {
       ctx,
@@ -9514,39 +9622,44 @@ function App({ ctx, Portal }) {
   )));
 }
 function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, setLeftOpen, toggleLeft, leftOpenIntentSeq }) {
-  const [bootstrap, setBootstrap] = (0, import_react26.useState)(null);
-  const [tasks, setTasks] = (0, import_react26.useState)([]);
-  const [view, setView] = (0, import_react26.useState)("home");
-  const [origin, setOrigin] = (0, import_react26.useState)("home");
-  const [selectedTaskId, setSelectedTaskId] = (0, import_react26.useState)(null);
-  const [taskStart, setTaskStart] = (0, import_react26.useState)("blueprint");
-  const [createdTask, setCreatedTask] = (0, import_react26.useState)(null);
-  const [createIntent, setCreateIntent] = (0, import_react26.useState)(null);
-  const [drawerComp, setDrawerComp] = (0, import_react26.useState)(null);
-  const [prefill, setPrefill] = (0, import_react26.useState)(null);
-  const [modelOpen, setModelOpen] = (0, import_react26.useState)(false);
-  const [tourOpen, setTourOpen] = (0, import_react26.useState)(false);
-  const [toast, setToast] = (0, import_react26.useState)(null);
-  const tourCheckedScopeRef = (0, import_react26.useRef)(null);
-  const [loadError, setLoadError] = (0, import_react26.useState)("");
-  const [renameTarget, setRenameTarget] = (0, import_react26.useState)(null);
-  const [deleteTarget, setDeleteTarget] = (0, import_react26.useState)(null);
-  const scrollRef = (0, import_react26.useRef)(null);
-  const modelTriggerRef = (0, import_react26.useRef)(null);
-  const modelMenuRef = (0, import_react26.useRef)(null);
-  const toastTimerRef = (0, import_react26.useRef)(null);
-  const taskRequestId = (0, import_react26.useRef)(0);
-  const tasksInFlightRef = (0, import_react26.useRef)(false);
-  const tasksQueuedRef = (0, import_react26.useRef)(false);
-  const settingsSeqRef = (0, import_react26.useRef)(0);
+  const [bootstrap, setBootstrap] = (0, import_react27.useState)(null);
+  const [tasks, setTasks] = (0, import_react27.useState)([]);
+  const [view, setView] = (0, import_react27.useState)("home");
+  const [origin, setOrigin] = (0, import_react27.useState)("home");
+  const [selectedTaskId, setSelectedTaskId] = (0, import_react27.useState)(null);
+  const [taskStart, setTaskStart] = (0, import_react27.useState)("blueprint");
+  const [createdTask, setCreatedTask] = (0, import_react27.useState)(null);
+  const [createIntent, setCreateIntent] = (0, import_react27.useState)(null);
+  const [drawerComp, setDrawerComp] = (0, import_react27.useState)(null);
+  const [prefill, setPrefill] = (0, import_react27.useState)(null);
+  const [modelOpen, setModelOpen] = (0, import_react27.useState)(false);
+  const [tourOpen, setTourOpen] = (0, import_react27.useState)(false);
+  const [updateInfo, setUpdateInfo] = (0, import_react27.useState)(null);
+  const [updateOpen, setUpdateOpen] = (0, import_react27.useState)(false);
+  const [checkingUpdate, setCheckingUpdate] = (0, import_react27.useState)(false);
+  const [dismissedUpdateVer, setDismissedUpdateVer] = (0, import_react27.useState)("");
+  const [toast, setToast] = (0, import_react27.useState)(null);
+  const tourCheckedScopeRef = (0, import_react27.useRef)(null);
+  const updateCheckedRef = (0, import_react27.useRef)(false);
+  const [loadError, setLoadError] = (0, import_react27.useState)("");
+  const [renameTarget, setRenameTarget] = (0, import_react27.useState)(null);
+  const [deleteTarget, setDeleteTarget] = (0, import_react27.useState)(null);
+  const scrollRef = (0, import_react27.useRef)(null);
+  const modelTriggerRef = (0, import_react27.useRef)(null);
+  const modelMenuRef = (0, import_react27.useRef)(null);
+  const toastTimerRef = (0, import_react27.useRef)(null);
+  const taskRequestId = (0, import_react27.useRef)(0);
+  const tasksInFlightRef = (0, import_react27.useRef)(false);
+  const tasksQueuedRef = (0, import_react27.useRef)(false);
+  const settingsSeqRef = (0, import_react27.useRef)(0);
   useTopEscape(Boolean(isNarrow && leftOpen), () => setLeftOpen(false));
   useTopEscape(modelOpen, () => setModelOpen(false));
-  const notify = (0, import_react26.useCallback)((message, error = false) => {
+  const notify = (0, import_react27.useCallback)((message, error = false) => {
     setToast({ message, error });
     if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
     toastTimerRef.current = setTimeout(() => setToast(null), error ? 5500 : 3200);
   }, []);
-  const refreshBootstrap = (0, import_react26.useCallback)(async () => {
+  const refreshBootstrap = (0, import_react27.useCallback)(async () => {
     const seq = settingsSeqRef.current;
     const data = await apiGet("/bootstrap");
     if (seq !== settingsSeqRef.current) return data;
@@ -9554,7 +9667,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
     setBootstrap(data);
     return data;
   }, []);
-  const refreshTasks = (0, import_react26.useCallback)(async () => {
+  const refreshTasks = (0, import_react27.useCallback)(async () => {
     if (tasksInFlightRef.current) {
       tasksQueuedRef.current = true;
       return null;
@@ -9576,7 +9689,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       }
     }
   }, []);
-  (0, import_react26.useEffect)(() => {
+  (0, import_react27.useEffect)(() => {
     let active2 = true;
     refreshBootstrap().catch((err) => {
       if (active2) setLoadError(err.message || "\u65E0\u6CD5\u8FDE\u63A5\u5230\u5DE5\u4F5C\u53F0\u670D\u52A1\u3002");
@@ -9585,7 +9698,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       active2 = false;
     };
   }, [refreshBootstrap]);
-  (0, import_react26.useEffect)(() => {
+  (0, import_react27.useEffect)(() => {
     const onDown = (e) => {
       if (modelTriggerRef.current?.contains(e.target) || modelMenuRef.current?.contains(e.target)) return;
       setModelOpen(false);
@@ -9593,14 +9706,14 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
     document.addEventListener("mousedown", onDown);
     return () => document.removeEventListener("mousedown", onDown);
   }, []);
-  (0, import_react26.useEffect)(() => {
+  (0, import_react27.useEffect)(() => {
     if (!leftOpen) setModelOpen(false);
   }, [leftOpen]);
-  (0, import_react26.useEffect)(() => () => {
+  (0, import_react27.useEffect)(() => () => {
     if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
   }, []);
   const busy = tasks.some((t) => t.status === "running" || t.status === "stopping");
-  (0, import_react26.useEffect)(() => {
+  (0, import_react27.useEffect)(() => {
     const refresh = () => {
       if (!document.hidden) refreshTasks().catch(() => {
       });
@@ -9613,7 +9726,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       document.removeEventListener("visibilitychange", refresh);
     };
   }, [busy, view, refreshTasks]);
-  (0, import_react26.useEffect)(() => {
+  (0, import_react27.useEffect)(() => {
     let refreshTimer = null;
     const scheduleRefresh = () => {
       if (refreshTimer) return;
@@ -9636,16 +9749,16 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       unsub();
     };
   }, [refreshTasks]);
-  (0, import_react26.useEffect)(() => {
+  (0, import_react27.useEffect)(() => {
     scrollRef.current?.scrollTo(0, 0);
   }, [view, selectedTaskId]);
-  const closeComponent = (0, import_react26.useCallback)(() => setDrawerComp(null), []);
-  const navigate = (0, import_react26.useCallback)((nextView) => {
+  const closeComponent = (0, import_react27.useCallback)(() => setDrawerComp(null), []);
+  const navigate = (0, import_react27.useCallback)((nextView) => {
     setView(nextView);
     if (isNarrow) setLeftOpen(false);
     scrollRef.current?.scrollTo(0, 0);
   }, [isNarrow]);
-  const startCreate = (0, import_react26.useCallback)((mode = "direct", opts = {}) => {
+  const startCreate = (0, import_react27.useCallback)((mode = "direct", opts = {}) => {
     if (opts.prefill) {
       setPrefill({ ...opts.prefill, _ts: Date.now() });
     }
@@ -9654,7 +9767,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
     if (isNarrow) setLeftOpen(false);
     scrollRef.current?.scrollTo(0, 0);
   }, [isNarrow]);
-  const handleTasksDeleted = (0, import_react26.useCallback)(async (deletedIds = []) => {
+  const handleTasksDeleted = (0, import_react27.useCallback)(async (deletedIds = []) => {
     const removed = new Set(deletedIds);
     const fresh = await refreshTasks().catch(() => null);
     if (view === "task" && selectedTaskId && removed.has(selectedTaskId)) {
@@ -9663,7 +9776,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       setView(remaining.length > 0 ? "history" : "home");
     }
   }, [refreshTasks, view, selectedTaskId, tasks]);
-  const openTask = (0, import_react26.useCallback)((id, created = null, section = "blueprint") => {
+  const openTask = (0, import_react27.useCallback)((id, created = null, section = "blueprint") => {
     setTaskStart(section);
     setCreatedTask(created);
     if (view !== "task") setOrigin(view);
@@ -9682,10 +9795,10 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       notify(err.message, true);
     }
   };
-  const allGroups = (0, import_react26.useMemo)(() => groupBlueprints(tasks), [tasks]);
-  const recentGroups = (0, import_react26.useMemo)(() => allGroups.slice(0, 8), [allGroups]);
+  const allGroups = (0, import_react27.useMemo)(() => groupBlueprints(tasks), [tasks]);
+  const recentGroups = (0, import_react27.useMemo)(() => allGroups.slice(0, 8), [allGroups]);
   const totalGroups = allGroups.length;
-  const duplicateRecentKeys = (0, import_react26.useMemo)(() => {
+  const duplicateRecentKeys = (0, import_react27.useMemo)(() => {
     const counts = /* @__PURE__ */ new Map();
     for (const group of recentGroups) {
       const t = group[0];
@@ -9700,26 +9813,68 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
   const routeLabel = route?.model || "\u672A\u914D\u7F6E\u6A21\u578B";
   const storageScopeKey = bootstrap?.storageScopeKey || null;
   const menuMaxHeight = Math.max(160, Math.min(360, (shellHeight || 760) - 76));
-  (0, import_react26.useEffect)(() => {
+  (0, import_react27.useEffect)(() => {
     if (!storageScopeKey || tourCheckedScopeRef.current === storageScopeKey) return;
     tourCheckedScopeRef.current = storageScopeKey;
     if (!hasSeenOnboarding(void 0, storageScopeKey)) {
       setTourOpen(true);
     }
   }, [storageScopeKey]);
-  const closeTour = (0, import_react26.useCallback)(() => {
+  const closeTour = (0, import_react27.useCallback)(() => {
     setTourOpen(false);
     if (storageScopeKey) markOnboardingSeen(void 0, storageScopeKey);
   }, [storageScopeKey]);
-  const replayTour = (0, import_react26.useCallback)(() => {
+  const replayTour = (0, import_react27.useCallback)(() => {
     setModelOpen(false);
     setTourOpen(true);
   }, []);
+  (0, import_react27.useEffect)(() => {
+    if (!storageScopeKey) return;
+    try {
+      setDismissedUpdateVer(localStorage.getItem(`hb_update_dismissed_v1:${storageScopeKey}`) || "");
+    } catch {
+      setDismissedUpdateVer("");
+    }
+    if (updateCheckedRef.current) return;
+    updateCheckedRef.current = true;
+    apiGet("/version-check").then((res) => {
+      if (res && typeof res === "object") setUpdateInfo(res);
+    }).catch(() => {
+    });
+  }, [storageScopeKey]);
+  const recheckUpdate = (0, import_react27.useCallback)(async () => {
+    setCheckingUpdate(true);
+    try {
+      const res = await apiGet("/version-check?force=1");
+      if (res && typeof res === "object") {
+        setUpdateInfo(res);
+        if (res.hasUpdate) notify(`\u68C0\u6D4B\u5230\u65B0\u7248\u672C v${res.latestVersion}`);
+        else if (res.ok) notify(`\u5F53\u524D v${res.currentVersion} \u5DF2\u662F\u6700\u65B0\u7248\u672C`);
+        else notify("\u6682\u65F6\u65E0\u6CD5\u8FDE\u63A5\u5230\u66F4\u65B0\u6E90\uFF0C\u8BF7\u7A0D\u540E\u91CD\u8BD5\u3002", true);
+      }
+    } catch {
+      notify("\u6682\u65F6\u65E0\u6CD5\u8FDE\u63A5\u5230\u66F4\u65B0\u6E90\uFF0C\u8BF7\u7A0D\u540E\u91CD\u8BD5\u3002", true);
+    } finally {
+      setCheckingUpdate(false);
+    }
+  }, [notify]);
+  const dismissUpdateVersion = (0, import_react27.useCallback)((ver) => {
+    const clean = String(ver || "").trim();
+    setDismissedUpdateVer(clean);
+    if (!storageScopeKey) return;
+    try {
+      localStorage.setItem(`hb_update_dismissed_v1:${storageScopeKey}`, clean);
+    } catch {
+    }
+  }, [storageScopeKey]);
+  const showUpdateBadge = Boolean(
+    updateInfo?.hasUpdate && updateInfo.latestVersion && dismissedUpdateVer !== updateInfo.latestVersion
+  );
   const activeNav = view === "task" ? origin : view;
   const pageTitle = view === "home" ? "\u5DE5\u4F5C\u53F0\u9996\u9875" : view === "history" ? "\u6211\u7684\u84DD\u56FE" : view === "library" ? "\u80FD\u529B\u767E\u79D1" : "\u65B0\u5EFA\u84DD\u56FE";
   const renderSidebarModelMenu = () => {
     if (!modelOpen || !leftOpen) return null;
-    return /* @__PURE__ */ import_react26.default.createElement(
+    return /* @__PURE__ */ import_react27.default.createElement(
       "div",
       {
         ref: modelMenuRef,
@@ -9728,20 +9883,20 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
         "aria-label": "\u9009\u62E9\u5DE5\u4F5C\u53F0\u6A21\u578B",
         style: { maxHeight: menuMaxHeight }
       },
-      /* @__PURE__ */ import_react26.default.createElement(
+      /* @__PURE__ */ import_react27.default.createElement(
         "button",
         {
           type: "button",
           className: `hb-menu-item ${!bootstrap?.modelOverride ? "is-selected" : ""}`,
           onClick: () => selectModel(null)
         },
-        /* @__PURE__ */ import_react26.default.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ import_react26.default.createElement("div", null, "\u8DDF\u968F DSH \u9ED8\u8BA4\u6A21\u578B"), defRoute && /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-menu-sub" }, defRoute.provider, "/", defRoute.model)),
-        !bootstrap?.modelOverride && /* @__PURE__ */ import_react26.default.createElement(CheckIcon, null)
+        /* @__PURE__ */ import_react27.default.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ import_react27.default.createElement("div", null, "\u8DDF\u968F DSH \u9ED8\u8BA4\u6A21\u578B"), defRoute && /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-menu-sub" }, defRoute.provider, "/", defRoute.model)),
+        !bootstrap?.modelOverride && /* @__PURE__ */ import_react27.default.createElement(CheckIcon, null)
       ),
-      /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-menu-sep" }),
-      providers.length === 0 ? /* @__PURE__ */ import_react26.default.createElement("div", { style: { padding: "10px 12px", fontSize: 12, color: "var(--hb-text-3)" } }, "\u6682\u65E0\u53EF\u7528\u6A21\u578B\uFF0C\u8BF7\u6309 ", /* @__PURE__ */ import_react26.default.createElement("strong", null, "\u2318,"), " \u6253\u5F00 DSH\u300C\u8BBE\u7F6E \u2192 \u6A21\u578B\u300D\u914D\u7F6E\u3002") : providers.map((p) => /* @__PURE__ */ import_react26.default.createElement(import_react26.default.Fragment, { key: p.provider }, /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-menu-group" }, p.name), p.models.map((m) => {
+      /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-menu-sep" }),
+      providers.length === 0 ? /* @__PURE__ */ import_react27.default.createElement("div", { style: { padding: "10px 12px", fontSize: 12, color: "var(--hb-text-3)" } }, "\u6682\u65E0\u53EF\u7528\u6A21\u578B\uFF0C\u8BF7\u6309 ", /* @__PURE__ */ import_react27.default.createElement("strong", null, "\u2318,"), " \u6253\u5F00 DSH\u300C\u8BBE\u7F6E \u2192 \u6A21\u578B\u300D\u914D\u7F6E\u3002") : providers.map((p) => /* @__PURE__ */ import_react27.default.createElement(import_react27.default.Fragment, { key: p.provider }, /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-menu-group" }, p.name), p.models.map((m) => {
         const selected = bootstrap?.modelOverride?.provider === p.provider && bootstrap?.modelOverride?.model === m.id;
-        return /* @__PURE__ */ import_react26.default.createElement(
+        return /* @__PURE__ */ import_react27.default.createElement(
           "button",
           {
             key: `${p.provider}/${m.id}`,
@@ -9749,20 +9904,20 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
             className: `hb-menu-item ${selected ? "is-selected" : ""}`,
             onClick: () => selectModel({ provider: p.provider, model: m.id })
           },
-          /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-trunc" }, m.name),
-          selected && /* @__PURE__ */ import_react26.default.createElement(CheckIcon, null)
+          /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-trunc" }, m.name),
+          selected && /* @__PURE__ */ import_react27.default.createElement(CheckIcon, null)
         );
       })))
     );
   };
-  return /* @__PURE__ */ import_react26.default.createElement(import_react26.default.Fragment, null, isNarrow && leftOpen && /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-scrim is-left", "aria-hidden": "true", onClick: () => setLeftOpen(false) }), /* @__PURE__ */ import_react26.default.createElement(
+  return /* @__PURE__ */ import_react27.default.createElement(import_react27.default.Fragment, null, isNarrow && leftOpen && /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-scrim is-left", "aria-hidden": "true", onClick: () => setLeftOpen(false) }), /* @__PURE__ */ import_react27.default.createElement(
     "aside",
     {
       className: `hb-e1-left-rail ${leftOpen ? "is-open" : "is-closed"} ${isNarrow ? "is-overlay" : "is-docked"}`,
       "aria-label": "\u84DD\u56FE\u5BFC\u822A\u680F",
       "aria-hidden": !leftOpen
     },
-    /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-left-inner" }, /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-left-brand-row" }, /* @__PURE__ */ import_react26.default.createElement(
+    /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-left-inner" }, /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-left-brand-row" }, /* @__PURE__ */ import_react27.default.createElement(
       "button",
       {
         type: "button",
@@ -9771,9 +9926,9 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
         tabIndex: leftOpen ? 0 : -1,
         onClick: () => navigate("home")
       },
-      /* @__PURE__ */ import_react26.default.createElement(BrandGlyph, null),
-      /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-brand-text" }, "\u4EA7\u54C1\u84DD\u56FE")
-    ), /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-brand-tools" }, /* @__PURE__ */ import_react26.default.createElement(
+      /* @__PURE__ */ import_react27.default.createElement(BrandGlyph, null),
+      /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-brand-text" }, "\u4EA7\u54C1\u84DD\u56FE")
+    ), /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-brand-tools" }, /* @__PURE__ */ import_react27.default.createElement(
       "button",
       {
         type: "button",
@@ -9783,8 +9938,8 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
         tabIndex: leftOpen ? 0 : -1,
         onClick: replayTour
       },
-      /* @__PURE__ */ import_react26.default.createElement(IconHelpCircle, { size: 16, stroke: 1.75, className: "hb-icon" })
-    ), /* @__PURE__ */ import_react26.default.createElement(
+      /* @__PURE__ */ import_react27.default.createElement(IconHelpCircle, { size: 16, stroke: 1.75, className: "hb-icon" })
+    ), /* @__PURE__ */ import_react27.default.createElement(
       "button",
       {
         type: "button",
@@ -9794,8 +9949,8 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
         tabIndex: leftOpen ? 0 : -1,
         onClick: () => setLeftOpen(false)
       },
-      /* @__PURE__ */ import_react26.default.createElement(IconLayoutSidebarLeftCollapse, { size: 16, stroke: 1.75, className: "hb-icon" })
-    ))), /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-left-cta", "data-tour": "new-btn" }, /* @__PURE__ */ import_react26.default.createElement(
+      /* @__PURE__ */ import_react27.default.createElement(IconLayoutSidebarLeftCollapse, { size: 16, stroke: 1.75, className: "hb-icon" })
+    ))), /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-left-cta", "data-tour": "new-btn" }, /* @__PURE__ */ import_react27.default.createElement(
       "button",
       {
         type: "button",
@@ -9804,15 +9959,15 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
         tabIndex: leftOpen ? 0 : -1,
         onClick: () => startCreate("direct")
       },
-      /* @__PURE__ */ import_react26.default.createElement(IconPlus, { size: 16, stroke: 1.75, className: "hb-icon" }),
-      /* @__PURE__ */ import_react26.default.createElement("span", null, "\u65B0\u5EFA\u84DD\u56FE")
-    )), /* @__PURE__ */ import_react26.default.createElement("nav", { className: "hb-e1-left-nav", "aria-label": "\u4E3B\u5BFC\u822A", "data-tour": "nav-group" }, [
+      /* @__PURE__ */ import_react27.default.createElement(IconPlus, { size: 16, stroke: 1.75, className: "hb-icon" }),
+      /* @__PURE__ */ import_react27.default.createElement("span", null, "\u65B0\u5EFA\u84DD\u56FE")
+    )), /* @__PURE__ */ import_react27.default.createElement("nav", { className: "hb-e1-left-nav", "aria-label": "\u4E3B\u5BFC\u822A", "data-tour": "nav-group" }, [
       ["home", "\u5DE5\u4F5C\u53F0\u9996\u9875", IconHome, null],
       ["history", "\u6211\u7684\u84DD\u56FE", IconStack2, totalGroups || null],
       ["library", "\u80FD\u529B\u767E\u79D1", IconBook2, `${bootstrap?.components?.length || 17} \u9879`]
     ].map(([id, label, Icon, badge]) => {
       const current = activeNav === id && view !== "task";
-      return /* @__PURE__ */ import_react26.default.createElement(
+      return /* @__PURE__ */ import_react27.default.createElement(
         "button",
         {
           key: id,
@@ -9822,11 +9977,11 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
           tabIndex: leftOpen ? 0 : -1,
           onClick: () => navigate(id)
         },
-        /* @__PURE__ */ import_react26.default.createElement(Icon, { size: 16, stroke: 1.75, className: "hb-icon" }),
-        /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-e1-nav-label" }, label),
-        badge !== null && /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-e1-nav-badge" }, badge)
+        /* @__PURE__ */ import_react27.default.createElement(Icon, { size: 16, stroke: 1.75, className: "hb-icon" }),
+        /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-e1-nav-label" }, label),
+        badge !== null && /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-e1-nav-badge" }, badge)
       );
-    })), /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-left-section" }, /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-left-sec-head" }, /* @__PURE__ */ import_react26.default.createElement("span", null, "\u6700\u8FD1\u84DD\u56FE"), totalGroups > recentGroups.length && /* @__PURE__ */ import_react26.default.createElement("button", { type: "button", tabIndex: leftOpen ? 0 : -1, onClick: () => navigate("history") }, "\u5168\u90E8")), /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-recent-list" }, recentGroups.length === 0 ? /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-recent-empty" }, "\u8FD8\u6CA1\u6709\u84DD\u56FE\uFF0C\u70B9\u4E0A\u65B9\u65B0\u5EFA\u4E00\u4E2A\u60F3\u6CD5") : recentGroups.map((group) => {
+    })), /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-left-section" }, /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-left-sec-head" }, /* @__PURE__ */ import_react27.default.createElement("span", null, "\u6700\u8FD1\u84DD\u56FE"), totalGroups > recentGroups.length && /* @__PURE__ */ import_react27.default.createElement("button", { type: "button", tabIndex: leftOpen ? 0 : -1, onClick: () => navigate("history") }, "\u5168\u90E8")), /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-recent-list" }, recentGroups.length === 0 ? /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-recent-empty" }, "\u8FD8\u6CA1\u6709\u84DD\u56FE\uFF0C\u70B9\u4E0A\u65B9\u65B0\u5EFA\u4E00\u4E2A\u60F3\u6CD5") : recentGroups.map((group) => {
       const t = group[0];
       const viewed = view === "task" ? group.find((g) => g.id === selectedTaskId) : null;
       const isSelected = Boolean(viewed);
@@ -9849,7 +10004,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
         t.id
       ].filter(Boolean).join(" \xB7 ");
       const isLive = activeItem.status === "running" || activeItem.status === "stopping";
-      return /* @__PURE__ */ import_react26.default.createElement("div", { key: t.id, className: `hb-e1-recent-row ${isSelected ? "is-active" : ""}${!isLive ? " has-actions" : ""}` }, /* @__PURE__ */ import_react26.default.createElement(
+      return /* @__PURE__ */ import_react27.default.createElement("div", { key: t.id, className: `hb-e1-recent-row ${isSelected ? "is-active" : ""}${!isLive ? " has-actions" : ""}` }, /* @__PURE__ */ import_react27.default.createElement(
         "button",
         {
           type: "button",
@@ -9858,10 +10013,10 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
           tabIndex: leftOpen ? 0 : -1,
           onClick: () => openTask(t.id)
         },
-        /* @__PURE__ */ import_react26.default.createElement("span", { className: `hb-e1-status-dot ${dotCls}`, "aria-hidden": "true" }),
-        /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-e1-recent-copy" }, /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-e1-recent-title" }, shortTitle(t)), subParts.length > 0 && /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-e1-recent-sub" }, subParts.join(" \xB7 "))),
-        /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-e1-ver-tag" }, "V", t.revision || 1)
-      ), !isLive && /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-recent-actions" }, /* @__PURE__ */ import_react26.default.createElement(
+        /* @__PURE__ */ import_react27.default.createElement("span", { className: `hb-e1-status-dot ${dotCls}`, "aria-hidden": "true" }),
+        /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-e1-recent-copy" }, /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-e1-recent-title" }, shortTitle(t)), subParts.length > 0 && /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-e1-recent-sub" }, subParts.join(" \xB7 "))),
+        /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-e1-ver-tag" }, "V", t.revision || 1)
+      ), !isLive && /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-recent-actions" }, /* @__PURE__ */ import_react27.default.createElement(
         "button",
         {
           type: "button",
@@ -9874,8 +10029,8 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
             setRenameTarget({ task: activeItem, group });
           }
         },
-        /* @__PURE__ */ import_react26.default.createElement(IconPencil, { size: 14, stroke: 1.75, className: "hb-icon" })
-      ), /* @__PURE__ */ import_react26.default.createElement(
+        /* @__PURE__ */ import_react27.default.createElement(IconPencil, { size: 14, stroke: 1.75, className: "hb-icon" })
+      ), /* @__PURE__ */ import_react27.default.createElement(
         "button",
         {
           type: "button",
@@ -9888,13 +10043,28 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
             setDeleteTarget({ task: activeItem, group });
           }
         },
-        /* @__PURE__ */ import_react26.default.createElement(IconTrash, { size: 14, stroke: 1.75, className: "hb-icon" })
+        /* @__PURE__ */ import_react27.default.createElement(IconTrash, { size: 14, stroke: 1.75, className: "hb-icon" })
       )));
-    }))), /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-left-foot", "data-tour": "model-switcher" }, /* @__PURE__ */ import_react26.default.createElement(
+    }))), /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-left-foot" }, showUpdateBadge && /* @__PURE__ */ import_react27.default.createElement(
+      "button",
+      {
+        type: "button",
+        className: "hb-e1-update-pill",
+        tabIndex: leftOpen ? 0 : -1,
+        title: `\u53D1\u73B0\u65B0\u7248\u672C v${updateInfo.latestVersion}\uFF0C\u70B9\u51FB\u67E5\u770B\u4E00\u952E\u5347\u7EA7\u65B9\u5F0F`,
+        onClick: () => {
+          setModelOpen(false);
+          setUpdateOpen(true);
+        }
+      },
+      /* @__PURE__ */ import_react27.default.createElement(IconArrowUpCircle, { size: 14, stroke: 1.75, className: "hb-icon" }),
+      /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-trunc" }, "\u53D1\u73B0\u65B0\u7248\u672C v", updateInfo.latestVersion)
+    ), /* @__PURE__ */ import_react27.default.createElement(
       "button",
       {
         ref: modelTriggerRef,
         type: "button",
+        "data-tour": "model-switcher",
         className: `hb-e1-model-trigger${modelOpen ? " is-open" : ""}`,
         "aria-haspopup": "menu",
         "aria-expanded": modelOpen,
@@ -9906,11 +10076,11 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
           });
         }
       },
-      /* @__PURE__ */ import_react26.default.createElement("span", { className: `hb-e1-foot-dot ${route ? "" : "is-warn"}`, "aria-hidden": "true" }),
-      /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-trunc" }, routeLabel),
-      /* @__PURE__ */ import_react26.default.createElement(IconSelector, { size: 14, stroke: 1.75, className: "hb-icon hb-e1-model-chev" })
+      /* @__PURE__ */ import_react27.default.createElement("span", { className: `hb-e1-foot-dot ${route ? "" : "is-warn"}`, "aria-hidden": "true" }),
+      /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-trunc" }, routeLabel),
+      /* @__PURE__ */ import_react27.default.createElement(IconSelector, { size: 14, stroke: 1.75, className: "hb-icon hb-e1-model-chev" })
     )))
-  ), renderSidebarModelMenu(), /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-e1-workspace" }, view !== "task" ? /* @__PURE__ */ import_react26.default.createElement(import_react26.default.Fragment, null, /* @__PURE__ */ import_react26.default.createElement("header", { className: "hb-topbar" }, /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-topbar-left" }, (!leftOpen || isNarrow) && /* @__PURE__ */ import_react26.default.createElement(
+  ), renderSidebarModelMenu(), /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-e1-workspace" }, view !== "task" ? /* @__PURE__ */ import_react27.default.createElement(import_react27.default.Fragment, null, /* @__PURE__ */ import_react27.default.createElement("header", { className: "hb-topbar" }, /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-topbar-left" }, (!leftOpen || isNarrow) && /* @__PURE__ */ import_react27.default.createElement(
     "button",
     {
       type: "button",
@@ -9919,8 +10089,8 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       title: "\u5C55\u5F00\u5BFC\u822A\u680F",
       onClick: toggleLeft
     },
-    /* @__PURE__ */ import_react26.default.createElement(IconLayoutSidebarLeftExpand, { size: 16, stroke: 1.75, className: "hb-icon" })
-  ), /* @__PURE__ */ import_react26.default.createElement("span", { className: "hb-topbar-crumb" }, pageTitle))), /* @__PURE__ */ import_react26.default.createElement("main", { ref: scrollRef, className: "hb-scroll", "data-view": view }, loadError && /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-container" }, /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-banner is-err hb-busy", role: "alert" }, /* @__PURE__ */ import_react26.default.createElement("span", null, loadError), /* @__PURE__ */ import_react26.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => refreshBootstrap().catch((err) => setLoadError(err.message)) }, "\u91CD\u65B0\u8FDE\u63A5"))), view === "home" && (storageScopeKey ? /* @__PURE__ */ import_react26.default.createElement(
+    /* @__PURE__ */ import_react27.default.createElement(IconLayoutSidebarLeftExpand, { size: 16, stroke: 1.75, className: "hb-icon" })
+  ), /* @__PURE__ */ import_react27.default.createElement("span", { className: "hb-topbar-crumb" }, pageTitle))), /* @__PURE__ */ import_react27.default.createElement("main", { ref: scrollRef, className: "hb-scroll", "data-view": view }, loadError && /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-container" }, /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-banner is-err hb-busy", role: "alert" }, /* @__PURE__ */ import_react27.default.createElement("span", null, loadError), /* @__PURE__ */ import_react27.default.createElement("button", { type: "button", className: "hb-btn hb-btn-sm", onClick: () => refreshBootstrap().catch((err) => setLoadError(err.message)) }, "\u91CD\u65B0\u8FDE\u63A5"))), view === "home" && (storageScopeKey ? /* @__PURE__ */ import_react27.default.createElement(
     HomeView,
     {
       key: storageScopeKey,
@@ -9939,7 +10109,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       onDeleteGroup: (task, group) => setDeleteTarget({ task, group }),
       onNotify: notify
     }
-  ) : !loadError ? /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-start" }, /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-empty" }, "\u6B63\u5728\u52A0\u8F7D\u5DE5\u4F5C\u53F0\u914D\u7F6E\u2026")) : null), view === "new" && (storageScopeKey ? /* @__PURE__ */ import_react26.default.createElement(
+  ) : !loadError ? /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-start" }, /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-empty" }, "\u6B63\u5728\u52A0\u8F7D\u5DE5\u4F5C\u53F0\u914D\u7F6E\u2026")) : null), view === "new" && (storageScopeKey ? /* @__PURE__ */ import_react27.default.createElement(
     CreateView,
     {
       key: storageScopeKey,
@@ -9960,7 +10130,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       onNavigate: navigate,
       onNotify: notify
     }
-  ) : !loadError ? /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-start" }, /* @__PURE__ */ import_react26.default.createElement("div", { className: "hb-empty" }, "\u6B63\u5728\u52A0\u8F7D\u5DE5\u4F5C\u53F0\u914D\u7F6E\u2026")) : null), view === "history" && /* @__PURE__ */ import_react26.default.createElement(
+  ) : !loadError ? /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-start" }, /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-empty" }, "\u6B63\u5728\u52A0\u8F7D\u5DE5\u4F5C\u53F0\u914D\u7F6E\u2026")) : null), view === "history" && /* @__PURE__ */ import_react27.default.createElement(
     HistoryView,
     {
       tasks,
@@ -9973,13 +10143,13 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       onTasksDeleted: handleTasksDeleted,
       onNotify: notify
     }
-  ), view === "library" && /* @__PURE__ */ import_react26.default.createElement(
+  ), view === "library" && /* @__PURE__ */ import_react27.default.createElement(
     LibraryView,
     {
       components: bootstrap?.components || [],
       onOpenComponent: setDrawerComp
     }
-  ))) : selectedTaskId && /* @__PURE__ */ import_react26.default.createElement(
+  ))) : selectedTaskId && /* @__PURE__ */ import_react27.default.createElement(
     DetailView,
     {
       ctx,
@@ -10005,7 +10175,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       onNotify: notify,
       Portal
     }
-  )), renameTarget && /* @__PURE__ */ import_react26.default.createElement(
+  )), renameTarget && /* @__PURE__ */ import_react27.default.createElement(
     RenameTaskDialog,
     {
       task: renameTarget.task,
@@ -10017,7 +10187,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       },
       onNotify: notify
     }
-  ), deleteTarget && /* @__PURE__ */ import_react26.default.createElement(
+  ), deleteTarget && /* @__PURE__ */ import_react27.default.createElement(
     DeleteTaskDialog,
     {
       task: deleteTarget.task,
@@ -10027,7 +10197,17 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       onDeleted: handleTasksDeleted,
       onNotify: notify
     }
-  ), /* @__PURE__ */ import_react26.default.createElement(OnboardingTour, { open: tourOpen, onClose: closeTour }), /* @__PURE__ */ import_react26.default.createElement(
+  ), updateOpen && updateInfo && /* @__PURE__ */ import_react27.default.createElement(
+    UpdateDialog,
+    {
+      info: updateInfo,
+      checking: checkingUpdate,
+      onRecheck: recheckUpdate,
+      onDismissVersion: dismissUpdateVersion,
+      onClose: () => setUpdateOpen(false),
+      onNotify: notify
+    }
+  ), /* @__PURE__ */ import_react27.default.createElement(OnboardingTour, { open: tourOpen, onClose: closeTour }), /* @__PURE__ */ import_react27.default.createElement(
     ComponentDrawer,
     {
       componentId: drawerComp,
@@ -10035,13 +10215,13 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
       onNotify: notify,
       Portal
     }
-  ), toast && /* @__PURE__ */ import_react26.default.createElement("div", { className: `hb-toast ${toast.error ? "is-err" : ""}`, role: "status", "aria-live": "polite" }, toast.message));
+  ), toast && /* @__PURE__ */ import_react27.default.createElement("div", { className: `hb-toast ${toast.error ? "is-err" : ""}`, role: "status", "aria-live": "polite" }, toast.message));
 }
 
 // src/client/index.jsx
 var PANEL_ID = "harness-blueprint";
 var STYLE_ATTR = "dsh-harness-blueprint";
-var PanelBoundary = class extends import_react27.default.Component {
+var PanelBoundary = class extends import_react28.default.Component {
   constructor(props) {
     super(props);
     this.state = { error: null };
@@ -10051,7 +10231,7 @@ var PanelBoundary = class extends import_react27.default.Component {
   }
   render() {
     if (this.state.error) {
-      return /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-root", style: { alignItems: "center", justifyContent: "center", padding: 32 } }, /* @__PURE__ */ import_react27.default.createElement("div", { className: "hb-card", style: { maxWidth: 440, padding: 24, textAlign: "center" } }, /* @__PURE__ */ import_react27.default.createElement("h2", { style: { margin: "0 0 8px", fontSize: 17 } }, "\u84DD\u56FE\u5DE5\u4F5C\u53F0\u9047\u5230\u5F02\u5E38"), /* @__PURE__ */ import_react27.default.createElement("p", { className: "hb-meta-muted", style: { margin: "0 0 16px" } }, String(this.state.error?.message || this.state.error)), /* @__PURE__ */ import_react27.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary", onClick: () => this.setState({ error: null }) }, "\u91CD\u8BD5")));
+      return /* @__PURE__ */ import_react28.default.createElement("div", { className: "hb-root", style: { alignItems: "center", justifyContent: "center", padding: 32 } }, /* @__PURE__ */ import_react28.default.createElement("div", { className: "hb-card", style: { maxWidth: 440, padding: 24, textAlign: "center" } }, /* @__PURE__ */ import_react28.default.createElement("h2", { style: { margin: "0 0 8px", fontSize: 17 } }, "\u84DD\u56FE\u5DE5\u4F5C\u53F0\u9047\u5230\u5F02\u5E38"), /* @__PURE__ */ import_react28.default.createElement("p", { className: "hb-meta-muted", style: { margin: "0 0 16px" } }, String(this.state.error?.message || this.state.error)), /* @__PURE__ */ import_react28.default.createElement("button", { type: "button", className: "hb-btn hb-btn-primary", onClick: () => this.setState({ error: null }) }, "\u91CD\u8BD5")));
     }
     return this.props.children;
   }
@@ -14231,9 +14411,37 @@ function apply(ctx) {
 
 .hb-e1-left-foot {
   flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
   padding-top: 8px;
   border-top: 1px solid var(--hb-hair);
   min-width: 0;
+}
+.hb-e1-update-pill {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 9px;
+  border-radius: 8px;
+  border: 1px solid var(--hb-accent-ring);
+  background: var(--hb-accent-soft);
+  color: var(--hb-accent);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  min-width: 0;
+  transition: background-color 0.15s var(--hb-ease), border-color 0.15s var(--hb-ease);
+}
+.hb-e1-update-pill:hover {
+  border-color: var(--hb-accent);
+  background: color-mix(in srgb, var(--hb-accent) 14%, transparent);
+}
+.hb-e1-update-pill .hb-trunc {
+  flex: 1 1 auto;
 }
 .hb-e1-model-trigger {
   width: 100%;
@@ -17459,6 +17667,126 @@ function apply(ctx) {
   align-items: center;
   gap: 6px;
 }
+
+/* --- 20. Plugin Update Dialog --- */
+.hb-update-dialog {
+  width: min(520px, 94%);
+}
+.hb-update-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.hb-update-ver-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hb-update-ver-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: 999px;
+  border: 1px solid var(--hb-border);
+  background: var(--hb-surface-2);
+  color: var(--hb-text-2);
+  font-family: var(--hb-mono);
+  font-size: 12px;
+  font-weight: 600;
+}
+.hb-update-ver-pill.is-new {
+  border-color: var(--hb-accent-ring);
+  background: var(--hb-accent-soft);
+  color: var(--hb-accent);
+}
+.hb-update-ver-arrow {
+  color: var(--hb-text-3);
+}
+.hb-update-link {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--hb-accent);
+  text-decoration: none;
+}
+.hb-update-link:hover {
+  text-decoration: underline;
+}
+.hb-update-notes {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--hb-hair);
+  background: var(--hb-surface-2);
+  color: var(--hb-text-2);
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  max-height: 150px;
+  overflow-y: auto;
+}
+.hb-update-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.hb-update-section > strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--hb-text);
+}
+.hb-update-copy-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 6px 6px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--hb-border);
+  background: var(--hb-surface-2);
+}
+.hb-update-copy-box code {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--hb-mono);
+  font-size: 12px;
+  color: var(--hb-text);
+  overflow-wrap: anywhere;
+}
+.hb-update-steps {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--hb-text-2);
+}
+.hb-update-cli {
+  font-size: 12.5px;
+  color: var(--hb-text-2);
+}
+.hb-update-cli summary {
+  cursor: pointer;
+  color: var(--hb-text-3);
+  margin-bottom: 8px;
+}
+.hb-update-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--hb-hair);
+}
+.hb-update-foot-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
 `;
     document.head.appendChild(style);
     return () => {
@@ -17467,10 +17795,10 @@ function apply(ctx) {
   }, "dsh-harness-blueprint: styles");
   function MainPanelWithPortal(props) {
     const Portal = typeof props?.useDocumentPortal === "function" ? props.useDocumentPortal() : null;
-    return /* @__PURE__ */ import_react27.default.createElement(PanelBoundary, null, /* @__PURE__ */ import_react27.default.createElement(App, { ctx, Portal }));
+    return /* @__PURE__ */ import_react28.default.createElement(PanelBoundary, null, /* @__PURE__ */ import_react28.default.createElement(App, { ctx, Portal }));
   }
   function SidebarIcon(props) {
-    return /* @__PURE__ */ import_react27.default.createElement(CompassIcon, { size: typeof props?.size === "number" ? props.size : 17 });
+    return /* @__PURE__ */ import_react28.default.createElement(CompassIcon, { size: typeof props?.size === "number" ? props.size : 17 });
   }
   ctx.slots.inject(
     "sidebar.panellist",
@@ -17504,6 +17832,7 @@ var index_default = { name, inject, apply };
 @tabler/icons-react/dist/esm/icons/IconArrowDownLeft.mjs:
 @tabler/icons-react/dist/esm/icons/IconArrowLeft.mjs:
 @tabler/icons-react/dist/esm/icons/IconArrowRight.mjs:
+@tabler/icons-react/dist/esm/icons/IconArrowUpCircle.mjs:
 @tabler/icons-react/dist/esm/icons/IconArrowUpRight.mjs:
 @tabler/icons-react/dist/esm/icons/IconBook2.mjs:
 @tabler/icons-react/dist/esm/icons/IconBookmark.mjs:

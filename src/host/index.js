@@ -2,6 +2,7 @@ import { deploymentMode, isLocalPathAllowed, resolveRequestScope } from './scope
 import { BlueprintService } from './service.js'
 import { registerBlueprintSkills } from './skills.js'
 import { registerBlueprintTools } from './tools.js'
+import { checkForPluginUpdate } from './update.js'
 
 const BASE_PATH = '/harness-blueprint'
 const MAX_JSON_BYTES = 1_500_000
@@ -108,6 +109,11 @@ export function apply(ctx, config = {}) {
 
         if (method === 'GET' && path === '/api/bootstrap') {
           return sendJson(res, 200, await service.getBootstrap(reqScope))
+        }
+
+        if (method === 'GET' && path === '/api/version-check') {
+          const force = searchParams.get('force') === '1'
+          return sendJson(res, 200, await checkForPluginUpdate({ config, force }))
         }
 
         if (method === 'POST' && path === '/api/settings') {

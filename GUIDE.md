@@ -164,6 +164,8 @@
    点左下角看看是不是选了深度思考模型（如 `deepseek-v4-pro`），日常建议换成响应更快的轻量模型（如 `deepseek-flash`），或者在新建页右上角切到 **「快速」** 档。
 5. **中途停掉了，或者提示达到调用 / Token 上限怎么办？**  
    已经跑完的步骤都自动保存了。普通中断直接点 **「从断点继续」**；如果是预算用尽，在详情页调高上限后点 **「提高预算继续」** 即可接着跑（如果更换了模型或输入内容，相关步骤会重新计算）。
+6. **工作台发了新版本，怎么升级？历史蓝图会丢吗？**  
+   不会丢。从 `v1.0.1` 起，每当 GitHub 发布了新版本，工作台左下角模型名称上方会自动出现蓝色的 **「↑ 发现新版本」** 提示；点开后一键复制新版本地址，贴到 DeepSeek Harness「插件 → + 添加插件」最上面的大输入框里安装，再按 **`⌘Q`** 彻底重启即可（无网络时自动静默跳过，不影响使用）。
 
 ---
 
@@ -187,12 +189,16 @@
   dsh plugin --profile desktop add "$(pwd)"
 
   # 离线 .tgz 安装
-  npm pack   # 维护者打包生成 dsh-harness-blueprint-1.0.0.tgz
-  dsh plugin --profile desktop add "./dsh-harness-blueprint-1.0.0.tgz"
+  npm pack   # 维护者打包生成 dsh-harness-blueprint-<版本号>.tgz
+  dsh plugin --profile desktop add "./dsh-harness-blueprint-<版本号>.tgz"
   ```
 - **更新与卸载**：
-  - 更新：在 DSH 插件页更新、重新添加 `github:lizilong0326/dsh-harness-blueprint#main`，或本地挂载目录执行 `git pull`，完成后彻底重启 DSH。
-  - 卸载：在插件页移除，或运行 `dsh plugin --profile desktop remove dsh-harness-blueprint`（插件代码本身不会删除 `~/.dsh/harness-blueprint/runs/` 下的历史任务，但卸载前重要资料仍建议先导出备份）。
+  - **同事升级**：打开工作台看到左下角 **「↑ 发现新版本」** 后，点开复制带版本号的地址（如 `github:lizilong0326/dsh-harness-blueprint#v1.0.2`），贴到「+ 添加插件」顶部大输入框安装并 **`⌘Q`** 彻底重启即可；命令行也可直接执行 `dsh plugin --profile desktop update dsh-harness-blueprint`（或重新 `add` 新 tag），本地挂载目录则执行 `git pull`。
+  - **维护者如何发布新版本（让所有已装同事收到提醒）**：
+    1. 改完代码后升级 `package.json` 的 `version`（例如 `1.0.1` → `1.0.2`）；
+    2. 运行 `npm run build && npm run check && npm test`，将更新后的 `dist/client.js` 一并提交并推送到 GitHub `main`；
+    3. 在 GitHub 上创建对应版本的 Release（如 `gh release create v1.0.2 --title "v1.0.2" --notes "更新说明"`）。工作台后台每 30 分钟检测一次（支持环境变量 `DSH_BLUEPRINT_UPDATE_URL` 指向内网自定义检测地址，或 `DSH_BLUEPRINT_UPDATE_CHECK=0` 关闭；托管模式下默认关闭）。
+  - **卸载**：在插件页移除，或运行 `dsh plugin --profile desktop remove dsh-harness-blueprint`（插件代码本身不会删除 `~/.dsh/harness-blueprint/runs/` 下的历史任务，但卸载前重要资料仍建议先导出备份）。
 
 </details>
 
@@ -215,7 +221,7 @@
 pnpm install        # 安装开发依赖（esbuild、Tabler Icons、Anime.js）
 npm run build       # 重新构建 dist/client.js（推送 GitHub 时请一并提交）
 npm run check       # 语法、manifest、外部 require 与 CSS 隔离检查
-npm test            # 运行全部 91 项单元测试
+npm test            # 运行全部 92 项单元测试
 ```
 
 > 说明：`docs/guide-images/` 供 GitHub 文档展示使用，当前未打入 `package.json` 的 `files` 清单以保持插件分发轻量；如需通过 npm 包或 `.tgz` 离线查阅带图文档，可将其补充进 `files`。

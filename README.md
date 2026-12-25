@@ -56,7 +56,7 @@
   pnpm install        # 安装开发依赖
   npm run build       # 构建 dist/client.js（推送前请一并提交）
   npm run check       # 静态检查：语法、manifest、外部 require 与 CSS 隔离门禁
-  npm test            # 运行全部 91 项单元测试
+  npm test            # 运行全部 92 项单元测试
   ```
 - **企业托管**：已内置 `deploymentMode: "hosted"`（`DSH_BLUEPRINT_MODE=hosted`）多租户身份与存储隔离基础能力，正式部署前需完成网关身份、共享存储与隔离验证，详见 [PRODUCT.md](./PRODUCT.md) 与 [GUIDE.md](./GUIDE.md) 文末折叠区。
 

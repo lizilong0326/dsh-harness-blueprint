@@ -9,6 +9,7 @@ import { runPlan } from '../src/host/forward.js'
 import { createInitialTrace } from '../src/host/knowledge.js'
 import { isHeavyReasoningModel, resolveFastRoute } from '../src/host/llm.js'
 import { MockRunner } from '../src/host/mock.js'
+import { checkForPluginUpdate, clearUpdateCache, compareSemver, parseGithubSlug } from '../src/host/update.js'
 import {
   clientStorageScopeKey,
   resolveToolScope,
@@ -539,4 +540,76 @@ test('onboarding tour persistence isolates scopes and tolerates restricted stora
   }
   assert.equal(hasSeenOnboarding(broken, 'local'), true)
   assert.equal(markOnboardingSeen(broken, 'local'), false)
+})
+
+test('plugin version checker compares semver, handles GitHub releases & raw package.json fallback, hosted disable, and offline fail-safe', async () => {
+  assert.equal(compareSemver('1.0.1', '1.0.0'), 1)
+  assert.equal(compareSemver('v1.2.0', '1.1.9'), 1)
+  assert.equal(compareSemver('1.0.1-beta.1', '1.0.1'), -1)
+  assert.equal(compareSemver('1.0.1', '1.0.1'), 0)
+  assert.equal(parseGithubSlug('https://github.com/lizilong0326/dsh-harness-blueprint.git')?.slug, 'lizilong0326/dsh-harness-blueprint')
+  assert.equal(parseGithubSlug('github:lizilong0326/dsh-harness-blueprint#v1.0.1')?.slug, 'lizilong0326/dsh-harness-blueprint')
+
+  clearUpdateCache()
+  // 1. GitHub release newer than current version
+  const resRelease = await checkForPluginUpdate({
+    currentVersion: '1.0.0',
+    repoUrl: 'https://github.com/lizilong0326/dsh-harness-blueprint.git',
+    force: true,
+    fetchFn: async (url) => {
+      if (url.includes('/releases/latest')) {
+        return {
+          ok: true,
+          async json() {
+            return {
+              tag_name: 'v1.0.2',
+              body: '- 新增版本检测提示',
+              html_url: 'https://github.com/lizilong0326/dsh-harness-blueprint/releases/tag/v1.0.2',
+            }
+          },
+        }
+      }
+      return { ok: true, async json() { return { version: '1.0.2' } } }
+    },
+  })
+  assert.equal(resRelease.ok, true)
+  assert.equal(resRelease.hasUpdate, true)
+  assert.equal(resRelease.latestVersion, '1.0.2')
+  assert.equal(resRelease.installSpec, 'github:lizilong0326/dsh-harness-blueprint#v1.0.2')
+  assert.ok(resRelease.releaseNotes.includes('版本检测'))
+
+  // 2. Fallback to main package.json when no Release exists yet
+  clearUpdateCache()
+  const resRaw = await checkForPluginUpdate({
+    currentVersion: '1.0.0',
+    repoUrl: 'https://github.com/lizilong0326/dsh-harness-blueprint.git',
+    force: true,
+    fetchFn: async (url) => {
+      if (url.includes('/releases/latest')) return { ok: false, status: 404 }
+      return { ok: true, async json() { return { version: '1.0.3' } } }
+    },
+  })
+  assert.equal(resRaw.hasUpdate, true)
+  assert.equal(resRaw.latestVersion, '1.0.3')
+  assert.equal(resRaw.installSpec, 'github:lizilong0326/dsh-harness-blueprint#main')
+
+  // 3. Offline / network error degrades silently without throwing
+  clearUpdateCache()
+  const resOffline = await checkForPluginUpdate({
+    currentVersion: '1.0.1',
+    repoUrl: 'https://github.com/lizilong0326/dsh-harness-blueprint.git',
+    force: true,
+    fetchFn: async () => { throw new Error('network down') },
+  })
+  assert.equal(resOffline.ok, false)
+  assert.equal(resOffline.hasUpdate, false)
+
+  // 4. Hosted deployment mode disables desktop self-update badge
+  const resHosted = await checkForPluginUpdate({
+    config: { deploymentMode: 'hosted' },
+    currentVersion: '1.0.0',
+    fetchFn: async () => { throw new Error('should not fetch in hosted mode') },
+  })
+  assert.equal(resHosted.disabled, true)
+  assert.equal(resHosted.hasUpdate, false)
 })

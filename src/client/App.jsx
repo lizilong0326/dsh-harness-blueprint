@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import {
+  IconArrowUpCircle,
   IconBook2,
   IconHelpCircle,
   IconHome,
@@ -17,6 +18,7 @@ import { CheckIcon } from './components/Icons.jsx'
 import { OnboardingTour } from './components/OnboardingTour.jsx'
 import { PanelOverlayProvider, useTopEscape } from './components/PanelOverlay.jsx'
 import { DeleteTaskDialog, RenameTaskDialog, taskShortTitle } from './components/TaskDialogs.jsx'
+import { UpdateDialog } from './components/UpdateDialog.jsx'
 import { hasSeenOnboarding, markOnboardingSeen } from './onboarding.js'
 import { CreateView } from './views/CreateView.jsx'
 import { DetailView } from './views/DetailView.jsx'
@@ -143,8 +145,13 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
   const [prefill, setPrefill] = useState(null)
   const [modelOpen, setModelOpen] = useState(false)
   const [tourOpen, setTourOpen] = useState(false)
+  const [updateInfo, setUpdateInfo] = useState(null)
+  const [updateOpen, setUpdateOpen] = useState(false)
+  const [checkingUpdate, setCheckingUpdate] = useState(false)
+  const [dismissedUpdateVer, setDismissedUpdateVer] = useState('')
   const [toast, setToast] = useState(null)
   const tourCheckedScopeRef = useRef(null)
+  const updateCheckedRef = useRef(false)
   const [loadError, setLoadError] = useState('')
   const [renameTarget, setRenameTarget] = useState(null) // { task, group }
   const [deleteTarget, setDeleteTarget] = useState(null) // { task, group }
@@ -344,6 +351,51 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
     setModelOpen(false)
     setTourOpen(true)
   }, [])
+
+  // Non-blocking background plugin update check (silent on offline/hosted/error)
+  useEffect(() => {
+    if (!storageScopeKey) return
+    try {
+      setDismissedUpdateVer(localStorage.getItem(`hb_update_dismissed_v1:${storageScopeKey}`) || '')
+    } catch {
+      setDismissedUpdateVer('')
+    }
+    if (updateCheckedRef.current) return
+    updateCheckedRef.current = true
+    apiGet('/version-check')
+      .then((res) => { if (res && typeof res === 'object') setUpdateInfo(res) })
+      .catch(() => {})
+  }, [storageScopeKey])
+
+  const recheckUpdate = useCallback(async () => {
+    setCheckingUpdate(true)
+    try {
+      const res = await apiGet('/version-check?force=1')
+      if (res && typeof res === 'object') {
+        setUpdateInfo(res)
+        if (res.hasUpdate) notify(`检测到新版本 v${res.latestVersion}`)
+        else if (res.ok) notify(`当前 v${res.currentVersion} 已是最新版本`)
+        else notify('暂时无法连接到更新源，请稍后重试。', true)
+      }
+    } catch {
+      notify('暂时无法连接到更新源，请稍后重试。', true)
+    } finally {
+      setCheckingUpdate(false)
+    }
+  }, [notify])
+
+  const dismissUpdateVersion = useCallback((ver) => {
+    const clean = String(ver || '').trim()
+    setDismissedUpdateVer(clean)
+    if (!storageScopeKey) return
+    try { localStorage.setItem(`hb_update_dismissed_v1:${storageScopeKey}`, clean) } catch { /* ignore */ }
+  }, [storageScopeKey])
+
+  const showUpdateBadge = Boolean(
+    updateInfo?.hasUpdate
+    && updateInfo.latestVersion
+    && dismissedUpdateVer !== updateInfo.latestVersion,
+  )
 
   const activeNav = view === 'task' ? origin : view
   const pageTitle = view === 'home'
@@ -576,10 +628,23 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
             </div>
           </div>
 
-          <div className="hb-e1-left-foot" data-tour="model-switcher">
+          <div className="hb-e1-left-foot">
+            {showUpdateBadge && (
+              <button
+                type="button"
+                className="hb-e1-update-pill"
+                tabIndex={leftOpen ? 0 : -1}
+                title={`发现新版本 v${updateInfo.latestVersion}，点击查看一键升级方式`}
+                onClick={() => { setModelOpen(false); setUpdateOpen(true) }}
+              >
+                <IconArrowUpCircle size={14} stroke={1.75} className="hb-icon" />
+                <span className="hb-trunc">发现新版本 v{updateInfo.latestVersion}</span>
+              </button>
+            )}
             <button
               ref={modelTriggerRef}
               type="button"
+              data-tour="model-switcher"
               className={`hb-e1-model-trigger${modelOpen ? ' is-open' : ''}`}
               aria-haspopup="menu"
               aria-expanded={modelOpen}
@@ -742,6 +807,17 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
           storageScopeKey={storageScopeKey}
           onClose={() => setDeleteTarget(null)}
           onDeleted={handleTasksDeleted}
+          onNotify={notify}
+        />
+      )}
+
+      {updateOpen && updateInfo && (
+        <UpdateDialog
+          info={updateInfo}
+          checking={checkingUpdate}
+          onRecheck={recheckUpdate}
+          onDismissVersion={dismissUpdateVersion}
+          onClose={() => setUpdateOpen(false)}
           onNotify={notify}
         />
       )}

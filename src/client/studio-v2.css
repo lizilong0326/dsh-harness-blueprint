@@ -1636,9 +1636,37 @@
 
 .hb-e1-left-foot {
   flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
   padding-top: 8px;
   border-top: 1px solid var(--hb-hair);
   min-width: 0;
+}
+.hb-e1-update-pill {
+  width: 100%;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 9px;
+  border-radius: 8px;
+  border: 1px solid var(--hb-accent-ring);
+  background: var(--hb-accent-soft);
+  color: var(--hb-accent);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  min-width: 0;
+  transition: background-color 0.15s var(--hb-ease), border-color 0.15s var(--hb-ease);
+}
+.hb-e1-update-pill:hover {
+  border-color: var(--hb-accent);
+  background: color-mix(in srgb, var(--hb-accent) 14%, transparent);
+}
+.hb-e1-update-pill .hb-trunc {
+  flex: 1 1 auto;
 }
 .hb-e1-model-trigger {
   width: 100%;
@@ -4863,4 +4891,124 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
+}
+
+/* --- 20. Plugin Update Dialog --- */
+.hb-update-dialog {
+  width: min(520px, 94%);
+}
+.hb-update-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.hb-update-ver-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hb-update-ver-pill {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 9px;
+  border-radius: 999px;
+  border: 1px solid var(--hb-border);
+  background: var(--hb-surface-2);
+  color: var(--hb-text-2);
+  font-family: var(--hb-mono);
+  font-size: 12px;
+  font-weight: 600;
+}
+.hb-update-ver-pill.is-new {
+  border-color: var(--hb-accent-ring);
+  background: var(--hb-accent-soft);
+  color: var(--hb-accent);
+}
+.hb-update-ver-arrow {
+  color: var(--hb-text-3);
+}
+.hb-update-link {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--hb-accent);
+  text-decoration: none;
+}
+.hb-update-link:hover {
+  text-decoration: underline;
+}
+.hb-update-notes {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--hb-hair);
+  background: var(--hb-surface-2);
+  color: var(--hb-text-2);
+  font-size: 12.5px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  max-height: 150px;
+  overflow-y: auto;
+}
+.hb-update-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.hb-update-section > strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--hb-text);
+}
+.hb-update-copy-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 6px 6px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--hb-border);
+  background: var(--hb-surface-2);
+}
+.hb-update-copy-box code {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--hb-mono);
+  font-size: 12px;
+  color: var(--hb-text);
+  overflow-wrap: anywhere;
+}
+.hb-update-steps {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--hb-text-2);
+}
+.hb-update-cli {
+  font-size: 12.5px;
+  color: var(--hb-text-2);
+}
+.hb-update-cli summary {
+  cursor: pointer;
+  color: var(--hb-text-3);
+  margin-bottom: 8px;
+}
+.hb-update-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--hb-hair);
+}
+.hb-update-foot-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
 }

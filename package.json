@@ -1,9 +1,14 @@
 {
   "name": "dsh-harness-blueprint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Harness Blueprint 工作台：将点子/PRD 推导为可落地的 7 层 Agent 产品方案，或反向审计代码生成差距报告与反推 PRD，直接调用 DeepSeek Harness 底座能力。",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lizilong0326/dsh-harness-blueprint.git"
+  },
+  "homepage": "https://github.com/lizilong0326/dsh-harness-blueprint",
   "license": "MIT",
   "icon": "./icon.svg",
   "main": "./src/host/index.js",
