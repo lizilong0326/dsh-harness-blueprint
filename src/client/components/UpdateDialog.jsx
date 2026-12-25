@@ -31,6 +31,8 @@ async function copyToClipboard(text) {
   }
 }
 
+const IS_MAC = typeof navigator !== 'undefined' && /mac|iphone|ipad/i.test(navigator.platform || navigator.userAgent || '')
+
 export function UpdateDialog({
   info,
   checking = false,
@@ -104,14 +106,18 @@ export function UpdateDialog({
             <ol className="hb-update-steps">
               <li>打开 DeepSeek Harness 左侧 <strong>「插件」</strong> → 点击右上角 <strong>「+ 添加插件」</strong></li>
               <li>把上方地址粘贴到弹窗<strong>最上面的大输入框</strong>（「安装源」保持默认，不要填到自定义地址里）</li>
-              <li>安装完成后按 <strong>⌘Q</strong> 彻底退出并重新打开 DeepSeek Harness 即可生效</li>
+              <li>
+                {IS_MAC
+                  ? <>安装完成后按 <strong>⌘Q</strong> 彻底退出并重新打开 DeepSeek Harness 即可生效</>
+                  : <>安装完成后彻底退出并重新打开 DeepSeek Harness 即可生效（Windows 请右键右下角系统托盘图标彻底退出）</>}
+              </li>
             </ol>
           </div>
         )}
 
         {info.hasUpdate && info.cliCommand && (
           <details className="hb-update-cli">
-            <summary>方式二：使用终端命令一键更新（macOS）</summary>
+            <summary>方式二：使用终端命令一键更新</summary>
             <div className="hb-update-copy-box">
               <code>{info.cliCommand}</code>
               <button

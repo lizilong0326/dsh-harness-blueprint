@@ -5,7 +5,15 @@ import { deploymentMode } from './scope.js'
 
 const CACHE_TTL_MS = 30 * 60 * 1000
 const DEFAULT_TIMEOUT_MS = 4000
-const CLI_UPDATE_CMD = '"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" plugin --profile desktop update dsh-harness-blueprint'
+const COMPAT_BRANCH = 'dsh-0.2.3'
+
+function buildCliUpdateCommand(installSpec, platform = process.platform) {
+  const spec = String(installSpec || `github:lizilong0326/dsh-harness-blueprint#${COMPAT_BRANCH}`).trim()
+  if (platform === 'darwin') {
+    return `"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" plugin --profile desktop add "${spec}"`
+  }
+  return `dsh plugin --profile desktop add "${spec}"`
+}
 
 let pkgCache = null
 let updateCache = new Map() // cacheKey -> { expiresAt, payload }
@@ -154,29 +162,10 @@ export async function checkForPluginUpdate({
       }
     }
   } else if (gh) {
-    // 1. Check latest GitHub Release first (includes changelog notes + tagged install spec)
-    const release = await fetchJsonSafe(
-      `https://api.github.com/repos/${gh.owner}/${gh.repo}/releases/latest`,
-      { fetchFn, timeoutMs, headers: { accept: 'application/vnd.github+json' } },
-    )
-    if (release && typeof release === 'object' && !release.draft && !release.prerelease) {
-      const parsed = parseSemver(release.tag_name || release.name)
-      if (parsed) {
-        const tag = String(release.tag_name || `v${parsed.normalized}`).trim()
-        consider({
-          latestVersion: parsed.normalized,
-          tag,
-          releaseNotes: String(release.body || '').trim().slice(0, 1200),
-          releaseUrl: String(release.html_url || `https://github.com/${gh.slug}/releases/tag/${tag}`),
-          publishedAt: String(release.published_at || ''),
-          installSpec: `github:${gh.slug}#${tag}`,
-        })
-      }
-    }
-
-    // 2. Also check main branch package.json so pushing a bumped version without creating a Release still notifies!
+    // Check the dedicated dsh-0.2.3 compatibility branch so 0.2.3-alpha.4 users
+    // are never prompted to install an incompatible 0.3.x release from main.
     const rawPkg = await fetchJsonSafe(
-      `https://raw.githubusercontent.com/${gh.owner}/${gh.repo}/main/package.json`,
+      `https://raw.githubusercontent.com/${gh.owner}/${gh.repo}/${COMPAT_BRANCH}/package.json`,
       { fetchFn, timeoutMs },
     )
     if (rawPkg && typeof rawPkg === 'object') {
@@ -184,11 +173,11 @@ export async function checkForPluginUpdate({
       if (parsed) {
         consider({
           latestVersion: parsed.normalized,
-          tag: `v${parsed.normalized}`,
+          tag: COMPAT_BRANCH,
           releaseNotes: '',
-          releaseUrl: `https://github.com/${gh.slug}`,
+          releaseUrl: `https://github.com/${gh.slug}/tree/${COMPAT_BRANCH}`,
           publishedAt: '',
-          installSpec: `github:${gh.slug}#main`,
+          installSpec: `github:${gh.slug}#${COMPAT_BRANCH}`,
         })
       }
     }
@@ -218,7 +207,7 @@ export async function checkForPluginUpdate({
     releaseUrl: best.releaseUrl,
     publishedAt: best.publishedAt,
     installSpec: best.installSpec,
-    cliCommand: CLI_UPDATE_CMD,
+    cliCommand: buildCliUpdateCommand(best.installSpec),
     checkedAt,
   }
   updateCache.set(cacheKey, { expiresAt: Date.now() + CACHE_TTL_MS, payload })
