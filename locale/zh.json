@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "Harness 蓝图工作台",
+    "description": "从点子、PRD 或已有代码推导可落地的 7 层 Agent 产品方案与差距报告，直接复用 DeepSeek Harness 模型、目录选择、外部打开与对话能力。",
+    "detail": "docs/DETAIL.md"
+  },
+  "nav": {
+    "title": "蓝图工作台",
+    "create": "新建",
+    "history": "蓝图库",
+    "library": "组件库"
+  }
+}

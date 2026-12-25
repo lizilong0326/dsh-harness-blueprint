@@ -1,0 +1,5 @@
+# dsh-harness-blueprint bundle patch
+- insert:
+    - id: harness-blueprint
+      name: dsh-harness-blueprint
+      config: {}

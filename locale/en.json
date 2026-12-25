@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "title": "Harness Blueprint workbench",
+    "description": "Turn an idea, PRD, or existing codebase into a 7-layer Agent product blueprint or gap audit report using DeepSeek Harness models, native pickers, and sessions.",
+    "detail": "docs/DETAIL.md"
+  },
+  "nav": {
+    "title": "Blueprint",
+    "create": "New",
+    "history": "Library",
+    "library": "Components"
+  }
+}
