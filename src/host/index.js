@@ -113,7 +113,7 @@ export function apply(ctx, config = {}) {
 
         if (method === 'GET' && path === '/api/version-check') {
           const force = searchParams.get('force') === '1'
-          return sendJson(res, 200, await checkForPluginUpdate({ config, force }))
+          return sendJson(res, 200, await checkForPluginUpdate({ ctx, config, force }))
         }
 
         if (method === 'POST' && path === '/api/settings') {

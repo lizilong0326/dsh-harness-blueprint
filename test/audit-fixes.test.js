@@ -9,7 +9,14 @@ import { runPlan } from '../src/host/forward.js'
 import { createInitialTrace } from '../src/host/knowledge.js'
 import { isHeavyReasoningModel, resolveFastRoute } from '../src/host/llm.js'
 import { MockRunner } from '../src/host/mock.js'
-import { checkForPluginUpdate, clearUpdateCache, compareSemver, parseGithubSlug } from '../src/host/update.js'
+import {
+  checkForPluginUpdate,
+  clearUpdateCache,
+  compareSemver,
+  detectDshRuntimeVersion,
+  parseGithubSlug,
+  satisfiesDshRange,
+} from '../src/host/update.js'
 import {
   clientStorageScopeKey,
   resolveToolScope,
@@ -542,56 +549,149 @@ test('onboarding tour persistence isolates scopes and tolerates restricted stora
   assert.equal(markOnboardingSeen(broken, 'local'), false)
 })
 
-test('plugin version checker compares semver, handles GitHub releases & raw package.json fallback, hosted disable, and offline fail-safe', async () => {
+test('plugin version checker compares semver, filters index.json by running DSH version, falls back cleanly, and stays offline-safe', async () => {
+  // SemVer 2.0.0 comparison (including numeric vs alpha prereleases)
   assert.equal(compareSemver('1.0.1', '1.0.0'), 1)
   assert.equal(compareSemver('v1.2.0', '1.1.9'), 1)
   assert.equal(compareSemver('1.0.1-beta.1', '1.0.1'), -1)
+  assert.equal(compareSemver('0.2.3-alpha.10', '0.2.3-alpha.2'), 1)
+  assert.equal(compareSemver('0.4.0-rc.1', '0.4.0-0'), 1)
+  assert.equal(compareSemver('1.0.2-dsh023.1', '1.0.2'), -1)
   assert.equal(compareSemver('1.0.1', '1.0.1'), 0)
+
+  // DSH engines.dsh range matching (mirrors dsh-app-boot includePrerelease semantics)
+  assert.equal(satisfiesDshRange('0.3.0-rc.3', '^0.3.0-rc.3'), true)
+  assert.equal(satisfiesDshRange('0.4.0-rc.1', '^0.3.0-rc.3'), false)
+  assert.equal(satisfiesDshRange('0.2.3-alpha.4', '^0.3.0-rc.3'), false)
+  assert.equal(satisfiesDshRange('0.3.0-rc.3', '>=0.3.0-rc.3 <0.5.0'), true)
+  assert.equal(satisfiesDshRange('0.4.0-rc.1', '>=0.3.0-rc.3 <0.5.0'), true)
+  assert.equal(satisfiesDshRange('0.5.0', '>=0.3.0-rc.3 <0.5.0'), false)
+  assert.equal(satisfiesDshRange('0.2.3-alpha.4', '>=0.2.3-alpha.4 <0.4.0-0'), true)
+  assert.equal(satisfiesDshRange('0.4.0-rc.1', '>=0.2.3-alpha.4 <0.4.0-0'), false)
+  assert.equal(satisfiesDshRange('0.4.0-rc.1', 'workspace:*'), false)
+  assert.equal(satisfiesDshRange('0.4.0-rc.1', undefined), true)
+
+  // Detect running DSH runtime version from ctx.get('pluginPackages')
+  const mockCtx = {
+    get(key) {
+      if (key !== 'pluginPackages') return null
+      return { packageOf: (name) => (name === '@deepseek-ai/dsh-app-boot' ? { version: '0.3.0-rc.3' } : null) }
+    },
+  }
+  assert.equal(detectDshRuntimeVersion({ ctx: mockCtx }), '0.3.0-rc.3')
+
   assert.equal(parseGithubSlug('https://github.com/lizilong0326/dsh-harness-blueprint.git')?.slug, 'lizilong0326/dsh-harness-blueprint')
   assert.equal(parseGithubSlug('github:lizilong0326/dsh-harness-blueprint#v1.0.1')?.slug, 'lizilong0326/dsh-harness-blueprint')
 
+  const mockIndex = {
+    format: 1,
+    plugins: [{
+      name: 'dsh-harness-blueprint',
+      versions: [
+        {
+          version: '2.0.0',
+          publishTimestamp: 1798500000,
+          source: { type: 'git', url: 'https://github.com/lizilong0326/dsh-harness-blueprint', commit: 'a'.repeat(40) },
+          engines: { dsh: '>=0.5.0 <0.6.0' },
+        },
+        {
+          version: '1.0.4',
+          publishTimestamp: 1798400000,
+          source: { type: 'git', url: 'https://github.com/lizilong0326/dsh-harness-blueprint', commit: 'b'.repeat(40) },
+          engines: { dsh: '>=0.3.0-rc.3 <0.5.0' },
+        },
+        {
+          version: '1.0.2-dsh023.1',
+          publishTimestamp: 1798200000,
+          source: { type: 'git', url: 'https://github.com/lizilong0326/dsh-harness-blueprint', commit: 'c'.repeat(40) },
+          engines: { dsh: '>=0.2.3-alpha.4 <0.4.0-0' },
+        },
+      ],
+    }],
+  }
+
+  // 1a. DSH 0.4.0-rc.1 user on 1.0.2 gets compatible 1.0.4 (skips incompatible 2.0.0) with release notes
   clearUpdateCache()
-  // 1. GitHub release newer than current version
-  const resRelease = await checkForPluginUpdate({
-    currentVersion: '1.0.0',
+  const res040 = await checkForPluginUpdate({
+    currentVersion: '1.0.2',
+    dshVersion: '0.4.0-rc.1',
     repoUrl: 'https://github.com/lizilong0326/dsh-harness-blueprint.git',
     force: true,
     fetchFn: async (url) => {
-      if (url.includes('/releases/latest')) {
+      if (url.endsWith('/index.json')) return { ok: true, async json() { return mockIndex } }
+      if (url.includes('/releases/tags/v1.0.4')) {
         return {
           ok: true,
           async json() {
             return {
-              tag_name: 'v1.0.2',
-              body: '- 新增版本检测提示',
-              html_url: 'https://github.com/lizilong0326/dsh-harness-blueprint/releases/tag/v1.0.2',
+              tag_name: 'v1.0.4',
+              body: '- 按本机 DSH 版本自动过滤更新提醒',
+              html_url: 'https://github.com/lizilong0326/dsh-harness-blueprint/releases/tag/v1.0.4',
             }
           },
         }
       }
-      return { ok: true, async json() { return { version: '1.0.2' } } }
+      return { ok: false, status: 404 }
     },
   })
-  assert.equal(resRelease.ok, true)
-  assert.equal(resRelease.hasUpdate, true)
-  assert.equal(resRelease.latestVersion, '1.0.2')
-  assert.equal(resRelease.installSpec, 'github:lizilong0326/dsh-harness-blueprint#v1.0.2')
-  assert.ok(resRelease.releaseNotes.includes('版本检测'))
+  assert.equal(res040.ok, true)
+  assert.equal(res040.hasUpdate, true)
+  assert.equal(res040.latestVersion, '1.0.4')
+  assert.equal(res040.incompatibleLatest, '2.0.0')
+  assert.equal(res040.installSpec, 'github:lizilong0326/dsh-harness-blueprint#v1.0.4')
+  assert.ok(res040.releaseNotes.includes('自动过滤'))
 
-  // 2. Fallback to main package.json when no Release exists yet
+  // 1b. DSH 0.3.0-rc.3 user ALREADY on 1.0.4 is NOT nagged about incompatible 2.0.0 (>=0.5.0)
   clearUpdateCache()
-  const resRaw = await checkForPluginUpdate({
-    currentVersion: '1.0.0',
+  const resAlreadyLatest = await checkForPluginUpdate({
+    ctx: mockCtx,
+    currentVersion: '1.0.4',
     repoUrl: 'https://github.com/lizilong0326/dsh-harness-blueprint.git',
     force: true,
     fetchFn: async (url) => {
-      if (url.includes('/releases/latest')) return { ok: false, status: 404 }
-      return { ok: true, async json() { return { version: '1.0.3' } } }
+      if (url.endsWith('/index.json')) return { ok: true, async json() { return mockIndex } }
+      throw new Error(`should not fetch fallback URL when index.json resolved: ${url}`)
     },
   })
-  assert.equal(resRaw.hasUpdate, true)
-  assert.equal(resRaw.latestVersion, '1.0.3')
-  assert.equal(resRaw.installSpec, 'github:lizilong0326/dsh-harness-blueprint#main')
+  assert.equal(resAlreadyLatest.ok, true)
+  assert.equal(resAlreadyLatest.hasUpdate, false)
+  assert.equal(resAlreadyLatest.latestVersion, '1.0.4')
+  assert.equal(resAlreadyLatest.incompatibleLatest, '2.0.0')
+  assert.equal(resAlreadyLatest.dshRuntimeVersion, '0.3.0-rc.3')
+
+  // 1c. DSH 0.2.3-alpha.4 user on 1.0.1 receives ONLY compatible prerelease 1.0.2-dsh023.1
+  clearUpdateCache()
+  const res023 = await checkForPluginUpdate({
+    currentVersion: '1.0.1',
+    dshVersion: '0.2.3-alpha.4',
+    repoUrl: 'https://github.com/lizilong0326/dsh-harness-blueprint.git',
+    force: true,
+    fetchFn: async (url) => {
+      if (url.endsWith('/index.json')) return { ok: true, async json() { return mockIndex } }
+      return { ok: false, status: 404 }
+    },
+  })
+  assert.equal(res023.ok, true)
+  assert.equal(res023.hasUpdate, true)
+  assert.equal(res023.latestVersion, '1.0.2-dsh023.1')
+  assert.equal(res023.installSpec, `github:lizilong0326/dsh-harness-blueprint#${'c'.repeat(40)}`)
+
+  // 2. Fallback to GitHub Releases + main package.json when index.json is unavailable
+  clearUpdateCache()
+  const resFallback = await checkForPluginUpdate({
+    currentVersion: '1.0.0',
+    dshVersion: '0.4.0-rc.1',
+    repoUrl: 'https://github.com/lizilong0326/dsh-harness-blueprint.git',
+    force: true,
+    fetchFn: async (url) => {
+      if (url.endsWith('/index.json')) return { ok: false, status: 404 }
+      if (url.includes('/releases/latest')) return { ok: false, status: 404 }
+      return { ok: true, async json() { return { version: '1.0.3', engines: { dsh: '>=0.3.0-rc.3 <0.5.0' } } } }
+    },
+  })
+  assert.equal(resFallback.hasUpdate, true)
+  assert.equal(resFallback.latestVersion, '1.0.3')
+  assert.equal(resFallback.installSpec, 'github:lizilong0326/dsh-harness-blueprint#main')
 
   // 3. Offline / network error degrades silently without throwing
   clearUpdateCache()

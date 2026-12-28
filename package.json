@@ -1,6 +1,6 @@
 {
   "name": "dsh-harness-blueprint",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": true,
   "type": "module",
   "description": "Harness Blueprint 工作台：将点子/PRD 推导为可落地的 7 层 Agent 产品方案，或反向审计代码生成差距报告与反推 PRD，直接调用 DeepSeek Harness 底座能力。",
