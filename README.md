@@ -27,6 +27,17 @@
    > 下方「安装源」保持默认即可，**不要**填到「安装源 → 自定义地址」里。
 3. **彻底退出并重新打开 DeepSeek Harness**（Mac 按 **`⌘Q`**；Windows 请右键右下角系统托盘图标彻底退出），在左侧点击 **「蓝图工作台」** 即可使用（首次打开自带 5 步引导教程）。
 
+### 进阶：通过「自定义插件索引」获得 DSH 原生一键升级（免 npm 账号）
+
+如果你想在 DeepSeek Harness「插件」页直接按本机底座版本自动筛选并一键升级（无需手动贴新版本号）：
+1. 在 DeepSeek Harness「插件」页左下角打开实验性开关 **「自定义插件索引」**。
+2. 进入顶部出现的 **「发现」** 标签页 → 添加索引地址，粘贴下面任一地址：
+   ```text
+   https://raw.githubusercontent.com/lizilong0326/dsh-harness-blueprint/main/index.json
+   ```
+   或直接粘贴 Git 仓库地址：`https://github.com/lizilong0326/dsh-harness-blueprint`
+3. 在发现页直接点安装；以后每次发布新版本，在同一页面直接点原生 **「升级」** 按钮即可一键更新。
+
 ---
 
 ## 从想法到交付，工作台帮你做哪些事？

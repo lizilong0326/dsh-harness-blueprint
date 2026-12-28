@@ -196,9 +196,10 @@
 - **更新与卸载**：
   - **同事升级**：打开工作台看到左下角 **「↑ 发现新版本」** 后，点开复制带版本号的地址（如 `github:lizilong0326/dsh-harness-blueprint#v1.0.2`），贴到「+ 添加插件」顶部大输入框安装并 **`⌘Q`** 彻底重启即可；命令行也可直接执行 `dsh plugin --profile desktop update dsh-harness-blueprint`（或重新 `add` 新 tag），本地挂载目录则执行 `git pull`。
   - **维护者如何发布新版本（让所有已装同事收到提醒）**：
-    1. 改完代码后升级 `package.json` 的 `version`（例如 `1.0.1` → `1.0.2`）；
+    1. 改完代码后升级 `package.json` 的 `version`（例如 `1.0.2` → `1.0.3`）；
     2. 运行 `npm run build && npm run check && npm test`，将更新后的 `dist/client.js` 一并提交并推送到 GitHub `main`；
-    3. 在 GitHub 上创建对应版本的 Release（如 `gh release create v1.0.2 --title "v1.0.2" --notes "更新说明"`）。工作台后台每 30 分钟检测一次（支持环境变量 `DSH_BLUEPRINT_UPDATE_URL` 指向内网自定义检测地址，或 `DSH_BLUEPRINT_UPDATE_CHECK=0` 关闭；托管模式下默认关闭）。
+    3. 在 GitHub 上创建对应版本的 Release（如 `gh release create v1.0.3 --title "v1.0.3" --notes "更新说明"`）；
+    4. 拉取新 tag 后运行 `npm run market:index` 更新仓库根目录的 `index.json` 并推送到 `main`，即可同步更新 DSH「自定义插件索引」里的版本列表与原生升级入口（工作台后台每 30 分钟也会检测一次 Release，支持 `DSH_BLUEPRINT_UPDATE_URL` 或 `DSH_BLUEPRINT_UPDATE_CHECK=0`；托管模式下默认关闭）。
   - **卸载**：在插件页移除，或运行 `dsh plugin --profile desktop remove dsh-harness-blueprint`（插件代码本身不会删除 `~/.dsh/harness-blueprint/runs/` 下的历史任务，但卸载前重要资料仍建议先导出备份）。
 
 </details>

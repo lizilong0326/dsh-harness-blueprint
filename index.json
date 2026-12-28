@@ -1,0 +1,117 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Harness Blueprint Plugin Index",
+    "zh": "产品蓝图工作台插件索引"
+  },
+  "description": {
+    "en": "Official GitHub plugin market index for dsh-harness-blueprint with multi-version DeepSeek Harness compatibility and native one-click updates.",
+    "zh": "产品蓝图工作台官方 GitHub 插件索引，按 DeepSeek Harness 底座版本自动匹配兼容版本并支持原生一键升级。"
+  },
+  "metadata": {
+    "categories": {
+      "workbench": {
+        "title": {
+          "en": "Workbench",
+          "zh": "工作台"
+        }
+      }
+    },
+    "labels": {
+      "blueprint": {
+        "title": {
+          "en": "Product Blueprint",
+          "zh": "产品蓝图"
+        }
+      },
+      "audit": {
+        "title": {
+          "en": "Code Audit",
+          "zh": "代码体检"
+        }
+      },
+      "offline-demo": {
+        "title": {
+          "en": "Offline Demo",
+          "zh": "离线演示"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-harness-blueprint",
+      "title": {
+        "en": "Harness Blueprint workbench",
+        "zh": "Harness 蓝图工作台"
+      },
+      "description": {
+        "en": "Turn an idea, PRD, or existing codebase into a 7-layer Agent product blueprint or gap audit report using DeepSeek Harness models, native pickers, and sessions.",
+        "zh": "从点子、PRD 或已有代码推导可落地的 7 层 Agent 产品方案与差距报告，直接复用 DeepSeek Harness 模型、目录选择、外部打开与对话能力。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSJub25lIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iaGItYmciIHgxPSI4IiB5MT0iNiIgeDI9IjU2IiB5Mj0iNTgiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzBBODRGRiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwMDU1RDQiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImhiLW5lZWRsZSIgeDE9IjIyIiB5MT0iMjIiIHgyPSI0MiIgeTI9IjQyIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRENFQkZGIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iNTYiIGhlaWdodD0iNTYiIHJ4PSIxNC41IiBmaWxsPSJ1cmwoI2hiLWJnKSIvPgogIDxyZWN0IHg9IjQuNzUiIHk9IjQuNzUiIHdpZHRoPSI1NC41IiBoZWlnaHQ9IjU0LjUiIHJ4PSIxMy43NSIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utb3BhY2l0eT0iMC4yMiIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIxNy41IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS1vcGFjaXR5PSIwLjMyIiBzdHJva2Utd2lkdGg9IjEuNSIvPgogIDxwYXRoIGQ9Ik0zMiAxNC41VjE4TTMyIDQ2VjQ5LjVNMTQuNSAzMkgxOE00NiAzMkg0OS41IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS1vcGFjaXR5PSIwLjU1IiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTQwLjggMjMuMkwzNS40IDM1LjRMMjMuMiA0MC44TDI4LjYgMjguNkw0MC44IDIzLjJaIiBmaWxsPSJ1cmwoI2hiLW5lZWRsZSkiLz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyLjIiIGZpbGw9IiMwMDY2RTYiLz4KPC9zdmc+Cg==",
+      "author": "lizilong0326",
+      "homepage": "https://github.com/lizilong0326/dsh-harness-blueprint",
+      "repository": {
+        "url": "https://github.com/lizilong0326/dsh-harness-blueprint"
+      },
+      "metadata": {
+        "category": "workbench",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "harness-blueprint",
+          "agent",
+          "workbench",
+          "产品蓝图",
+          "PRD",
+          "代码体检"
+        ],
+        "labels": [
+          "blueprint",
+          "audit",
+          "offline-demo"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1798428576,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lizilong0326/dsh-harness-blueprint",
+            "commit": "03ba01980cfe0c014e39fb25138d80e621056925"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3 <0.5.0"
+          }
+        },
+        {
+          "version": "1.0.2-dsh023.1",
+          "publishTimestamp": 1798436809,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lizilong0326/dsh-harness-blueprint",
+            "commit": "32ba9524948756dc228d7934e4d43fd10798602b"
+          },
+          "engines": {
+            "dsh": ">=0.2.3-alpha.4 <0.4.0"
+          }
+        },
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1798169552,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lizilong0326/dsh-harness-blueprint",
+            "commit": "8a58872205f73a81ac8f6a31cd396e42ff189b80"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.3"
+          }
+        }
+      ]
+    }
+  ]
+}

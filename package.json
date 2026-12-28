@@ -58,6 +58,7 @@
     "sync": "node scripts/sync-assets.mjs",
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
+    "market:index": "node scripts/generate-market-index.mjs",
     "test": "node --test test/*.test.js"
   },
   "devDependencies": {
