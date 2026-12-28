@@ -5,7 +5,14 @@ import { deploymentMode } from './scope.js'
 
 const CACHE_TTL_MS = 30 * 60 * 1000
 const DEFAULT_TIMEOUT_MS = 4000
-const CLI_UPDATE_CMD = '"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" plugin --profile desktop update dsh-harness-blueprint'
+
+function buildCliUpdateCommand(installSpec, platform = process.platform) {
+  const spec = String(installSpec || 'github:lizilong0326/dsh-harness-blueprint').trim()
+  if (platform === 'darwin') {
+    return `"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" plugin --profile desktop add "${spec}"`
+  }
+  return `dsh plugin --profile desktop add "${spec}"`
+}
 
 let pkgCache = null
 let updateCache = new Map() // cacheKey -> { expiresAt, payload }
@@ -218,7 +225,7 @@ export async function checkForPluginUpdate({
     releaseUrl: best.releaseUrl,
     publishedAt: best.publishedAt,
     installSpec: best.installSpec,
-    cliCommand: CLI_UPDATE_CMD,
+    cliCommand: buildCliUpdateCommand(best.installSpec),
     checkedAt,
   }
   updateCache.set(cacheKey, { expiresAt: Date.now() + CACHE_TTL_MS, payload })

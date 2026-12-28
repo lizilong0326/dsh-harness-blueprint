@@ -220,7 +220,7 @@ export const COMPONENTS = [
     one_liner: '编排形状固定就写进代码', when: '编排形态固定',
     production_points: '脚本拥有编排、生命周期事件、journal 断点续跑',
     readme: 's16_workflow_runtime/README.md', code: 's16_workflow_runtime/code.py',
-    dshPackages: ['@deepseek-ai/dsh-workflow-ptc', '@deepseek-ai/dsh-tool-workflow'],
+    dshPackages: ['@deepseek-ai/dsh-workflow-ptc (0.3)', '自定义编排插件 / DSH Tool'],
     signals: [/workflow/i, /journal/i, /pipeline\(/i, /WorkflowRunner/i, /langgraph/i, /state_machine/i, /\bdag\b/i],
     always: false,
   },

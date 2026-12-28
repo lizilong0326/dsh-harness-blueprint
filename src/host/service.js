@@ -67,7 +67,7 @@ const PROMPT_VERSION = 'agent-workshop-020c09b'
 export function expandHome(input) {
   const s = String(input || '').trim()
   if (s === '~') return homedir()
-  if (s.startsWith('~/')) return join(homedir(), s.slice(2))
+  if (s.startsWith('~/') || s.startsWith('~\\')) return join(homedir(), s.slice(2))
   return s
 }
 

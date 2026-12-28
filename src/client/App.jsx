@@ -430,7 +430,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
         <div className="hb-menu-sep" />
         {providers.length === 0 ? (
           <div style={{ padding: '10px 12px', fontSize: 12, color: 'var(--hb-text-3)' }}>
-            暂无可用模型，请按 <strong>⌘,</strong> 打开 DSH「设置 → 模型」配置。
+            暂无可用模型，请按 <strong>{typeof navigator !== 'undefined' && /mac|iphone|ipad/i.test(navigator.platform || navigator.userAgent || '') ? '⌘,' : 'Ctrl + ,'}</strong> 打开 DSH「设置 → 模型」配置。
           </div>
         ) : (
           providers.map((p) => (
