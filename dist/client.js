@@ -9924,6 +9924,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
         type: "button",
         className: "hb-brand",
         "aria-label": "\u4EA7\u54C1\u84DD\u56FE\u9996\u9875",
+        title: updateInfo?.currentVersion ? `\u4EA7\u54C1\u84DD\u56FE\u5DE5\u4F5C\u53F0 v${updateInfo.currentVersion}` : "\u4EA7\u54C1\u84DD\u56FE\u5DE5\u4F5C\u53F0",
         tabIndex: leftOpen ? 0 : -1,
         onClick: () => navigate("home")
       },

@@ -476,6 +476,7 @@ function AppShell({ ctx, Portal, shellWidth, shellHeight, isNarrow, leftOpen, se
               type="button"
               className="hb-brand"
               aria-label="产品蓝图首页"
+              title={updateInfo?.currentVersion ? `产品蓝图工作台 v${updateInfo.currentVersion}` : '产品蓝图工作台'}
               tabIndex={leftOpen ? 0 : -1}
               onClick={() => navigate('home')}
             >
