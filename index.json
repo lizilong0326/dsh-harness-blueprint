@@ -76,6 +76,18 @@
       },
       "versions": [
         {
+          "version": "1.0.4",
+          "publishTimestamp": 1798441327,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lizilong0326/dsh-harness-blueprint",
+            "commit": "b96bc4061deec0a25b8684c2973e512a0425e6b3"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.3 <0.5.0"
+          }
+        },
+        {
           "version": "1.0.3",
           "publishTimestamp": 1798439480,
           "source": {
